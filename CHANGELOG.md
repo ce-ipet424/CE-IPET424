@@ -15,6 +15,7 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - Ahora los Widget tienen un color más oscuro al hacer Hover
 - Se cambió el color de selection, y la opacidad del fondo en algunos temas de color
 - Ahora el color de Hover del botón del Aside es transparente
+- Los botones de navegación del header ahora tienen el fondo más oscurecido al hacer hover
 - Ahora el contenedor de Horarios tiene una altura mínima para evitar que colapse el layout
 - Se cambió un poco el toast de Easter Egg
 - El modal de lectura de pdf ahora está en su propio componente html en lugar de en el footer
@@ -31,6 +32,10 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - Nuevo botón de Generar QR en el modal de Compartir Sitio (sin función de momento)
 - Se renombraron algunas clases del header, el modal de pdf y de navegación rápida para mayor consistencia
 - Se actualizó el árbol de archivos/carpetas
+
+### v0.50.2-alpha (28/11/26)
+
+- Se actualizó `MILESTONESmd` y se corrigió una línea del changelog
 
 ---
 

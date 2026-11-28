@@ -50,8 +50,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 | 04/10/2026  | Versión principal mayor. Se fija la fecha provisional de lanzamiento                                                          | Versión     | 0.30        | Sí (CHANGELOG)    |
 | 07/11/2026  | Versión principal mayor                                                                                                       | Versión     | 0.40        | Sí (CHANGELOG)    |
 | 21/11/2026  | El repositorio pasa a la organización del C.E. IPET 424                                                                       | Repositorio | 0.48.0-alfa | Sí (CHANGELOG)    |
-
-La tabla está ordenada por fecha. La fila de la versión 0.10 no aparece porque el CHANGELOG no la describe como un hito. Si la querés incluir, hay que decidir qué la hace relevante.
+| 26/11/2026  | Versión principal mayor                                                                                                       | Repositorio | 0.50.0-alfa | Sí (CHANGELOG)    |
 
 ---
 
@@ -127,6 +126,15 @@ La tabla está ordenada por fecha. La fila de la versión 0.10 no aparece porque
 - **Qué pasó:** El repositorio se mueve a una organización a nombre del C.E. IPET 424. Se actualizan los enlaces del README y del índice de búsqueda a la nueva ubicación.
 - **Por qué importó:** El repositorio queda bajo la institución y no bajo una cuenta personal.
 - **Fuente:** [CHANGELOG, entrada 0.48.0-alfa](../CHANGELOG.md)
+- **Verificado:** Sí (CHANGELOG).
+
+### 26/11/2026: Versión 0.50
+
+- **Categoría:** Versión
+- **Versión:** 0.50.0-alfa (Versión Principal Mayor)
+- **Qué pasó:** Se publica la versión 0.50 como versión principal mayor.
+- **Por qué importó:** Es una de las tres versiones principales mayores del ciclo alfa hasta la fecha.
+- **Fuente:** [CHANGELOG, entrada 0.50.0-alfa](../CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ---
