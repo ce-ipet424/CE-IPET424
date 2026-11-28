@@ -56,6 +56,8 @@ CE-IPET424/
 │   ├── _footer.html                            # Pie de página
 │   ├── _header.html                            # Encabezado, navegación y botones de herramientas
 │   ├── _modal-in-dev.html                      # Aviso de sitio en fase alpha
+│   ├── _modal-pdf-reader.html                  # Visor de pdf integrado
+│   ├── _modal-quick-nav.html                   # Modal de navegación rápida entre subpáginas
 │   ├── _modal-terms.html                       # Términos y condiciones con aceptación obligatoria
 │   └── _modal-whats-new.html                   # Ventana de novedades al cambiar de versión
 ├── css/                                    # Hojas de estilo
@@ -76,6 +78,8 @@ CE-IPET424/
 │   │   ├── inputs.css                              # Campos de formulario y controles
 │   │   ├── loader.css                              # Pantalla de carga
 │   │   ├── modals.css                              # Ventanas modales
+│   │   ├── pdf-reader.css                          # Lector de pdf
+│   │   ├── quick-nav.css                           # Navegación rápida
 │   │   ├── scrollbar.css                           # Barra de desplazamiento
 │   │   ├── toasts.css                              # Notificaciones flotantes
 │   │   └── widgets.css                             # Widgets del panel lateral
@@ -112,7 +116,7 @@ CE-IPET424/
 ├── docs/                                   # Documentación del proyecto
 │   ├── ARCHITECTURE.md                         # Este archivo: estructura del proyecto
 │   ├── CONTRIBUTING.md                         # Guía de contribución y convenciones
-│   ├── CONTRIBUTING.md                         # Hitos en el desarrollo
+│   ├── MILESTONES.md                           # Hitos en el desarrollo
 │   └── ROADMAP.md                              # Plan de versiones hasta la 1.0
 ├── functions/                              # Funciones de Cloudflare Pages (backend mínimo)
 │   └── api/                                    # Endpoints de inicio de sesión para Decap CMS
@@ -139,6 +143,7 @@ CE-IPET424/
 │   │   ├── header.js                               # Menús del encabezado y buscador
 │   │   ├── modals.js                               # Modales: aviso, términos y novedades
 │   │   ├── pdf-reader.js                           # Visor de PDF en ventana modal
+│   │   ├── quick-nav.js                            # Navegación rápida entre subpáginas
 │   │   ├── theme.js                                # Cambio de temas, temporadas y modos
 │   │   ├── toasts.js                               # Notificaciones flotantes
 │   │   ├── version.js                              # Muestra la versión leída de version.json
@@ -148,12 +153,14 @@ CE-IPET424/
 │   │   ├── animations.js                           # Animaciones al hacer scroll
 │   │   ├── changelog.js                            # Convierte el CHANGELOG en HTML para el modal
 │   │   ├── font-size.js                            # Ajuste del tamaño de texto
+│   │   ├── gradients.js                            # Gradientes aleatorios en tarjetas
 │   │   ├── shortcuts.js                            # Atajos de teclado Alt + letra
 │   │   └── sound.js                                # Efectos de sonido y su interruptor
 │   └── main.js                                 # Punto de entrada: inicializa todos los módulos
 ├── .gitignore                              # Archivos que Git no sigue
 ├── .nojekyll                               # Evita que GitHub Pages ignore carpetas con guion bajo
 ├── 404.html                                # Página de error 404
+├── aviso-legal.html                        # Aviso legal del sitio: derechos y licencia
 ├── CHANGELOG.md                            # Historial de cambios
 ├── LICENSE                                 # Licencia MIT
 ├── README.md                               # Documentación principal
@@ -168,6 +175,7 @@ CE-IPET424/
 ├── nosotros.html                           # Quiénes somos e integrantes del Centro
 ├── noticias.html                           # Noticias (sección preparada, sin contenido todavía)
 ├── notes.txt                               # Notas personales de trabajo (ignorado por Git)
+├── proyecto-web.html                       # Sobre el proyecto web del C.E.
 ├── proyectos.html                          # Proyectos e iniciativas del Centro
 ├── recursos.html                           # Descargas y enlaces útiles (faltan algunos archivos)
 ├── robots.txt                              # Indicaciones para buscadores (bloquea la indexación)

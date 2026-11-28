@@ -190,31 +190,31 @@ body.pink-mode {
     --rosa3: #ffb4e2;
     --rosa4: #ffdaf1;
 
-    /* BODY (Mantiene la base celeste original) */
+    /* BODY */
     --bg-body: var(--celeste2);
     --text-body: var(--azul1);
     /* PANTALLA DE CARGA */
     --bg-loader-screen: var(--celeste2);
     --text-loader-screen: var(--blanco);
-    /* WHATS NEW VERSION (Toque magenta de acento) */
+    /* WHATS NEW VERSION */
     --bg-whats-new-version: var(--rosa1);
     --text-whats-new-version: var(--blanco);
-    /* CONTENIDO (Degradado celeste mezclado con un toque suave de rosa) */
+    /* CONTENIDO */
     --bg-base: linear-gradient(90deg, var(--rosa4) 0%, var(--blanco) 50%, var(--celeste6) 100%);
     --bg-base-inverted: linear-gradient(-90deg, var(--rosa4) 0%, var(--blanco) 50%, var(--celeste6) 100%);
-    /* LINK (Hover con un toque rosa vibrante) */
+    /* LINK */
     --link: var(--azul1);
     --link-hover: var(--rosa1);
     /* BARRA DE PROGRESO */
     --progress-bar: var(--rosa2);
-    /* TARJETAS (Mezcla armónica de celestes con rosa suave en los degradados) */
+    /* TARJETAS */
     --bg-section-card: linear-gradient(90deg, var(--celeste6) 0%, var(--rosa4) 100%);
     --text-section-card: var(--azul2);
     --bg-subsection-card: linear-gradient(-90deg, var(--celeste6) 0%, var(--rosa3) 100%);
     --text-subsection-card: var(--azul1);
     /* TITULOS */
     --text-titles: var(--azul1);
-    /* BOTONES / ENLACES (Bordes y hover con sutiles tonos rosados) */
+    /* BOTONES */
     --bg-button: var(--blanco);
     --bg-button-hover: var(--rosa2);
     --text-button: var(--azul1);
@@ -225,12 +225,16 @@ body.pink-mode {
     --aside-button-icon: var(--celeste5);
     --bg-scroll-button: var(--rosa2);
     --bg-scroll-button-hover: var(--rosa1);
-    /* INPUTS (Foco destacado en rosa fuerte) */
+    /* LECTOR PDF */
+    --bg-pdf-reader: var(--azul2);
+    --bg-pdf-button: var(--celeste2);
+    --bg-pdf-button-hover: var(--lila1);
+    /* INPUTS */
     --bg-input: var(--blanco);
     --text-input: var(--azul1);
     --border-input: var(--rosa3);
     --border-input-focus: var(--rosa2);
-    /* FOOTER (Degradado de celestes integrando un paso intermedio rosa) */
+    /* FOOTER */
     --bg-footer: linear-gradient(90deg, var(--celeste3) 0%, var(--rosa3) 50%, var(--celeste5) 100%);
     --text-footer: var(--azul1);
     --text-footer-hover: var(--azul4);
@@ -239,7 +243,7 @@ body.pink-mode {
     --bg-toast: var(--rosa3);
     --text-toast: var(--azul1);
     --bg-banner: var(--rosa1);
-    /* SELECTION (Texto seleccionado resaltado en rosa) */
+    /* SELECTION */
     --bg-selection: var(--rosa2);
     --text-selection: var(--blanco);
     /* SCROLLBAR */

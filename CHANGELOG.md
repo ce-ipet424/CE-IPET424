@@ -24,6 +24,14 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - Ruta del favicon en `admin/index.html` arreglada (ahora se muestra)
 - Se eliminó alguna información innecesaria del README
 
+### v0.50.1-alpha (28/11/26)
+
+- Ahora más elementos tienen outline en el modo de alto contraste, y se quitó el border-radius a más elementos en modo codigo
+- Los colores del modal de pdf ahora se manejan con variables y son diferentes en cada tema
+- Nuevo botón de Generar QR en el modal de Compartir Sitio (sin función de momento)
+- Se renombraron algunas clases del header, el modal de pdf y de navegación rápida para mayor consistencia
+- Se actualizó el árbol de archivos/carpetas
+
 ---
 
 ## v0.49.0-alpha - Versión Principal (24/11/26)
