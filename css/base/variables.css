@@ -58,17 +58,24 @@
     --text-subsection-card: var(--azul1);
     /* TITULOS */
     --text-titles: var(--azul1);
-    /* BOTONES / ENLACES */
+    /* BOTONES */
     --bg-button: var(--blanco);
     --bg-button-hover: var(--lila2);
     --text-button: var(--azul1);
     --text-button-hover: var(--azul1);
     --border-button: var(--lila2);
+    /* BOTONES: HEADER */
     --bg-header-icon-hover: var(--celeste5);
+    /* BOTONES: ASIDE */
     --bg-aside-button-hover: rgba(0, 0, 0, 0.1);
     --aside-button-icon: var(--celeste5);
+    /* BOTONES: VOLVER ARRIBA */
     --bg-scroll-button: var(--celeste5);
     --bg-scroll-button-hover: var(--celeste3);
+    /* LECTOR PDF */
+    --bg-pdf-reader: var(--azul2);
+    --bg-pdf-button: var(--celeste2);
+    --bg-pdf-button-hover: var(--lila1);
     /* INPUTS */
     --bg-input: var(--blanco);
     --text-input: var(--azul1);

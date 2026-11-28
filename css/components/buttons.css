@@ -92,66 +92,28 @@ a.button:focus {
         opacity: 0.4;
     }
 }
+
+/* ========================================
+    BOTÓN DE DESCARGA
+======================================== */
 .download-button {
     display: inline-block;
     width: 100%;
     margin-top: var(--space-base);
 }
 
+/* ========================================
+    BOTONES DEL LECTOR DE PDF
+======================================== */
 .pdf-buttons {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-xs);
 }
-
 .button-pdf {
-    border: none;
-    background-color: var(--lila1);
+    border: 2px solid var(--bg-pdf-button-hover);
+    background-color: var(--bg-pdf-button);
 }
 .button-pdf:hover {
-    background-color: var(--celeste2);
+    background-color: var(--bg-pdf-button-hover);
 }
-
-/* ==========================================
-    COLORES INTENSOS PARA BOTONES DE TEMA
-========================================== 
-
-#button-theme {
-    border-color: #0f172a;
-}
-#button-theme:hover {
-    background-color: #0f172a;
-    color: var(--blanco) !important;
-}
-
-#button-high-contrast {
-    border-color: #b45309;
-}
-#button-high-contrast:hover {
-    background-color: #b45309;
-    color: var(--blanco) !important;
-}
-
-#button-code {
-    border-color: #047857;
-}
-#button-code:hover {
-    background-color: #047857;
-    color: var(--blanco) !important;
-}
-
-#button-grayscale {
-    border-color: #334155;
-}
-#button-grayscale:hover {
-    background-color: #334155;
-    color: var(--blanco) !important;
-}
-
-#button-colorblind {
-    border-color: #6d28d9;
-}
-#button-colorblind:hover {
-    background-color: #6d28d9;
-    color: var(--blanco) !important;
-}*/

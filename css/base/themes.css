@@ -34,7 +34,7 @@ body.dark-mode {
     --shadow-subsection-card: 0 4px 16px rgba(1, 76, 199, 0.08);
     /* TITULOS */
     --text-titles: var(--celeste6);
-    /* BOTONES / ENLACES */
+    /* BOTONES */
     --bg-button: var(--celeste2);
     --bg-button-hover: var(--celeste4);
     --text-button: var(--azul1);
@@ -46,6 +46,10 @@ body.dark-mode {
     --aside-button-icon: var(--celeste2);
     --bg-scroll-button: var(--azul4);
     --bg-scroll-button-hover: var(--azul3);
+    /* LECTOR PDF */
+    --bg-pdf-reader: var(--azul2);
+    --bg-pdf-button: var(--celeste2);
+    --bg-pdf-button-hover: var(--lila1);
     /* INPUTS */
     --bg-input: var(--blanco);
     --text-input: var(--azul1);
@@ -124,7 +128,7 @@ body.high-contrast-mode {
     --shadow-subsection-card: none;
     /* TITULOS */
     --text-titles: var(--amarillo);
-    /* BOTONES / ENLACES */
+    /* BOTONES */
     --bg-button: var(--negro);
     --bg-button-hover: var(--amarillo);
     --text-button: var(--amarillo);
@@ -136,6 +140,10 @@ body.high-contrast-mode {
     --aside-button-icon: var(--amarillo);
     --bg-scroll-button: var(--cian);
     --bg-scroll-button-hover: var(--amarillo);
+    /* LECTOR PDF */
+    --bg-pdf-reader: var(--negro);
+    --bg-pdf-button: var(--negro);
+    --bg-pdf-button-hover: var(--amarillo);
     /* INPUTS */
     --bg-input: var(--negro);
     --text-input: var(--blanco);
@@ -172,11 +180,14 @@ body.dark-mode iframe {
     transition: filter 0.3s ease;
 }
 
-body.high-contrast-mode :is(.header-card, .content-card, .subsection-card) {
+body.high-contrast-mode :is(.header-card, .subsection-card, .modal-card, .header-modal-card, .pdf-modal-card) {
     outline: 2px solid var(--cian);
 }
-body.high-contrast-mode :is(.nav-card, .footer-card, .aside-drawer, .section-card) {
+body.high-contrast-mode :is(.nav-card, .footer-card, .aside-drawer, .section-card, .quick-nav-card) {
     outline: 2px solid var(--celeste1);
+}
+body.high-contrast-mode :is(.header-dropdown-content) {
+    outline: 2px solid var(--amarillo);
 }
 
 /* ==========================================
@@ -218,7 +229,7 @@ body.code-mode {
     --shadow-subsection-card: none;
     /* TITULOS */
     --text-titles: var(--verde-terminal);
-    /* BOTONES / ENLACES */
+    /* BOTONES */
     --bg-button: var(--negro2-terminal);
     --bg-button-hover: var(--verde-terminal);
     --text-button: var(--verde-terminal);
@@ -230,6 +241,10 @@ body.code-mode {
     --aside-button-icon: var(--verde-terminal);
     --bg-scroll-button: var(--verde-terminal);
     --bg-scroll-button-hover: var(--cian-terminal);
+    /* LECTOR PDF */
+    --bg-pdf-reader: var(--negro1-terminal);
+    --bg-pdf-button: var(--negro2-terminal2);
+    --bg-pdf-button-hover: var(--verde-terminal);
     /* INPUTS */
     --bg-input: var(--negro2-terminal);
     --text-input: var(--verde-terminal);
@@ -273,6 +288,7 @@ body.code-mode
         .aside-button-toggle,
         .button-scroll-top,
         .header-dropdown,
+        .header-dropdown-content,
         .input,
         iframe,
         ::-webkit-scrollbar

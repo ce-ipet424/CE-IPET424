@@ -137,7 +137,7 @@
     .header-dropdown:hover {
         background-color: var(--bg-widget-hover);
     }
-    .dropdown-content {
+    .header-dropdown-content {
         display: none;
         z-index: 300;
         position: absolute;
@@ -149,17 +149,17 @@
         background: var(--bg-base);
         box-shadow: var(--shadow-section-card-hover);
     }
-    .header-dropdown:hover .dropdown-content {
+    .header-dropdown:hover .header-dropdown-content {
         display: block;
     }
-    .dropdown-content a {
+    .header-dropdown-content a {
         display: block;
         padding: 6px 12px;
         font-size: var(--fs-base);
         text-decoration: none;
         white-space: nowrap;
     }
-    .dropdown-content a:hover {
+    .header-dropdown-content a:hover {
         background: var(--bg-widget);
     }
     /* Cuadrícula 3x2 para los Iconos */
@@ -289,6 +289,17 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-sm);
+}
+
+.modal-body::-webkit-scrollbar {
+    width: 0.3rem;
+}
+.modal-body::-webkit-scrollbar-thumb {
+    border-radius: var(--radius-xs);
+    background-color: var(--scrollbar-thumb);
+}
+.modal-body::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-thumb-hover);
 }
 
 /* ==========================================

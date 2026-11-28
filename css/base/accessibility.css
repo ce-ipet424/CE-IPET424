@@ -83,7 +83,7 @@ body.colorblind-mode {
     --text-subsection-card: var(--blanco-dalt);
     /* TITULOS */
     --text-titles: var(--naranja1-dalt);
-    /* BOTONES / ENLACES */
+    /* BOTONES */
     --bg-button: var(--azul-dalt);
     --bg-button-hover: var(--naranja1-dalt);
     --text-button: var(--blanco-dalt);
@@ -95,6 +95,10 @@ body.colorblind-mode {
     --aside-button-icon: var(--naranja1-dalt);
     --bg-scroll-button: var(--azul-dalt);
     --bg-scroll-button-hover: var(--naranja1-dalt);
+    /* LECTOR PDF */
+    --bg-pdf-reader: var(--azul2);
+    --bg-pdf-button: var(--celeste2);
+    --bg-pdf-button-hover: var(--lila1);
     /* INPUTS */
     --bg-input: var(--negro1-dalt);
     --text-input: var(--blanco-dalt);
