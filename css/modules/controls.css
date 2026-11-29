@@ -29,6 +29,10 @@
     width: 100%;
     gap: var(--space-md);
 }
+.controls-qr {
+    display: flex !important;
+    flex-direction: column !important;
+}
 .customize-panel {
     display: none;
     grid-template-rows: 1fr 1fr;
@@ -52,6 +56,26 @@
 .control-group input[type="color"] {
     width: 100%;
     height: 3.3rem;
+}
+
+.control-group input[type="number"],
+.control-group input[type="file"] {
+    padding: var(--space-sm);
+    border: 2px solid var(--border-input);
+    border-radius: var(--radius-md);
+    background-color: var(--blanco);
+    color: var(--text-input);
+    font-family: inherit;
+}
+.control-group input[type="number"] {
+    text-align: center;
+}
+
+.control-group input[type="number"]:focus,
+.control-group input[type="file"]:focus {
+    border-color: var(--border-input-focus);
+    outline: none;
+    box-shadow: var(--shadow-input-focus);
 }
 
 /* ==========================================

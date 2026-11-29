@@ -43,6 +43,10 @@ export function initHeader() {
                 initLiveSearch();
             }, 100);
         }
+        // Si abrió "Compartir Sitio", inicializamos el botón del QR del sitio
+        if (key === "header-button-share") {
+            initSiteShareQr();
+        }
     };
     const closeModal = () => {
         if (activeSourceContainer && modalBody.hasChildNodes()) {
@@ -130,5 +134,102 @@ async function initLiveSearch() {
             `;
             resultsContainer.appendChild(resultLink);
         });
+    });
+}
+
+let siteQrInstance = null;
+let qrScriptLoadingPromise = null;
+
+function loadQrLibrary() {
+    if (typeof window.QRCodeStyling !== "undefined") {
+        return Promise.resolve();
+    }
+    if (qrScriptLoadingPromise) {
+        return qrScriptLoadingPromise;
+    }
+    qrScriptLoadingPromise = new Promise((resolve, reject) => {
+        const existingScript = document.querySelector('script[src*="qr-code-styling"]');
+        if (existingScript) {
+            existingScript.addEventListener("load", () => resolve(), { once: true });
+            existingScript.addEventListener("error", () => reject(new Error("Error al cargar qr-code-styling")), {
+                once: true,
+            });
+            return;
+        }
+        const script = document.createElement("script");
+        script.src = "assets/libs/qr-code-styling.min.js";
+        script.async = true;
+        script.onload = () => resolve();
+        script.onerror = () => reject(new Error("No se pudo cargar assets/libs/qr-code-styling.min.js"));
+        document.head.appendChild(script);
+    });
+    return qrScriptLoadingPromise;
+}
+
+function initSiteShareQr() {
+    const buttonGenerateQr = document.getElementById("button-generate-qr");
+    const qrWrapper = document.getElementById("site-qr-wrapper");
+    const qrContainer = document.getElementById("site-qr-container");
+    const qrUrlLabel = document.getElementById("site-qr-url");
+    if (!buttonGenerateQr || !qrWrapper || !qrContainer) {
+        return;
+    }
+    if (buttonGenerateQr.dataset.qrBound === "true") {
+        return;
+    }
+    buttonGenerateQr.dataset.qrBound = "true";
+    buttonGenerateQr.addEventListener("click", async () => {
+        try {
+            await loadQrLibrary();
+        } catch (err) {
+            console.error(err);
+            return;
+        }
+        if (typeof window.QRCodeStyling === "undefined") {
+            return;
+        }
+        const currentUrl = window.location.href;
+        const CE_LOGO_PATH = "../../assets/img/favicons/light.png";
+        const presetOptions = {
+            width: 200,
+            height: 200,
+            margin: 8,
+            type: "canvas",
+            data: currentUrl,
+            image: CE_LOGO_PATH,
+            dotsOptions: {
+                color: "#0088ff",
+                type: "rounded",
+            },
+            cornersSquareOptions: {
+                color: "#0088ff",
+                type: "extra-rounded",
+            },
+            cornersDotOptions: {
+                color: "#0088ff",
+                type: "dot",
+            },
+            backgroundOptions: {
+                color: "#ffffff",
+            },
+            imageOptions: {
+                crossOrigin: "anonymous",
+                margin: 2,
+                imageSize: 0.9,
+            },
+            qrOptions: {
+                errorCorrectionLevel: "M",
+            },
+        };
+        qrWrapper.hidden = false;
+        if (qrUrlLabel) {
+            qrUrlLabel.textContent = currentUrl;
+        }
+        if (!siteQrInstance) {
+            siteQrInstance = new window.QRCodeStyling(presetOptions);
+            siteQrInstance.append(qrContainer);
+        } else {
+            siteQrInstance.update(presetOptions);
+        }
     });
 }

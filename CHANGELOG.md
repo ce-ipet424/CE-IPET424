@@ -4,6 +4,21 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.51.0-alpha - Versión Principal (29/11/26)
+
+- Nueva subpágina de herramienta: Generador de QR personalizable y descargable
+    - Se encuentra en `generador-qr.html` y es accesible desde Herramientas o desde el menú el Header
+    - Funciona con los nuevos archivos `qr-code.css`, `qr-code.js` y la nueva librería `qr-code-styling.min.js`
+    - Permite personalizar margen, fondo, colores, formas e incluir un logo en el centro
+    - Tres opciones de descarga: png, jpeg y svg
+    - La subpágina tiene una estructura muy similar a Horarios y Calendario
+- Nuevo botón en el modal de "Compartir Sitio" el cual genera un código QR de la página donde se encuentra
+- Nuevo índice de búsqueda para acceder al generador QR
+- El grid de tarjetas ahora tiene menos separación
+- Se actualizó humans y el árbol de carpetas
+
+---
+
 ## v0.50.0-alpha - Versión Principal Mayor (26/11/26)
 
 - Las tarjetas de que antes manejaban gradientes fijos ahora tienen gradientes aleatorios, con colores y angulos diferentes gracias a una nueva función
@@ -35,7 +50,7 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ### v0.50.2-alpha (28/11/26)
 
-- Se actualizó `MILESTONESmd` y se corrigió una línea del changelog
+- Se actualizó `MILESTONES.md` y se corrigió una línea del changelog
 
 ---
 
@@ -388,7 +403,7 @@ CAMBIOS VARIADOS
 
 ## v0.37.0-alpha - Versión Principal (31/10/26)
 
-- Nuevos módulos de Horarios y Calendario: Visualización Personalización y Descarga
+- Nuevos módulos de Horarios y Calendario: Visualización, Personalización y Descarga
 - Se encuentran en dos nuevas subpáginas a las cuales se accede desde Herramientas
 - Características principales de `horarios.html`:
     - Mapeo de datos dinámico: Carga asíncrona mediante JSON para poblar los cursos de manera automatizada.

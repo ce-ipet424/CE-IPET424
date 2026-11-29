@@ -97,6 +97,7 @@ CE-IPET424/
 │   │   ├── calendar.css                            # Calendario
 │   │   ├── controls.css                            # Paneles de personalización
 │   │   ├── members.css                             # Grilla de integrantes
+│   │   ├── qr-code.css                             # Estilos del código QR
 │   │   └── schedules.css                           # Horarios
 │   └── styles.css                              # Punto de entrada: importa el resto de las hojas
 ├── data/                                   # Contenido del sitio en JSON
@@ -135,6 +136,7 @@ CE-IPET424/
 │   ├── modules/                                # Lógica de subpáginas específicas
 │   │   ├── calendar.js                             # Calendario descargable
 │   │   ├── members.js                              # Carga y muestra a los integrantes
+│   │   ├── qr-code.js                              # Lógica del generador de QR
 │   │   └── schedules.js                            # Horarios: filtros, colores y descarga
 │   ├── ui/                                     # Interfaz: componentes, widgets y temas
 │   │   ├── banners.js                              # Banners de aviso
@@ -168,6 +170,7 @@ CE-IPET424/
 ├── contacto.html                           # Formulario (Google Forms) y datos de contacto
 ├── creditos.html                           # Créditos del equipo de desarrollo
 ├── escuela.html                            # Información institucional de la escuela
+├── generador-qr.html                       # Código QR personalizable
 ├── herramientas.html                       # Herramientas útiles para estudiantes
 ├── horarios.html                           # Horarios con personalización y descarga
 ├── humans.txt                              # Créditos del equipo y datos técnicos del sitio
