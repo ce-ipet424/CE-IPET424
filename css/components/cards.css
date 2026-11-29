@@ -61,5 +61,5 @@ h6 {
 .grid-cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-base);
+    column-gap: var(--space-base);
 }

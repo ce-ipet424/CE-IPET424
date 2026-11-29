@@ -29,7 +29,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                         |
 | :-------------------------- | :------------------------------ |
-| Versión actual              | 0.50-alpha (26/11/2026)         |
+| Versión actual              | 0.51-alpha (29/11/2026)         |
 | Inicio del desarrollo       | 7 de agosto de 2026             |
 | Lanzamiento previsto (v1.0) | 9 de marzo de 2027              |
 | Fase                        | Alpha                           |
@@ -50,6 +50,7 @@ La fase alpha significa que el sitio ya funciona, pero algunas secciones todaví
 | `recursos.html`     | Descargas, símbolos patrios, mapas, teléfonos de emergencia y guías rápidas                        |
 | `contacto.html`     | Formulario de consultas (Google Forms), canales oficiales y ubicación                              |
 | `escuela.html`      | Información institucional del IPET N° 424 y sus especialidades                                     |
+| `generador-qr.html` | Generador de código QR personalizable, con descarga                                                |
 | `herramientas.html` | Herramientas y utilidades para estudiantes                                                         |
 | `proyectos.html`    | Proyectos, talleres, torneos y acción social del Centro                                            |
 | `noticias.html`     | Sección de noticias preparada, todavía sin contenido                                               |
@@ -138,7 +139,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
 
-La última versión, 0.50.0-alpha, añadió un nuevo modal de navegación rápida, gradientes aleatorios para las tarjetas (basados en ángulos y paletas de colores), y cambió estilos de elementos.
+La última versión, 0.51-alpha, añadió una nueva herramienta: generador de QR personalizable y descargable, así como una nueva opción de compartir un QR del sitio.
 
 ## Datos personales
 

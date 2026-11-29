@@ -60,6 +60,7 @@
                 <div class="header-dropdown-content" data-random-gradient>
                     <a href="horarios.html">Horarios</a>
                     <a href="calendario.html">Calendario</a>
+                    <a href="generador-qr.html">Código QR</a>
                 </div>
             </div>
             <div class="header-dropdown" id="dropdown-proyecto">
@@ -281,6 +282,10 @@
 
 <div id="content-share" class="modal-source-content" style="display: none">
     <button id="button-copy-link" class="button config-button button-copy-link">Copiar enlace web</button>
-    <button id="button-generate-qr" class="button config-button button-generate-qr">Generar código QR</button>
     <button id="button-share" class="button config-button button-share">Compartir sitio</button>
+    <button id="button-generate-qr" class="button config-button button-generate-qr">Generar código QR</button>
+    <div id="site-qr-wrapper" class="site-qr-wrapper" hidden>
+        <div id="site-qr-container" class="site-qr-container"></div>
+        <p id="site-qr-url" class="site-qr-url"></p>
+    </div>
 </div>

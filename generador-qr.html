@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <!-- ETIQUETAS META -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="robots" content="noindex, nofollow" />
+        <meta
+            name="description"
+            content="Crea, personaliza y descarga tus horarios de cursada por curso del IPET N° 424. Ajusta colores, oculta profesores y exporta en PNG o PDF."
+        />
+        <meta name="theme-color" id="theme-color" content="#0088FF" />
+        <!-- TITULO DE LA PESTAÑA Y FAVICON -->
+        <title>Generador de QR | Centro de Estudiantes IPET N° 424</title>
+        <link rel="icon" id="favicon" type="image/png" href="assets/img/favicons/light.png" sizes="any" />
+        <!-- CSS -->
+        <link rel="stylesheet" href="css/styles.css" />
+        <link rel="stylesheet" href="css/modules/qr-code.css" />
+        <link rel="stylesheet" href="css/modules/controls.css" />
+        <!-- JAVASCRIPT -->
+        <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/modules/qr-code.js"></script>
+        <script defer src="assets/libs/qr-code-styling.min.js"></script>
+    </head>
+
+    <body>
+        <!-- PANTALLA DE CARGA -->
+        <div id="loader-screen" class="loader-screen">
+            <div id="loader-content" class="loader-content">
+                <div id="loader-spinner" class="loader-spinner"></div>
+                <h2 id="loader-title">Generador de QR</h2>
+                <div id="loader-subtext"><p>Cargando...</p></div>
+            </div>
+        </div>
+        <!-- HEADER: TÍTULO, NAVEGACIÓN Y OPCIONES -->
+        <div id="header-container" class="header-container"></div>
+        <!-- PANEL LATERAL DE NOVEDADES -->
+        <div id="aside-news-container" class="aside-news-container"></div>
+        <!-- PANEL LATERAL DE WIDGETS -->
+        <div id="aside-widgets-container" class="aside-widgets-container"></div>
+        <!-- CONTENEDOR PRINCIPAL -->
+        <main id="main-content" class="main-content">
+            <!-- SECCIÓN: GENERADOR Y PERSONALIZADOR DE QR -->
+            <section id="qr-generator" class="section-card qr-section" data-random-gradient>
+                <h2>Generador y Personalizador de QR</h2>
+                <p class="text paragraph">
+                    Ingresá un enlace o texto, ajustá los colores y el estilo de los puntos, y descargá tu código QR.
+                </p>
+
+                <div class="qr-full-container">
+                    <!-- Controles (reutilizando clases de controls.css) -->
+                    <div class="controls-panel" data-random-gradient>
+                        <div class="controls-top-row controls-qr" id="controls-top-row">
+                            <div class="control-group">
+                                <label for="input-qr-data">Enlace o texto</label>
+                                <input
+                                    type="text"
+                                    id="input-qr-data"
+                                    class="input qr-input"
+                                    placeholder="https://..."
+                                />
+                            </div>
+                            <!-- Formato y descarga -->
+                            <div class="control-group">
+                                <label for="button-download-qr">Formato y descarga</label>
+                                <div class="two-inputs">
+                                    <select id="select-qr-format">
+                                        <option value="png" selected>PNG</option>
+                                        <option value="jpeg">JPEG</option>
+                                        <option value="svg">SVG</option>
+                                    </select>
+                                    <button type="button" id="button-download-qr" class="button">Descargar</button>
+                                </div>
+                            </div>
+                            <div class="control-group">
+                                <label for="button-toggle-customize">Opciones de diseño</label>
+                                <button
+                                    type="button"
+                                    id="button-toggle-customize"
+                                    class="button button-toggle-customize"
+                                >
+                                    Personalizar <span class="arrow">▾</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- CONTENEDOR DINÁMICO DEL QR -->
+                    <div id="qr-preview-wrapper" class="qr-preview-wrapper">
+                        <div id="qr-container" class="qr-container"></div>
+                        <p id="qr-placeholder" class="placeholder-text">
+                            Escribí un enlace o texto arriba para generar el código QR.
+                        </p>
+                    </div>
+                </div>
+
+                <div id="customize-panel" class="customize-panel qr-customize-panel is-open">
+                    <!-- Imagen de logo subida por el usuario -->
+                    <div class="control-group">
+                        <label for="input-qr-image">Logo (opcional)</label>
+                        <input type="file" id="input-qr-image" class="qr-file-input" accept="image/*" />
+                        <button type="button" id="button-clear-image" class="button button-small">Quitar</button>
+                    </div>
+
+                    <!-- Margen general del QR -->
+                    <div class="control-group">
+                        <label for="input-qr-margin">Margen del QR</label>
+                        <input type="number" id="input-qr-margin" class="qr-number-input" min="0" max="60" value="12" />
+                    </div>
+
+                    <!-- Fondo: solo color -->
+                    <div class="control-group">
+                        <label for="color-qr-bg">Color de fondo</label>
+                        <input type="color" id="color-qr-bg" value="#ffffff" />
+                    </div>
+
+                    <!-- Puntos: estilo y color -->
+                    <div class="control-group">
+                        <label for="select-dots-type">Estilo de puntos</label>
+                        <div class="two-inputs">
+                            <select id="select-dots-type">
+                                <option value="square">Cuadrado</option>
+                                <option value="dots">Circulo</option>
+                                <option value="rounded" selected>Redondeado</option>
+                                <option value="extra-rounded">Redondeado 2</option>
+                                <option value="classy">Clásico</option>
+                                <option value="classy-rounded">Clásico 2</option>
+                            </select>
+                            <input type="color" id="color-qr-dots" value="#0088ff" />
+                        </div>
+                    </div>
+
+                    <!-- Cuadrados de esquinas: estilo y color -->
+                    <div class="control-group">
+                        <label for="select-corners-square-type">Cuadrados de esquinas</label>
+                        <div class="two-inputs">
+                            <select id="select-corners-square-type">
+                                <option value="square">Cuadrado</option>
+                                <option value="dots">Circulo</option>
+                                <option value="rounded" selected>Redondeado</option>
+                            </select>
+                            <input type="color" id="color-corners-square" value="#0088ff" />
+                        </div>
+                    </div>
+
+                    <!-- Puntos de esquinas: estilo y color -->
+                    <div class="control-group">
+                        <label for="select-corners-dot-type">Puntos de esquinas</label>
+                        <div class="two-inputs">
+                            <select id="select-corners-dot-type">
+                                <option value="square">Cuadrado</option>
+                                <option value="dots">Circulo</option>
+                                <option value="rounded" selected>Redondeado</option>
+                            </select>
+                            <input type="color" id="color-corners-dot" value="#0088ff" />
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- PIE DE PÁGINA -->
+        <div id="footer-container" class="footer-container"></div>
+        <!-- BOTÓN DE VOLVER ARRIBA -->
+        <button class="button-round button-scroll-top" id="button-scroll-top" aria-label="Volver arriba">↑</button>
+        <!-- VENTANA MODAL DE ACEPTAR TÉRMINOS -->
+        <div id="modal-terms-container" class="modal-terms-container"></div>
+        <!-- VENTANA MODAL "EN DESARROLLO" -->
+        <div id="modal-in-dev-container" class="modal-in-dev-container"></div>
+        <!-- VENTANA MODAL DE NOVEDADES -->
+        <div id="modal-whats-new-container" class="modal-whats-new-container"></div>
+        <!-- PANEL DE NAVEGACIÓN RÁPIDA -->
+        <div id="modal-quick-nav-container" class="modal-quick-nav-container"></div>
+        <!-- MODAL DE LECTOR DE PDF -->
+        <div id="modal-pdf-reader-container" class="modal-pdf-reader-container"></div>
+    </body>
+</html>
