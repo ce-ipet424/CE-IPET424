@@ -449,3 +449,37 @@
     font-size: 0.78rem;
     font-family: inherit;
 }
+
+/* ==========================================
+    ESTILOS DEL MODAL DE COMPARTIR // QR
+========================================== */
+.site-qr-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin-top: 12px;
+    padding: 12px;
+    gap: 8px;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+.site-qr-wrapper[hidden] {
+    display: none;
+}
+
+.site-qr-container canvas,
+.site-qr-container svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.site-qr-url {
+    margin: 0;
+    color: #1e293b;
+    font-size: 0.85rem;
+    text-align: center;
+    word-break: break-all;
+}

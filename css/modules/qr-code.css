@@ -1,0 +1,66 @@
+/* ==========================================
+    MÓDULO GENERADOR DE QR
+========================================== */
+.qr-section {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm) var(--space-base);
+}
+
+.qr-customize-panel {
+    grid-template-rows: auto;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.qr-checkbox {
+    width: 2rem;
+    height: 2rem;
+    margin: 0 auto;
+    accent-color: var(--celeste2);
+    cursor: var(--cursor-hover);
+}
+
+.qr-preview-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: auto;
+    gap: var(--space-sm);
+    border-radius: var(--radius-md);
+    background-color: var(--claro2);
+}
+.qr-container canvas,
+.qr-container svg {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    max-height: 20rem;
+    margin: 0;
+    padding: 0;
+    border-radius: var(--radius-sm);
+}
+
+.placeholder-text {
+    font-style: italic;
+    text-align: center;
+    opacity: 0.75;
+}
+
+.qr-customize-panel.is-open {
+    display: grid;
+    grid-template-rows: auto;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+}
+
+.qr-full-container {
+    display: grid;
+    grid-template-columns: 4fr 5fr;
+    width: 100%;
+    gap: var(--space-md);
+}
+.two-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xs);
+}

@@ -217,5 +217,12 @@
         "url": "https://github.com/ce-ipet424/CE-IPET424/blob/main/docs/MILESTONES.md",
         "description": "Registro de los hitos en el desarrollo de la web.",
         "keywords": ["hitos", "logros", "metas", "historial", "versiones", "desarrollo", "docs"]
+    },
+    {
+        "title": "Generador de Código QR",
+        "type": "Herramienta",
+        "url": "generador-qr.html",
+        "description": "Diseñá y personalizá tu propio código QR.",
+        "keywords": ["qr", "codigo", "codigoqr", "generador", "personalizar", "generador de qr"]
     }
 ]
