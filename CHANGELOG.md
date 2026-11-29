@@ -17,6 +17,10 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - El grid de tarjetas ahora tiene menos separación
 - Se actualizó humans y el árbol de carpetas
 
+### v0.51.1-alpha (29/11/26)
+
+- Se quitó el outline rojo de los elementos (error)
+
 ---
 
 ## v0.50.0-alpha - Versión Principal Mayor (26/11/26)
