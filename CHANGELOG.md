@@ -31,6 +31,10 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - Se eliminó el `user-select: none` a los títulos y textos
 - Se actualizó el árbol de carpetas
 
+### v0.52.1-alpha (30/11/26)
+
+- Se agregó border-radius y se eliminó el borde interno de los `input[type="color"]`
+
 ---
 
 ## v0.51.0-alpha - Versión Principal (29/11/26)
