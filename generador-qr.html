@@ -7,7 +7,7 @@
         <meta name="robots" content="noindex, nofollow" />
         <meta
             name="description"
-            content="Crea, personaliza y descarga tus horarios de cursada por curso del IPET N° 424. Ajusta colores, oculta profesores y exporta en PNG o PDF."
+            content="Crea, personaliza y descarga códigos QR personalizados. Ajusta colores, formas y exporta en PNG JPEG o SVG."
         />
         <meta name="theme-color" id="theme-color" content="#0088FF" />
         <!-- TITULO DE LA PESTAÑA Y FAVICON -->
@@ -55,7 +55,7 @@
                                 <label for="input-qr-data">Enlace o texto</label>
                                 <input
                                     type="text"
-                                    id="input-qr-data"
+                                    id="input-qr-data input"
                                     class="input qr-input"
                                     placeholder="https://..."
                                 />
@@ -64,7 +64,7 @@
                             <div class="control-group">
                                 <label for="button-download-qr">Formato y descarga</label>
                                 <div class="two-inputs">
-                                    <select id="select-qr-format">
+                                    <select class="select" id="select-qr-format">
                                         <option value="png" selected>PNG</option>
                                         <option value="jpeg">JPEG</option>
                                         <option value="svg">SVG</option>
@@ -85,7 +85,7 @@
                         </div>
                     </div>
                     <!-- CONTENEDOR DINÁMICO DEL QR -->
-                    <div id="qr-preview-wrapper" class="qr-preview-wrapper">
+                    <div id="qr-preview-container" class="qr-preview-container">
                         <div id="qr-container" class="qr-container"></div>
                         <p id="qr-placeholder" class="placeholder-text">
                             Escribí un enlace o texto arriba para generar el código QR.
@@ -97,27 +97,34 @@
                     <!-- Imagen de logo subida por el usuario -->
                     <div class="control-group">
                         <label for="input-qr-image">Logo (opcional)</label>
-                        <input type="file" id="input-qr-image" class="qr-file-input" accept="image/*" />
+                        <input type="file" id="input-qr-image" class="qr-file-input input" accept="image/*" />
                         <button type="button" id="button-clear-image" class="button button-small">Quitar</button>
                     </div>
 
                     <!-- Margen general del QR -->
                     <div class="control-group">
                         <label for="input-qr-margin">Margen del QR</label>
-                        <input type="number" id="input-qr-margin" class="qr-number-input" min="0" max="60" value="12" />
+                        <input
+                            type="number"
+                            id="input-qr-margin input"
+                            class="qr-number-input input"
+                            min="0"
+                            max="60"
+                            value="12"
+                        />
                     </div>
 
                     <!-- Fondo: solo color -->
                     <div class="control-group">
                         <label for="color-qr-bg">Color de fondo</label>
-                        <input type="color" id="color-qr-bg" value="#ffffff" />
+                        <input type="color" id="color-qr-bg input-color" value="#ffffff" />
                     </div>
 
                     <!-- Puntos: estilo y color -->
                     <div class="control-group">
                         <label for="select-dots-type">Estilo de puntos</label>
                         <div class="two-inputs">
-                            <select id="select-dots-type">
+                            <select class="select" id="select-dots-type">
                                 <option value="square">Cuadrado</option>
                                 <option value="dots">Circulo</option>
                                 <option value="rounded" selected>Redondeado</option>
@@ -125,7 +132,7 @@
                                 <option value="classy">Clásico</option>
                                 <option value="classy-rounded">Clásico 2</option>
                             </select>
-                            <input type="color" id="color-qr-dots" value="#0088ff" />
+                            <input type="color" id="color-qr-dots input-color" value="#0088ff" />
                         </div>
                     </div>
 
@@ -133,12 +140,12 @@
                     <div class="control-group">
                         <label for="select-corners-square-type">Cuadrados de esquinas</label>
                         <div class="two-inputs">
-                            <select id="select-corners-square-type">
+                            <select class="select" id="select-corners-square-type">
                                 <option value="square">Cuadrado</option>
                                 <option value="dots">Circulo</option>
                                 <option value="rounded" selected>Redondeado</option>
                             </select>
-                            <input type="color" id="color-corners-square" value="#0088ff" />
+                            <input type="color" id="color-corners-square input-color" value="#0088ff" />
                         </div>
                     </div>
 
@@ -146,12 +153,12 @@
                     <div class="control-group">
                         <label for="select-corners-dot-type">Puntos de esquinas</label>
                         <div class="two-inputs">
-                            <select id="select-corners-dot-type">
+                            <select class="select" id="select-corners-dot-type">
                                 <option value="square">Cuadrado</option>
                                 <option value="dots">Circulo</option>
                                 <option value="rounded" selected>Redondeado</option>
                             </select>
-                            <input type="color" id="color-corners-dot" value="#0088ff" />
+                            <input type="color" id="color-corners-dot input-color" value="#0088ff" />
                         </div>
                     </div>
                 </div>

@@ -1,7 +1,7 @@
 /* ==========================================
     MÓDULO DE DESCARGA DE HORARIOS
 ========================================== */
-.schedule-grid {
+.schedule-container {
     display: grid;
     grid-template-columns: 95px repeat(5, 1fr);
     min-height: 45vh;
@@ -21,8 +21,9 @@
     --break-bg: #cbd5e1; /* Lila/Grisáceo para Recreo */
     --subject-bg: #ffffff; /* Blanco para Materias */
 }
-.schedule-grid > .placeholder-text {
+.schedule-container > .placeholder-text {
     grid-column: 1 / -1;
+    color: var(--azul1);
 }
 .schedule-header {
     padding: 10px;
@@ -40,6 +41,7 @@
     padding: 8px;
     border-radius: 6px;
     background-color: var(--time-bg);
+    color: var(--azul1);
     font-weight: bold;
     font-size: 0.75em;
     text-align: center;
@@ -61,6 +63,7 @@
     line-height: 1.1;
 }
 .subject-name {
+    color: var(--azul1);
     font-weight: bold;
     font-size: 0.85em;
 }
@@ -68,7 +71,7 @@
     color: var(--gris1);
     font-size: 0.75em;
 }
-.schedule-grid.no-teachers .teacher-name {
+.schedule-container.no-teachers .teacher-name {
     display: none;
 }
 .schedule-break-row {

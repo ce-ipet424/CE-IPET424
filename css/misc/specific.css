@@ -26,31 +26,7 @@
     text-decoration: underline;
 }
 
-@media (min-width: 1024px) {
-    .iframe-container {
-        display: flex;
-        justify-content: center;
-    }
-    .subpages {
-        box-sizing: border-box;
-        display: grid;
-        grid-template-columns: repeat(5, 1fr);
-        align-items: stretch;
-        width: 100%;
-        max-width: 100%;
-        gap: var(--space-sm);
-    }
-    .subpages li {
-        display: flex;
-        width: 100%;
-    }
-    .subpages-link {
-        box-sizing: border-box;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 100%;
-        text-align: center;
-        white-space: nowrap;
-    }
+.iframe-container {
+    display: flex;
+    justify-content: center;
 }

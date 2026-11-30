@@ -4,6 +4,35 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.52.0-alpha - Versión Principal (30/11/26)
+
+- Nueva subpágina de herramienta: Herramientas de Texto (editores y contadores)
+- Se encuentra en `editor-texto.html` y es accesible desde Herramientas o desde el menú el Header
+    - Funciona con los nuevos archivos `editor-texto.css` y `editor-texto.js`
+    - Permite personalizar quitar espacios y líneas, cambiar la capitalización, entre otras
+    - Posee contador de caracteres, líneas, tiempo estimado de lectura, etc
+- Los enlaces del nav ya no usan transform al hacer hover sino que se les pone un nuevo subrayado con animación
+- Nueva animación para los acordeones desplegables
+- Nueva opción de búsqueda para el Editor de Texto
+- Se agregó un color a los gradientes de modo claro y oscuro
+- Se cambió el texto y label del botón de Personalizar en Horarios y Calendario
+- Se agregó outline a muchos objetos que faltaban en modo Alto Contraste
+- Se quitó el border-radius a muchos elementos que aún lo tenían en modo Código
+- Se modificaron algunos colores en alto contraste, modo código y oscuro que antes eran iguales al modo claro
+- Se renombraron muchas clases en calendario, qr, header y horarios para mayor consistencia
+- Nueva clase en la flecha del botón de scroll
+- Se cambió el color del icono del botón del aside
+- Se eliminaron variables innecesarias y se agregaron otras en el header
+- Los archivos `scrollbar.css`, `pdf-reader.css`, `quick-nav.css` y `loader.css` se movieron a la nueva carpeta `css/global` ya que son elementos únicos que no se reutilizan
+- Se actualizaron las rutas
+- Se añadieron nuevas clases a los select, inputs numéricos y de color
+- Se modificaron los estilos del input de color
+- Los estilos de los select, inputs numéricos y de color ahora se encuentran en `inputs.css`
+- Se eliminó el `user-select: none` a los títulos y textos
+- Se actualizó el árbol de carpetas
+
+---
+
 ## v0.51.0-alpha - Versión Principal (29/11/26)
 
 - Nueva subpágina de herramienta: Generador de QR personalizable y descargable

@@ -16,3 +16,29 @@
     outline: none;
     box-shadow: var(--shadow-input-focus);
 }
+
+.select {
+    padding: var(--space-sm);
+    border: 2px solid var(--border-input);
+    border-radius: var(--radius-md);
+    outline: none;
+    background-color: var(--bg-input);
+    color: var(--text-input);
+    font-family: inherit;
+    cursor: var(--pointer);
+}
+
+input[type="color"] {
+    padding: var(--space-2xs);
+    border: 2px solid var(--border-input);
+    outline: none;
+    background-color: var(--bg-input);
+    color: var(--text-input);
+    font-family: inherit;
+    cursor: var(--pointer);
+}
+input[type="color"]:focus {
+    border-color: var(--border-input-focus);
+    outline: none;
+    box-shadow: var(--shadow-input-focus);
+}

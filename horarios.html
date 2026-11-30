@@ -50,7 +50,7 @@
                     <div class="controls-top-row" id="controls-top-row">
                         <div class="control-group">
                             <label for="select-year">Curso</label>
-                            <select id="select-year">
+                            <select class="select" id="select-year">
                                 <option value="1-A">1° A</option>
                                 <option value="1-B">1° B</option>
                                 <option value="2-A">2° A</option>
@@ -69,16 +69,16 @@
                             </select>
                         </div>
                         <div class="control-group">
-                            <label for="button-toggle-customize">Abrir panel de opciones</label>
+                            <label for="button-toggle-customize">Personalizar diseño</label>
                             <button type="button button-toggle-customize" id="button-toggle-customize" class="button">
-                                Personalizar
+                                Abrir panel de opciones
                             </button>
                         </div>
                     </div>
                     <div id="customize-panel" class="customize-panel">
                         <div class="control-group">
                             <label for="select-font">Tipografía</label>
-                            <select id="select-font">
+                            <select class="select" id="select-font">
                                 <option value="Nunito">Nunito</option>
                                 <option value="Nunito Sans">Nunito Sans</option>
                                 <option value="Arial">Arial</option>
@@ -468,7 +468,7 @@
                         </div>
                         <div class="control-group">
                             <label for="select-format">Formato de descarga</label>
-                            <select id="select-format">
+                            <select class="select" id="select-format">
                                 <option value="image" selected>Imagen PNG</option>
                                 <option value="pdf">Documento PDF</option>
                             </select>
@@ -478,15 +478,10 @@
                             <label for="button-download-schedule">Exportar archivo</label>
                             <button id="button-download-schedule" class="button">Descargar horario</button>
                         </div>
-                        <!-- Botón para resetear valores
-                            <div class="control-group">
-                                <label for="button-reset-defaults">Resetear</label>
-                                <button type="button" id="button-reset-defaults" class="button button-small">⟲</button>
-                            </div> -->
                     </div>
                 </div>
                 <!-- CONTENEDOR DINÁMICO: Aquí es donde JavaScript dibujará el CSS Grid -->
-                <div id="schedule-container" class="schedule-grid">
+                <div id="schedule-container" class="schedule-container">
                     <p class="placeholder-text">Seleccioná un curso arriba para ver su horario.</p>
                 </div>
             </section>

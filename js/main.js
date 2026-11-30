@@ -72,7 +72,6 @@ window.addEventListener("scroll", () => {
         window.requestAnimationFrame(() => {
             const asides = document.querySelectorAll(".aside-drawer");
             const footer = document.querySelector("#footer-container") || document.querySelector("footer");
-
             if (asides.length && footer) {
                 const footerRect = footer.getBoundingClientRect();
                 const windowHeight = window.innerHeight;

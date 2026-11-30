@@ -8,12 +8,12 @@ const DISABLED_CLASSES = ["high-contrast-mode", "code-mode"];
 // Dos paletas por modo: palette1 (más suave/base) y palette2 (más intensa/acento)
 const MODE_PALETTES = {
     light: {
-        palette1: ["#a8e4fa", "#ffffff"],
-        palette2: ["#50c9f5", "#7cd7f8", "#ab89fc", "#00c4ff"],
+        palette1: ["#a8e4fa", "#fff", "#7cd7f8"],
+        palette2: ["#50c9f5", "#7cd7f8", "#ab89fc", "#00c4ff", "#0088ff"],
     },
     dark: {
-        palette1: ["#000745", "#010f8f", "#012eab"],
-        palette2: ["#000745", "#010f8f", "#012eab"],
+        palette1: ["#000745", "#010f8f"],
+        palette2: ["#000745", "#010f8f", "#012eab", "#000423"],
     },
     colorblind: {
         palette1: ["#0b131e", "#121d2d", "#080d14", "#1a293d", "#22344d"],
@@ -32,8 +32,8 @@ const MODE_PALETTES = {
         palette2: ["#ffb703", "#fb8500", "#004e7c", "#38bdf8"],
     },
     pink: {
-        palette1: ["#a8e4fa", "#fff"],
-        palette2: ["#50c9f5", "#7cd7f8", "#ab89fc", "#00c4ff", "#ffdaf1", "#ffb4e2"],
+        palette1: ["#a8e4fa", "#fff", "#7cd7f8"],
+        palette2: ["#50c9f5", "#7cd7f8", "#00c4ff", "#ffdaf1", "#ffb4e2", "#0088ff"],
     },
 };
 

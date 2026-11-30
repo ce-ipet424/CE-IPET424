@@ -8,10 +8,6 @@
     max-width: 95%;
     margin: var(--space-xs) auto;
     gap: var(--space-base);
-    /*padding: var(--space-base) var(--space-lg);
-    border-radius: var(--radius-2xl);
-    background: var(--bg-base);
-    box-shadow: var(--shadow-base);*/
 }
 
 @media (min-width: 1024px) {

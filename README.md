@@ -29,7 +29,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                         |
 | :-------------------------- | :------------------------------ |
-| Versión actual              | 0.51-alpha (29/11/2026)         |
+| Versión actual              | 0.52-alpha (30/11/2026)         |
 | Inicio del desarrollo       | 7 de agosto de 2026             |
 | Lanzamiento previsto (v1.0) | 9 de marzo de 2027              |
 | Fase                        | Alpha                           |
@@ -49,6 +49,7 @@ La fase alpha significa que el sitio ya funciona, pero algunas secciones todaví
 | `tramites.html`     | Trámites, formularios y documentos escolares                                                       |
 | `recursos.html`     | Descargas, símbolos patrios, mapas, teléfonos de emergencia y guías rápidas                        |
 | `contacto.html`     | Formulario de consultas (Google Forms), canales oficiales y ubicación                              |
+| `editor-texto.html` | Herramientas de edición y contador de texto                                                        |
 | `escuela.html`      | Información institucional del IPET N° 424 y sus especialidades                                     |
 | `generador-qr.html` | Generador de código QR personalizable, con descarga                                                |
 | `herramientas.html` | Herramientas y utilidades para estudiantes                                                         |
@@ -94,7 +95,7 @@ Las imágenes se suben a través de Cloudinary, configurado como Media Library e
 
 El sitio usa HTML5 semántico, CSS3 con variables y módulos por carpeta, y JavaScript ES6+ con módulos nativos del navegador. No hay dependencias instaladas con npm ni paso de compilación.
 
-Las librerías html2canvas y jsPDF están incluidas en `assets/libs/`. Las tipografías están en `assets/fonts/` en formato .woff2, así que el sitio no depende de Google Fonts.
+Las librerías html2canvas, jsPDF y qr-code-styling están incluidas en `assets/libs/`. Las tipografías están en `assets/fonts/` en formato .woff2, así que el sitio no depende de Google Fonts.
 
 Algunos servicios externos forman parte del funcionamiento:
 
@@ -139,7 +140,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
 
-La última versión, 0.51-alpha, añadió una nueva herramienta: generador de QR personalizable y descargable, así como una nueva opción de compartir un QR del sitio.
+La última versión, 0.52-alpha, añadió una nueva herramienta: editor y contador de texto, para ajustar estilos y contar variables. También modificó y arregló muchos estilos y variables.
 
 ## Datos personales
 

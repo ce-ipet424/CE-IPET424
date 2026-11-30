@@ -75,7 +75,7 @@ export function initButtons() {
             const isVisible = customizePanel.style.display === "grid";
             // Si está visible lo ocultamos, si está oculto lo mostramos como "flex"
             customizePanel.style.display = isVisible ? "none" : "grid";
-            buttonToggleCustomize.textContent = isVisible ? "Personalizar" : "Cerrar Panel";
+            buttonToggleCustomize.textContent = isVisible ? "Abrir panel de opciones" : "Cerrar panel";
         });
     }
     // ==========================================

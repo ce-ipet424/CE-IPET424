@@ -21,7 +21,7 @@
 .control-group span {
     font-weight: bold;
     text-align: center;
-    cursor: var(--cursor-default);
+    cursor: var(--default);
 }
 .controls-top-row {
     display: grid;
@@ -42,40 +42,13 @@
     gap: var(--space-md);
     border-top: 1px solid rgba(0, 0, 0, 0.1);
 }
-.control-group select,
-.control-group input[type="color"] {
-    padding: var(--space-sm);
-    border: 2px solid var(--border-input);
-    border-radius: var(--radius-md);
-    outline: none;
-    background-color: var(--blanco);
-    color: var(--text-input);
-    font-family: inherit;
-    cursor: var(--cursor-hover);
-}
+
 .control-group input[type="color"] {
     width: 100%;
     height: 3.3rem;
 }
-
-.control-group input[type="number"],
-.control-group input[type="file"] {
-    padding: var(--space-sm);
-    border: 2px solid var(--border-input);
-    border-radius: var(--radius-md);
-    background-color: var(--blanco);
-    color: var(--text-input);
-    font-family: inherit;
-}
 .control-group input[type="number"] {
     text-align: center;
-}
-
-.control-group input[type="number"]:focus,
-.control-group input[type="file"]:focus {
-    border-color: var(--border-input-focus);
-    outline: none;
-    box-shadow: var(--shadow-input-focus);
 }
 
 /* ==========================================
@@ -109,7 +82,7 @@
     height: 2rem;
     border: 2px solid rgba(0, 0, 0, 0.15);
     border-radius: var(--radius-full);
-    cursor: var(--cursor-hover);
+    cursor: var(--pointer);
     transition:
         transform 0.2s ease,
         box-shadow 0.2s ease;
@@ -148,7 +121,7 @@
     border: 1px solid rgba(0, 0, 0, 0.15);
     border-radius: var(--radius-xs);
     font-size: var(--fs-xs);
-    cursor: var(--cursor-hover);
+    cursor: var(--pointer);
     transition: transform 0.1s ease;
 }
 .color-swatch:hover {
@@ -167,5 +140,5 @@
     margin-right: var(--space-xs);
     accent-color: var(--celeste2);
     vertical-align: middle;
-    cursor: var(--cursor-hover);
+    cursor: var(--pointer);
 }
