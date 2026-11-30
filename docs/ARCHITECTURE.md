@@ -76,13 +76,14 @@ CE-IPET424/
 │   │   ├── buttons.css                             # Botones
 │   │   ├── cards.css                               # Tarjetas
 │   │   ├── inputs.css                              # Campos de formulario y controles
-│   │   ├── loader.css                              # Pantalla de carga
 │   │   ├── modals.css                              # Ventanas modales
-│   │   ├── pdf-reader.css                          # Lector de pdf
-│   │   ├── quick-nav.css                           # Navegación rápida
-│   │   ├── scrollbar.css                           # Barra de desplazamiento
 │   │   ├── toasts.css                              # Notificaciones flotantes
 │   │   └── widgets.css                             # Widgets del panel lateral
+│   ├── global/                                 # Estilos de componentes únicos
+│   │   ├── loader.css                              # Pantalla de carga
+│   │   ├── pdf-reader.css                          # Lector de pdf
+│   │   ├── quick-nav.css                           # Navegación rápida
+│   │   └── scrollbar.css                           # Barra de desplazamiento
 │   ├── layout/                                 # Estructura general de la página
 │   │   ├── asides.css                              # Paneles laterales
 │   │   ├── content.css                             # Contenedor principal
@@ -96,6 +97,7 @@ CE-IPET424/
 │   ├── modules/                                # Estilos de subpáginas con lógica propia
 │   │   ├── calendar.css                            # Calendario
 │   │   ├── controls.css                            # Paneles de personalización
+│   │   ├── text-tools.css                        # Herramientas de texto
 │   │   ├── members.css                             # Grilla de integrantes
 │   │   ├── qr-code.css                             # Estilos del código QR
 │   │   └── schedules.css                           # Horarios
@@ -135,6 +137,7 @@ CE-IPET424/
 │   │   └── terminal.js                             # Terminal de consola
 │   ├── modules/                                # Lógica de subpáginas específicas
 │   │   ├── calendar.js                             # Calendario descargable
+│   │   ├── text-tools.js                           # Editor y herramientas de texto
 │   │   ├── members.js                              # Carga y muestra a los integrantes
 │   │   ├── qr-code.js                              # Lógica del generador de QR
 │   │   └── schedules.js                            # Horarios: filtros, colores y descarga
@@ -169,6 +172,7 @@ CE-IPET424/
 ├── calendario.html                         # Calendario descargable
 ├── contacto.html                           # Formulario (Google Forms) y datos de contacto
 ├── creditos.html                           # Créditos del equipo de desarrollo
+├── editor-texto.html                       # Herramientas de editor y contador de texto
 ├── escuela.html                            # Información institucional de la escuela
 ├── generador-qr.html                       # Código QR personalizable
 ├── herramientas.html                       # Herramientas útiles para estudiantes

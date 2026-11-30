@@ -12,7 +12,13 @@
 @import "base/typography.css";
 @import "base/accessibility.css";
 
-/* COMPONENTES DE UI Y UTILIDADES */
+/* COMPONENTES ÚNICOS */
+@import "global/loader.css";
+@import "global/scrollbar.css";
+@import "global/pdf-reader.css";
+@import "global/quick-nav.css";
+
+/* COMPONENTES REUTILIZABLES */
 @import "components/loader.css";
 @import "components/scrollbar.css";
 @import "components/banners.css";
@@ -23,8 +29,6 @@
 @import "components/cards.css";
 @import "components/accordion.css";
 @import "components/widgets.css";
-@import "components/pdf-reader.css";
-@import "components/quick-nav.css";
 
 /* ESTRUCTURA Y LAYOUT */
 @import "layout/header.css";
@@ -33,7 +37,7 @@
 @import "layout/asides.css";
 @import "layout/footer.css";
 
-/* ESTILOS ESPECÍFICAS */
+/* ESTILOS ESPECÍFICOS */
 @import "misc/specific.css";
 @import "misc/error.css";
 @import "misc/extras.css";

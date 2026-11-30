@@ -59,7 +59,7 @@ a.button:focus {
     height: 50px;
     border: none;
     background-color: var(--bg-scroll-button);
-    color: var(--text-button);
+    color: var(--arrow-button-scroll);
     font-size: var(--fs-lg);
     opacity: 0;
     transition: var(--transition-fade);

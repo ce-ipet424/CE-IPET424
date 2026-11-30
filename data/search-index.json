@@ -224,5 +224,12 @@
         "url": "generador-qr.html",
         "description": "Diseñá y personalizá tu propio código QR.",
         "keywords": ["qr", "codigo", "codigoqr", "generador", "personalizar", "generador de qr"]
+    },
+    {
+        "title": "Herramientas de Texto",
+        "type": "Herramienta",
+        "url": "texto.html",
+        "description": "Contador de palabras, caracteres, tiempo de lectura.",
+        "keywords": ["texto", "contar", "palabras", "caracteres", "lectura", "herrameintas de texto"]
     }
 ]

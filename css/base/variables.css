@@ -68,10 +68,11 @@
     --bg-header-icon-hover: var(--celeste5);
     /* BOTONES: ASIDE */
     --bg-aside-button-hover: rgba(0, 0, 0, 0.1);
-    --aside-button-icon: var(--celeste5);
+    --aside-button-icon: var(--celeste3);
     /* BOTONES: VOLVER ARRIBA */
     --bg-scroll-button: var(--celeste5);
     --bg-scroll-button-hover: var(--celeste3);
+    --arrow-button-scroll: var(--azul1);
     /* LECTOR PDF */
     --bg-pdf-reader: var(--azul2);
     --bg-pdf-button: var(--celeste2);
