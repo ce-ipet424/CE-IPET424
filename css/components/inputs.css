@@ -27,15 +27,51 @@
     font-family: inherit;
     cursor: var(--pointer);
 }
+/* .select,
+.select::picker(select) {
+    appearance: base-select;
+    gap: var(--space-md);
+}
 
+.select::picker(select) {
+    position-area: block-end span-inline-end;
+    position-try-fallbacks: flip-block;
+    margin-top: 6px;
+    padding: var(--space-sm);
+    border: none;
+    border-radius: var(--radius-sm);
+    background: var(--blanco);
+    box-shadow: var(--shadow-subsection-card);
+}
+
+.select::picker(select) option {
+    padding: var(--space-md);
+    border-radius: var((--radius-xs));
+}
+select::picker-icon {
+    color: #555;
+    font-size: 0.75rem; /* achica la flechita por defecto
+    transition: transform 0.2s ease;
+}
+ */
+/* Opcional: que gire 180° cuando abrís el menú
+select:open::picker-icon {
+    transform: rotate(180deg);
+}
+ */
 input[type="color"] {
     padding: var(--space-2xs);
     border: 2px solid var(--border-input);
+    border-radius: var(--radius-md);
     outline: none;
     background-color: var(--bg-input);
     color: var(--text-input);
     font-family: inherit;
     cursor: var(--pointer);
+}
+input[type="color"]::-webkit-color-swatch {
+    border: none;
+    border-radius: var(--radius-sm); /* igual o un toque menor que el input */
 }
 input[type="color"]:focus {
     border-color: var(--border-input-focus);
