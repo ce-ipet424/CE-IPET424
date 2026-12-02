@@ -54,17 +54,17 @@ export function initTextTools() {
     const statLines = document.getElementById("stat-lines");
     const statReadingTime = document.getElementById("stat-reading-time");
 
-    const btnCleanPdfBreaks = document.getElementById("btn-clean-pdf-breaks");
-    const btnCleanSpaces = document.getElementById("btn-clean-spaces");
-    const btnCleanEmptyLines = document.getElementById("btn-clean-empty-lines");
+    const buttonCleanPdfBreaks = document.getElementById("button-clean-pdf-breaks");
+    const buttonCleanSpaces = document.getElementById("button-clean-spaces");
+    const buttonCleanEmptyLines = document.getElementById("button-clean-empty-lines");
 
-    const btnCaseUpper = document.getElementById("btn-case-upper");
-    const btnCaseLower = document.getElementById("btn-case-lower");
-    const btnCaseSentence = document.getElementById("btn-case-sentence");
-    const btnCaseTitle = document.getElementById("btn-case-title");
+    const buttonCaseUpper = document.getElementById("button-case-upper");
+    const buttonCaseLower = document.getElementById("button-case-lower");
+    const buttonCaseSentence = document.getElementById("button-case-sentence");
+    const buttonCaseTitle = document.getElementById("button-case-title");
 
-    const btnCopyText = document.getElementById("btn-copy-text");
-    const btnClearText = document.getElementById("btn-clear-text");
+    const buttonCopyText = document.getElementById("button-copy-text");
+    const buttonClearText = document.getElementById("button-clear-text");
 
     function updateStats() {
         const value = textarea.value;
@@ -92,7 +92,7 @@ export function initTextTools() {
     }
 
     // Une saltos de línea simples (típicos de copiar de un PDF), conservando párrafos dobles
-    btnCleanPdfBreaks?.addEventListener("click", () => {
+    buttonCleanPdfBreaks?.addEventListener("click", () => {
         applyTransform((text) =>
             text
                 .replace(/\r\n|\r/g, "\n")
@@ -102,7 +102,7 @@ export function initTextTools() {
     });
 
     // Colapsa espacios y tabulaciones repetidas dentro de cada línea
-    btnCleanSpaces?.addEventListener("click", () => {
+    buttonCleanSpaces?.addEventListener("click", () => {
         applyTransform((text) =>
             text
                 .split("\n")
@@ -112,7 +112,7 @@ export function initTextTools() {
     });
 
     // Elimina líneas en blanco o con solo espacios
-    btnCleanEmptyLines?.addEventListener("click", () => {
+    buttonCleanEmptyLines?.addEventListener("click", () => {
         applyTransform((text) =>
             text
                 .split(/\r\n|\r|\n/)
@@ -121,28 +121,28 @@ export function initTextTools() {
         );
     });
 
-    btnCaseUpper?.addEventListener("click", () => applyTransform((text) => text.toUpperCase()));
-    btnCaseLower?.addEventListener("click", () => applyTransform((text) => text.toLowerCase()));
-    btnCaseSentence?.addEventListener("click", () => applyTransform(toSentenceCase));
-    btnCaseTitle?.addEventListener("click", () => applyTransform(toTitleCase));
+    buttonCaseUpper?.addEventListener("click", () => applyTransform((text) => text.toUpperCase()));
+    buttonCaseLower?.addEventListener("click", () => applyTransform((text) => text.toLowerCase()));
+    buttonCaseSentence?.addEventListener("click", () => applyTransform(toSentenceCase));
+    buttonCaseTitle?.addEventListener("click", () => applyTransform(toTitleCase));
 
-    btnCopyText?.addEventListener("click", async () => {
+    buttonCopyText?.addEventListener("click", async () => {
         if (!textarea.value) return;
-        const originalText = btnCopyText.textContent;
+        const originalText = buttonCopyText.textContent;
         try {
             await navigator.clipboard.writeText(textarea.value);
-            btnCopyText.textContent = "¡Copiado!";
+            buttonCopyText.textContent = "¡Copiado!";
         } catch {
             textarea.select();
             document.execCommand("copy");
-            btnCopyText.textContent = "¡Copiado!";
+            buttonCopyText.textContent = "¡Copiado!";
         }
         setTimeout(() => {
-            btnCopyText.textContent = originalText;
+            buttonCopyText.textContent = originalText;
         }, 1500);
     });
 
-    btnClearText?.addEventListener("click", () => {
+    buttonClearText?.addEventListener("click", () => {
         textarea.value = "";
         updateStats();
         textarea.focus();

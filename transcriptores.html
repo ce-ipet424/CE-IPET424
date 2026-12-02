@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <!-- ETIQUETAS META -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="robots" content="noindex, nofollow" />
+        <meta
+            name="description"
+            content="Transcriptor interactivo a código Morse y Braille para estudiantes y docentes del IPET N° 424."
+        />
+        <meta name="theme-color" id="theme-color" content="#0088FF" />
+        <!-- TITULO DE LA PESTAÑA Y FAVICON -->
+        <title>Transcriptores de Texto | Centro de Estudiantes IPET N° 424</title>
+        <link rel="icon" id="favicon" type="image/png" href="assets/img/favicons/light.png" sizes="any" />
+        <!-- CSS -->
+        <link rel="stylesheet" href="css/styles.css" />
+        <link rel="stylesheet" href="css/modules/controls.css" />
+        <link rel="stylesheet" href="css/modules/transcribers.css" />
+        <!-- JAVASCRIPT -->
+        <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/modules/transcribers.js"></script>
+    </head>
+
+    <body>
+        <!-- PANTALLA DE CARGA -->
+        <div id="loader-screen" class="loader-screen">
+            <div id="loader-content" class="loader-content">
+                <div id="loader-spinner" class="loader-spinner"></div>
+                <h2 id="loader-title">Transcriptores</h2>
+                <div id="loader-subtext"><p>Cargando...</p></div>
+            </div>
+        </div>
+        <!-- HEADER: TÍTULO, NAVEGACIÓN Y OPCIONES -->
+        <div id="header-container" class="header-container"></div>
+        <!-- PANEL LATERAL DE NOVEDADES -->
+        <div id="aside-news-container" class="aside-news-container"></div>
+        <!-- PANEL LATERAL DE WIDGETS -->
+        <div id="aside-widgets-container" class="aside-widgets-container"></div>
+        <!-- CONTENEDOR PRINCIPAL -->
+        <main id="main-content" class="main-content">
+            <section id="transcriptores" class="transcriptores-section section-card" data-random-gradient>
+                <h2>Transcriptores: Código Morse y Braille</h2>
+                <p class="subtitle-section paragraph text">
+                    Convertí texto a código Morse (con reproducción de sonido) o prepará transcripciones a Braille.
+                </p>
+
+                <!-- SELECTOR DE MODO Y DIRECCIÓN (MORSE / BRAILLE) -->
+                <div class="controls-panel" data-random-gradient>
+                    <div class="controls-top-row" id="controls-top-row">
+                        <div class="control-group">
+                            <label for="select-transcriber-mode">Modo de transcripción</label>
+                            <select class="select" id="select-transcriber-mode">
+                                <option value="morse" selected>Código Morse</option>
+                                <option value="braille">Braille</option>
+                            </select>
+                        </div>
+                        <div class="control-group">
+                            <label for="select-transcriber-direction">Dirección</label>
+                            <select class="select" id="select-transcriber-direction">
+                                <option value="to-code" selected>Texto → Transcripción</option>
+                                <option value="from-code">Transcripción → Texto</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PANEL ACTIVO: CÓDIGO MORSE -->
+                <div id="panel-morse" class="transcriber-panel is-active">
+                    <div class="controls-panel" data-random-gradient>
+                        <div class="control-group">
+                            <label for="input-morse-source">Entrada</label>
+                            <textarea
+                                id="input-morse-source"
+                                class="transcriber-textarea textarea"
+                                rows="5"
+                                placeholder="Escribí un mensaje (ej: Hola IPET 424) o pegá código Morse (ej: .... --- .-.. .- / .. .--. . - / ....- ..--- ....-)..."
+                            ></textarea>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="output-morse-result">Resultado</label>
+                            <textarea
+                                id="output-morse-result"
+                                class="transcriber-textarea transcriber-output textarea"
+                                rows="5"
+                                readonly
+                                placeholder="Acá aparecerá la transcripción..."
+                            ></textarea>
+                        </div>
+
+                        <div class="transcriber-actions-row">
+                            <button type="button" id="btn-morse-play" class="button button-small">
+                                ▶ Reproducir audio
+                            </button>
+                            <button type="button" id="btn-morse-stop" class="button button-small">■ Detener</button>
+                            <button type="button" id="btn-morse-copy" class="button button-small">
+                                Copiar resultado
+                            </button>
+                            <button type="button" id="btn-morse-clear" class="button button-small">Limpiar</button>
+                        </div>
+                    </div>
+
+                    <!-- GUÍA RÁPIDA DE MORSE -->
+                    <div class="transcriber-guide-card">
+                        <h3>Guía rápida de Código Morse</h3>
+                        <p class="transcriber-hint">
+                            Separar letras con un espacio y palabras con <code>/</code> (ej:
+                            <code>.--. .- / .--. . -</code>). El audio se genera en el navegador con Web Audio API sin
+                            archivos externos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- PANEL BRAILLE BIDIRECCIONAL -->
+                <div id="panel-braille" class="transcriber-panel" hidden>
+                    <div class="controls-panel" data-random-gradient>
+                        <div class="control-group">
+                            <label for="input-braille-source">Entrada</label>
+                            <textarea
+                                id="input-braille-source"
+                                class="transcriber-textarea textarea"
+                                rows="5"
+                                placeholder="Escribí un texto (ej: Hola 123) o pegá Braille Unicode (ej: ⠓⠕⠇⠁) o puntos (ej: 1,2,5 1,3,5 1,2,3 1)..."
+                            ></textarea>
+                        </div>
+
+                        <div id="braille-output-container" class="braille-output-container">
+                            <p class="placeholder-text">
+                                Escribí un texto o pegá Braille arriba para ver la transcripción.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+        <!-- PIE DE PÁGINA -->
+        <div id="footer-container" class="footer-container"></div>
+        <!-- BOTÓN DE VOLVER ARRIBA -->
+        <button class="button-round button-scroll-top" id="button-scroll-top" aria-label="Volver arriba">↑</button>
+        <!-- VENTANA MODAL DE ACEPTAR TÉRMINOS -->
+        <div id="modal-terms-container" class="modal-terms-container"></div>
+        <!-- VENTANA MODAL "EN DESARROLLO" -->
+        <div id="modal-in-dev-container" class="modal-in-dev-container"></div>
+        <!-- VENTANA MODAL DE NOVEDADES -->
+        <div id="modal-whats-new-container" class="modal-whats-new-container"></div>
+        <!-- PANEL DE NAVEGACIÓN RÁPIDA -->
+        <div id="modal-quick-nav-container" class="modal-quick-nav-container"></div>
+        <!-- MODAL DE LECTOR DE PDF -->
+        <div id="modal-pdf-reader-container" class="modal-pdf-reader-container"></div>
+    </body>
+</html>
