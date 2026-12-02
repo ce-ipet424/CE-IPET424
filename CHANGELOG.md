@@ -27,6 +27,11 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - Nueva opción de búsqueda para el transcriptor de texto
 - Se corrigió el enlace de búsqueda del Editor de Texto
 
+### v0.53.3-alpha (02/12/26)
+
+- Ahora `escuela.html` incluye el mapa de placeholder y `tramites.html` todos los pdf descargables
+- Nuevo archivo `css/misc/home.css` vacío de momento
+
 ---
 
 ## v0.52.0-alpha - Versión Principal (30/11/26)
