@@ -7,7 +7,7 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 ## v0.53.0-alpha - Versión Principal (02/12/26)
 
 - Nueva subpágina de herramienta: Transcriptores de Texto (Código Morse y Braille)
-- Se encuentra en `transcriptores.html` y es accesible desde Herramientas o desde el menú el Header
+- Se encuentra en `transcriptores.html` y es accesible desde el menú el Header
     - Funciona con los nuevos archivos `transcribers.css` y `transcribers.js`
     - Permite transcribir texto a Código Morse o Braille y viceversa, y copiar el resultado
 - Los enlaces de navegación del Header ahora tienen un título más extenso
@@ -19,6 +19,18 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - Nueva variable de color para los elementos de info en la subpáginas de herramientas
 - Se corrigieron muchos estilos en modo Oscuro, Alto Contraste y Código en las recientes subpáginas
 - Nuevas clases para manejar estos colores
+
+### v0.53.2-alpha (02/12/26)
+
+- El menú de `herramientas.html` ahora dirige a las diferentes tarjetas de herramientas
+- Nueva tarjeta en `herramientas.html` para acceder al Transcriptor
+- Nueva opción de búsqueda para el transcriptor de texto
+- Se corrigió el enlace de búsqueda del Editor de Texto
+
+### v0.53.3-alpha (02/12/26)
+
+- Ahora `escuela.html` incluye el mapa de placeholder y `tramites.html` todos los pdf descargables
+- Nuevo archivo `css/misc/home.css` vacío de momento
 
 ---
 

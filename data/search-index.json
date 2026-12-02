@@ -228,8 +228,15 @@
     {
         "title": "Herramientas de Texto",
         "type": "Herramienta",
-        "url": "texto.html",
+        "url": "editor-texto.html",
         "description": "Contador de palabras, caracteres, tiempo de lectura.",
         "keywords": ["texto", "contar", "palabras", "caracteres", "lectura", "herrameintas de texto"]
+    },
+    {
+        "title": "Transcriptores de Texto",
+        "type": "Herramienta",
+        "url": "transcriptores.html",
+        "description": "Transcripción de texto a Código Morse y Braille.",
+        "keywords": ["texto", "transcribir", "morse", "braille", "transcriptores", "herramientas"]
     }
 ]
