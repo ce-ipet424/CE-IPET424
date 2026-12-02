@@ -17,6 +17,17 @@
     box-shadow: var(--shadow-input-focus);
 }
 
+.textarea {
+    padding: var(--space-sm);
+    border: 2px solid var(--border-input);
+    border-radius: var(--radius-md);
+    background-color: var(--bg-input);
+    color: var(--text-input);
+    caret-color: var(--text-input);
+    cursor: var(--text);
+    resize: vertical;
+}
+
 .select {
     padding: var(--space-sm);
     border: 2px solid var(--border-input);

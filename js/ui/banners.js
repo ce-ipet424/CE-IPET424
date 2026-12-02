@@ -25,13 +25,24 @@ export function initBanners() {
         }
     });
     // Banner de sin conexión a internet (offline toast)
+    // Banner de sin conexión a internet (offline toast)
     function offlineBanner() {
         let banner = document.getElementById("offline-banner");
         if (!banner) {
             banner = document.createElement("div");
             banner.id = "offline-banner";
             banner.className = "offline-banner";
-            banner.textContent = "Sin conexión a internet. Mostrando versión guardada.";
+
+            const icon = document.createElement("img");
+            icon.src = "../../assets/img/icons/no-wifii.svg"; // ajustá la ruta a tu archivo
+            icon.alt = "";
+            icon.setAttribute("aria-hidden", "true");
+            icon.className = "offline-banner-icon";
+
+            const text = document.createElement("span");
+            text.textContent = "Sin conexión a internet. Mostrando versión guardada.";
+
+            banner.append(icon, text);
             document.body.prepend(banner);
         }
         return banner;

@@ -97,10 +97,11 @@ CE-IPET424/
 │   ├── modules/                                # Estilos de subpáginas con lógica propia
 │   │   ├── calendar.css                            # Calendario
 │   │   ├── controls.css                            # Paneles de personalización
-│   │   ├── text-tools.css                        # Herramientas de texto
 │   │   ├── members.css                             # Grilla de integrantes
 │   │   ├── qr-code.css                             # Estilos del código QR
-│   │   └── schedules.css                           # Horarios
+│   │   ├── schedules.css                           # Horarios
+│   │   ├── text-tools.css                          # Herramientas de texto
+│   │   └── transcribers.js                         # Transcriptores
 │   └── styles.css                              # Punto de entrada: importa el resto de las hojas
 ├── data/                                   # Contenido del sitio en JSON
 │   ├── days.json                               # Efemérides
@@ -137,10 +138,11 @@ CE-IPET424/
 │   │   └── terminal.js                             # Terminal de consola
 │   ├── modules/                                # Lógica de subpáginas específicas
 │   │   ├── calendar.js                             # Calendario descargable
-│   │   ├── text-tools.js                           # Editor y herramientas de texto
 │   │   ├── members.js                              # Carga y muestra a los integrantes
 │   │   ├── qr-code.js                              # Lógica del generador de QR
-│   │   └── schedules.js                            # Horarios: filtros, colores y descarga
+│   │   ├── schedules.js                            # Horarios: filtros, colores y descarga
+│   │   ├── transcribers.js                         # Transcriptores morse y Braille
+│   │   └── text-tools.js                           # Editor y herramientas de texto
 │   ├── ui/                                     # Interfaz: componentes, widgets y temas
 │   │   ├── banners.js                              # Banners de aviso
 │   │   ├── buttons.js                              # Botones, paneles laterales y clima
@@ -187,7 +189,9 @@ CE-IPET424/
 ├── recursos.html                           # Descargas y enlaces útiles (faltan algunos archivos)
 ├── robots.txt                              # Indicaciones para buscadores (bloquea la indexación)
 ├── terminos.html                           # Términos y condiciones de uso
-└── tramites.html                           # Trámites y formularios en PDF
+├── tramites.html                           # Trámites y formularios en PDF
+└── transcriptores.html                     # Transcriptores de texto a Morse o Braille
+
 ```
 
 ## Cómo se conectan las piezas

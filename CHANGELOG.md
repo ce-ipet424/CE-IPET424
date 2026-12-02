@@ -4,11 +4,23 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.53.0-alpha - Versión Principal (02/12/26)
+
+- Nueva subpágina de herramienta: Transcriptores de Texto (Código Morse y Braille)
+- Se encuentra en `transcriptores.html` y es accesible desde Herramientas o desde el menú el Header
+    - Funciona con los nuevos archivos `transcribers.css` y `transcribers.js`
+    - Permite transcribir texto a Código Morse o Braille y viceversa, y copiar el resultado
+- Los enlaces de navegación del Header ahora tienen un título más extenso
+- Se actualizó el árbol de carpetas y el README
+- Nuevo icono de advertencia en `assets/img/icons/` para incluir en el futuro en el Banner de Sin Conexión
+
+---
+
 ## v0.52.0-alpha - Versión Principal (30/11/26)
 
 - Nueva subpágina de herramienta: Herramientas de Texto (editores y contadores)
 - Se encuentra en `editor-texto.html` y es accesible desde Herramientas o desde el menú el Header
-    - Funciona con los nuevos archivos `editor-texto.css` y `editor-texto.js`
+    - Funciona con los nuevos archivos `text-tools.css` y `text-tools.js`
     - Permite personalizar quitar espacios y líneas, cambiar la capitalización, entre otras
     - Posee contador de caracteres, líneas, tiempo estimado de lectura, etc
 - Los enlaces del nav ya no usan transform al hacer hover sino que se les pone un nuevo subrayado con animación
