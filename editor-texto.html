@@ -52,40 +52,46 @@
                         <label for="input-text-editor">Texto de trabajo</label>
                         <textarea
                             id="input-text-editor"
-                            class="text-editor-textarea"
+                            class="text-editor-textarea textarea"
                             rows="9"
                             placeholder="Escribí o pegá acá tu texto, borrador o fragmento copiado de un PDF..."
                         ></textarea>
                     </div>
 
-                    <div class="text-actions-panel">
+                    <div class="text-actions-panel" data-random-gradient="">
                         <div class="control-group text-actions-group">
                             <span class="text-actions-title">Limpieza</span>
-                            <button type="button" id="btn-clean-pdf-breaks" class="button button-small">
+                            <button type="button" id="button-clean-pdf-breaks" class="button button-small">
                                 Unir saltos de PDF
                             </button>
-                            <button type="button" id="btn-clean-spaces" class="button button-small">
+                            <button type="button" id="button-clean-spaces" class="button button-small">
                                 Quitar espacios extra
                             </button>
-                            <button type="button" id="btn-clean-empty-lines" class="button button-small">
+                            <button type="button" id="button-clean-empty-lines" class="button button-small">
                                 Quitar líneas vacías
                             </button>
                         </div>
 
                         <div class="control-group text-actions-group">
                             <span class="text-actions-title">Mayúsculas y minúsculas</span>
-                            <button type="button" id="btn-case-upper" class="button button-small">MAYÚSCULAS</button>
-                            <button type="button" id="btn-case-lower" class="button button-small">minúsculas</button>
-                            <button type="button" id="btn-case-sentence" class="button button-small">
+                            <button type="button" id="button-case-upper" class="button button-small">MAYÚSCULAS</button>
+                            <button type="button" id="button-case-lower" class="button button-small">minúsculas</button>
+                            <button type="button" id="button-case-sentence" class="button button-small">
                                 Tipo oración
                             </button>
-                            <button type="button" id="btn-case-title" class="button button-small">Capitalizar</button>
+                            <button type="button" id="button-case-title" class="button button-small">
+                                Capitalizar
+                            </button>
                         </div>
 
                         <div class="control-group text-actions-group">
                             <span class="text-actions-title">Portapapeles</span>
-                            <button type="button" id="btn-copy-text" class="button button-small">Copiar texto</button>
-                            <button type="button" id="btn-clear-text" class="button button-small">Limpiar todo</button>
+                            <button type="button" id="button-copy-text" class="button button-small">
+                                Copiar texto
+                            </button>
+                            <button type="button" id="button-clear-text" class="button button-small">
+                                Limpiar todo
+                            </button>
                         </div>
                     </div>
                 </div>

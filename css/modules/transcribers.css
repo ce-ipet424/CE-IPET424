@@ -33,12 +33,11 @@
 .transcriber-guide-card {
     padding: var(--space-md);
     border-radius: var(--radius-md);
-    background-color: var(--claro2);
+    background-color: var(--bg-editor-info);
 }
 .transcriber-guide-card h3 {
     margin-top: 0;
     margin-bottom: var(--space-xs);
-    font-size: var(--fs-base);
 }
 .transcriber-hint {
     margin: 0;
@@ -50,7 +49,7 @@
     min-height: 120px;
     padding: var(--space-md);
     border-radius: var(--radius-md);
-    background-color: var(--claro2);
+    background-color: var(--bg-editor-info);
 }
 .braille-toolbar {
     display: flex;
@@ -66,7 +65,7 @@
     padding: var(--space-sm);
     border: 2px solid var(--border-input);
     border-radius: var(--radius-md);
-    background-color: var(--blanco);
+    background-color: var(--bg-input);
     color: var(--text-input);
     font-size: var(--fs-lg);
     line-height: 1.6;
@@ -87,7 +86,7 @@
     padding: 0.45rem 0.35rem;
     gap: 0.3rem;
     border-radius: var(--radius-sm);
-    background-color: var(--blanco);
+    background-color: var(--bg-input);
     box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
     color: var(--text-input);
 }
@@ -97,7 +96,6 @@
     grid-template-columns: repeat(2, 0.55rem);
     gap: 0.22rem;
 }
-
 .braille-dot {
     width: 0.55rem;
     height: 0.55rem;
@@ -105,12 +103,10 @@
     border-radius: var(--radius-full);
     background-color: transparent;
 }
-
 .braille-dot.is-active {
     border-color: var(--link);
     background-color: var(--link);
 }
-
 .braille-cell-char {
     font-weight: bold;
     font-size: var(--fs-xs);

@@ -14,6 +14,12 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - Se actualizó el árbol de carpetas y el README
 - Nuevo icono de advertencia en `assets/img/icons/` para incluir en el futuro en el Banner de Sin Conexión
 
+### v0.53.1-alpha (02/12/26)
+
+- Nueva variable de color para los elementos de info en la subpáginas de herramientas
+- Se corrigieron muchos estilos en modo Oscuro, Alto Contraste y Código en las recientes subpáginas
+- Nuevas clases para manejar estos colores
+
 ---
 
 ## v0.52.0-alpha - Versión Principal (30/11/26)

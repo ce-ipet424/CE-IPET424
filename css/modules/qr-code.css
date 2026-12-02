@@ -20,7 +20,7 @@
     min-height: auto;
     gap: var(--space-sm);
     border-radius: var(--radius-md);
-    background-color: var(--claro2);
+    background-color: var(--bg-editor-info);
 }
 .qr-container canvas,
 .qr-container svg {
@@ -34,7 +34,7 @@
 }
 
 .placeholder-text {
-    color: var(--azul1);
+    color: var(--text);
     font-style: italic;
     text-align: center;
     opacity: 0.75;

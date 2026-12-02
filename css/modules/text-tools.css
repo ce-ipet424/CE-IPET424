@@ -6,13 +6,11 @@
     flex-direction: column;
     gap: var(--space-md);
 }
-
 .text-stats-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-sm);
 }
-
 .text-stat-card {
     display: flex;
     flex-direction: column;
@@ -21,55 +19,37 @@
     padding: var(--space-sm);
     gap: 0.2rem;
     border-radius: var(--radius-md);
-    background-color: var(--claro2);
+    background-color: var(--bg-editor-info);
     text-align: center;
 }
-
 .text-stat-value {
     color: var(--link);
     font-weight: bold;
     font-size: var(--fs-lg);
 }
-
 .text-stat-label {
     font-size: var(--fs-xs);
     opacity: 0.85;
 }
-
 .text-editor-textarea {
     width: 100%;
     min-height: 200px;
-    padding: var(--space-sm);
-    border: 2px solid var(--border-input);
-    border-radius: var(--radius-md);
-    background-color: var(--blanco);
-    color: var(--text-input);
     font-size: var(--fs-base);
     line-height: 1.5;
     font-family: inherit;
-    resize: vertical;
 }
-
-.text-editor-textarea:focus {
-    border-color: var(--link);
-    outline: none;
-}
-
 .text-actions-panel {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     padding: var(--space-md);
     gap: var(--space-md);
     border-radius: var(--radius-md);
-    background-color: var(--claro2);
 }
-
 .text-actions-group {
     display: flex;
     flex-direction: column;
     gap: var(--space-xs);
 }
-
 .text-actions-title {
     font-weight: bold;
     font-size: var(--fs-sm);

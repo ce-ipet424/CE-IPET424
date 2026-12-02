@@ -27,6 +27,11 @@
     cursor: var(--text);
     resize: vertical;
 }
+.textarea:focus {
+    border-color: var(--border-input-focus);
+    outline: none;
+    box-shadow: var(--shadow-input-focus);
+}
 
 .select {
     padding: var(--space-sm);
@@ -82,7 +87,7 @@ input[type="color"] {
 }
 input[type="color"]::-webkit-color-swatch {
     border: none;
-    border-radius: var(--radius-sm); /* igual o un toque menor que el input */
+    border-radius: var(--radius-sm);
 }
 input[type="color"]:focus {
     border-color: var(--border-input-focus);

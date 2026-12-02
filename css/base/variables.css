@@ -80,8 +80,8 @@
     /* INPUTS */
     --bg-input: var(--blanco);
     --text-input: var(--azul1);
-    --border-input: var(--lila2);
-    --border-input-focus: var(--celeste2);
+    --border-input: var(--lila1);
+    --border-input-focus: var(--celeste1);
     /* FOOOTER */
     --bg-footer: linear-gradient(90deg, var(--celeste4) 0%, var(--celeste1) 100%);
     --text-footer: var(--azul1);
@@ -102,6 +102,8 @@
     --bg-widget-hover: rgba(129, 129, 129, 0.3);
     --text-widget: var(--azul1);
     --border-widget: rgba(129, 129, 129, 0.2);
+    /* MÓDULOS */
+    --bg-editor-info: var(--claro2);
 
     /* ==========================================================================
     TIPOGRAFÍAS Y ESCALA (FONT-SIZE)

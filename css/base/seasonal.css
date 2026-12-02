@@ -60,6 +60,9 @@ body.mistery-mode {
     --bg-widget: rgba(28, 20, 39, 0.7);
     --text-widget: var(--text-misterio-claro);
     --border-widget: var(--acento-misterio-morado);
+    /* MÓDULOS */
+    --bg-editor-info: var(--claro2);
+    /* PATRÓN DE FONDO */
 }
 
 /* ==========================================
@@ -119,6 +122,9 @@ body.holidays-mode {
     --bg-widget: rgba(17, 53, 36, 0.7);
     --text-widget: var(--text-navidad-claro);
     --border-widget: var(--acento-navidad-dorado);
+    /* MÓDULOS */
+    --bg-editor-info: var(--claro2);
+    /* PATRÓN DE FONDO */
 }
 
 /* ==========================================
@@ -178,6 +184,9 @@ body.summer-mode {
     --bg-widget: rgba(0, 119, 182, 0.4);
     --text-widget: var(--text-summer-claro);
     --border-widget: var(--text-summer-gris);
+    /* MÓDULOS */
+    --bg-editor-info: var(--claro2);
+    /* PATRÓN DE FONDO */
 }
 
 /* ==========================================
@@ -253,4 +262,7 @@ body.pink-mode {
     --bg-widget: rgba(255, 182, 193, 0.25);
     --text-widget: var(--azul1);
     --border-widget: rgba(255, 105, 180, 0.3);
+    /* MÓDULOS */
+    --bg-editor-info: var(--claro2);
+    /* PATRÓN DE FONDO */
 }
