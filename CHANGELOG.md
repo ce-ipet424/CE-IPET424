@@ -4,6 +4,22 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.54.0-alpha - Versión Principal (02/12/26)
+
+- Rework del Index (página principal):
+    - Todo el contenido anterior fue removido
+    - Ahora las diferentes tarjetas dan información sobre el sitio completo y dirigen a las subpáginas
+    - Organización y dinamismo con `home.css` y `home.js`
+    - Nuevas variables únicas en `home.css` para controlar tamaños únicos del Index (de momento)
+    - Aparece la mascota por primera vez en una página regular
+    - Aclaración: el plan es seguir reworkeando las subpáginas con la misma estética que el index
+- Los gradientes de modo claro y rosa ya no incluyen el celeste más oscuro, y el de modo oscuro ya no incluye el azul más oscuro
+- Se arregló el tamaño del modal de navegación rápida
+- Las tarjetas de secciones y subsecciones tienen mayor padding
+- Se actualizó el árbol de carpetas, humans y robots
+
+---
+
 ## v0.53.0-alpha - Versión Principal (02/12/26)
 
 - Nueva subpágina de herramienta: Transcriptores de Texto (Código Morse y Braille)
