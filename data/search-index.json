@@ -63,6 +63,13 @@
         "keywords": ["herramientas", "horarios", "calendarios", "generador", "utilidades"]
     },
     {
+        "title": "Feriados y Efemérides",
+        "type": "Página",
+        "url": "feriados-y-efemerides.html",
+        "description": "Calendario de feriados y efemérides nacionales/mundiales.",
+        "keywords": ["feriados", "efemerides", "calendario", "escolar", "fechas"]
+    },
+    {
         "title": "Créditos",
         "type": "Página",
         "url": "creditos.html",

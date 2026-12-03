@@ -42,6 +42,7 @@ body.dark-mode {
     --border-button: var(--celeste2);
     --outline-button-focus: var(--blanco);
     --bg-header-icon-hover: var(--azul4);
+    --bg-button-close: rgba(129, 129, 129, 0.3);
     --bg-aside-button-hover: rgba(0, 0, 0, 0.1);
     --aside-button-icon: var(--celeste2);
     --bg-scroll-button: var(--azul4);
@@ -101,7 +102,7 @@ body.dark-mode iframe {
 ========================================== */
 body.high-contrast-mode {
     --negro: #000;
-    --amarillo: #ffff00;
+    --amarillo: #ff0;
     --cian: #00ffff;
 
     /* BODY */
@@ -139,6 +140,7 @@ body.high-contrast-mode {
     --border-button: var(--amarillo);
     --outline-button-focus: var(--cian);
     --bg-header-icon-hover: var(--azul3);
+    --bg-button-close: rgba(129, 129, 129, 0.3);
     --bg-aside-button-hover: var(--celeste1);
     --aside-button-icon: var(--amarillo);
     --bg-scroll-button: var(--cian);
@@ -257,6 +259,7 @@ body.code-mode {
     --border-button: var(--verde-terminal);
     --outline-button-focus: var(--azul3);
     --bg-header-icon-hover: var(--verde-terminal);
+    --bg-button-close: rgba(129, 129, 129, 0.3);
     --bg-aside-button-hover: var(--negro3-terminal);
     --aside-button-icon: var(--verde-terminal);
     --bg-scroll-button: var(--verde-terminal);
@@ -352,6 +355,7 @@ body.code-mode
 body.code-mode,
 body.code-mode * {
     font-family: "JetBrains Mono", monospace !important;
+    letter-spacing: -0.05rem !important;
 }
 
 body.code-mode #inicio {

@@ -1,5 +1,9 @@
+/* ==========================================================================
+    HEADER.CSS — ENCABEZADO, NAVEGACIÓN DESPLEGABLE Y MODALES DEL HEADER
+========================================================================== */
+
 /* ==========================================
-    TARJETA DE HEADER
+    1. CONTENEDOR Y TARJETA PRINCIPAL
 ========================================== */
 .header-container {
     z-index: 200;
@@ -7,6 +11,7 @@
     top: 0;
     width: 100%;
 }
+
 .header-card {
     position: relative;
     width: 95%;
@@ -14,12 +19,16 @@
     height: auto;
     margin: var(--space-xs) auto;
     padding: var(--space-xs) var(--space-base);
-    overflow: visible; /* Importante para que los desplegables no se corten */
+    overflow: visible; /* Permite que los desplegables no se recorten */
     border-radius: var(--radius-2xl);
     background: var(--bg-base);
     box-shadow: var(--shadow-base);
     transition: var(--transition-fade);
 }
+
+/* ==========================================
+    2. LOGOS Y TÍTULOS INSTITUCIONALES
+========================================== */
 .header-logo-container {
     display: flex;
     flex-direction: column;
@@ -27,31 +36,65 @@
     width: 100%;
     gap: var(--space-sm);
 }
+
+/* ==========================================
+    ANIMACIÓN MEJORADA PARA LOGOS DEL HEADER
+========================================== */
 .header-logo {
     width: auto;
     height: 3rem;
     object-fit: contain;
+    transition:
+        transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
+        filter 0.32s ease;
 }
+
+.header-logo:hover,
+.header-logo:focus-visible {
+    transform: translateY(-2px) scale(1.05);
+    filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.22));
+}
+
+.header-logo:active {
+    transform: translateY(0) scale(0.98);
+    transition-duration: 0.12s;
+}
+
+@media (min-width: 1024px) {
+    .header-logo {
+        height: 4.8rem;
+    }
+}
+
 .header-escudo-ipet {
     display: none;
 }
+
 .header-title {
     width: 100%;
     margin: 0;
     font-size: var(--fs-xl);
     text-align: center;
 }
+
 .header-subtitle {
     display: none;
     margin: 0.4rem;
     text-align: center;
     text-transform: uppercase;
 }
-/* Estilos base móviles para las cuadrículas nuevas */
+
+/* ==========================================
+    3. NAVEGACIÓN PRINCIPAL, DROPDOWNS E ICONOS (BASE MÓVIL)
+========================================== */
 .header-nav-grid,
 .header-icons-grid {
-    display: none; /* En mobile se maneja con menú hamburguesa o queda oculto según tu lógica actual */
+    display: none;
 }
+
+/* ==========================================
+    4. BARRA DE PROGRESO DE LECTURA
+========================================== */
 .header-progress-bar-container {
     position: absolute;
     bottom: 0;
@@ -62,6 +105,7 @@
     background-color: transparent;
     pointer-events: none;
 }
+
 .header-progress-bar {
     width: 0%;
     height: 100%;
@@ -70,47 +114,57 @@
 }
 
 /* ==========================================
-    ESTILOS DESKTOP (1024px o más)
+    5. DISEÑO ESCRITORIO (>= 1024px)
 ========================================== */
 @media (min-width: 1024px) {
     .header-container {
         width: 100%;
     }
+
     .header-card {
         width: 100%;
         max-width: 98%;
     }
+
     .header-logo-container {
         display: grid !important;
         grid-template-columns: 4.5rem 4.5rem auto auto auto;
         align-items: center;
         gap: var(--space-md);
     }
+
     .header-logo {
         height: 4.8rem;
     }
+
     .header-escudo-ipet {
         display: block;
     }
+
     .header-titles-wrapper {
         text-align: left;
     }
+
     .header-title {
         text-transform: uppercase;
     }
+
     .header-subtitle {
         display: block;
     }
-    /* Cuadrícula 2x2 para el Menú de Navegación */
+
+    /* --- Menú de navegación --- */
     .header-nav-grid {
         display: grid;
         grid-template-columns: repeat(3, auto);
         justify-content: center;
         gap: var(--space-2xs);
     }
+
     .header-nav-button {
         display: flex;
         align-items: center;
+        gap: 0.25rem;
         border: none;
         background: transparent;
         color: var(--link);
@@ -119,14 +173,21 @@
         cursor: var(--pointer);
         transition: var(--transition-fast);
     }
+
     .header-nav-button:hover {
         color: var(--link-hover);
     }
+
     .arrow {
+        display: inline-block;
         font-size: var(--fs-base);
         opacity: 0.7;
+        transition:
+            transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+            opacity 0.22s ease;
     }
-    /* Desplegables del menú */
+
+    /* --- Desplegables con animación suave --- */
     .header-dropdown {
         position: relative;
         padding: var(--space-xs);
@@ -134,69 +195,265 @@
         background-color: var(--bg-widget);
         transition: var(--transition-button);
     }
-    .header-dropdown:hover {
+
+    .header-dropdown:hover,
+    .header-dropdown:focus-within {
         background-color: var(--bg-widget-hover);
     }
+
+    .header-dropdown:hover .arrow,
+    .header-dropdown:focus-within .arrow {
+        transform: rotate(180deg);
+        opacity: 1;
+    }
+
     .header-dropdown-content {
-        display: none;
+        display: block;
+        visibility: hidden;
         z-index: 300;
         position: absolute;
         top: 100%;
         left: 0;
         min-width: 11rem;
         padding: 6px 0;
+        transform: translateY(-6px) scale(0.98);
+        transform-origin: top left;
         border-radius: var(--radius-sm);
         background: var(--bg-base);
         box-shadow: var(--shadow-section-card-hover);
+        opacity: 0;
+        pointer-events: none;
+        transition:
+            opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+            transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+            visibility 0s linear 0.22s;
     }
-    .header-dropdown:hover .header-dropdown-content {
-        display: block;
+
+    .header-dropdown:hover .header-dropdown-content,
+    .header-dropdown:focus-within .header-dropdown-content {
+        visibility: visible;
+        transform: translateY(0) scale(1);
+        opacity: 1;
+        pointer-events: auto;
+        transition:
+            opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+            transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+            visibility 0s linear 0s;
     }
-    .header-dropdown-content a {
+
+    .header-nav-link {
         display: block;
         padding: 6px 12px;
         font-size: var(--fs-base);
         text-decoration: none;
         white-space: nowrap;
+        transition:
+            background-color 0.18s ease,
+            transform 0.18s ease;
     }
-    .header-dropdown-content a:hover {
+
+    .header-nav-link:hover {
+        transform: translateX(3px);
         background: var(--bg-widget);
     }
-    /* Cuadrícula 3x2 para los Iconos */
+
+    /* ==========================================
+    ÍCONOS DE ENLACES EN DROPDOWNS DEL HEADER
+========================================== */
+    .header-dropdown-content .header-nav-link {
+        display: flex;
+        align-items: center;
+        gap: 0.55rem;
+    }
+
+    .header-dropdown-content .header-nav-link::before {
+        flex-shrink: 0;
+        width: 1.3rem;
+        height: 1.3rem;
+        background-color: currentColor;
+        content: "";
+        mask-position: center;
+        mask-repeat: no-repeat;
+        mask-size: contain;
+        transition:
+            transform 0.18s ease,
+            opacity 0.18s ease;
+    }
+
+    .header-dropdown-content .header-nav-link:hover::before {
+        transform: scale(1.1);
+        opacity: 1;
+    }
+
+    /* --- INICIO --- */
+    .header-dropdown-content .header-nav-link[href="index.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-inicio.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="noticias.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-noticias.svg");
+    }
+
+    /* --- ESCUELA --- */
+    .header-dropdown-content .header-nav-link[href="escuela.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-escuela.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="tramites.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-tramites.svg");
+    }
+
+    /* --- NOSOTROS --- */
+    .header-dropdown-content .header-nav-link[href="nosotros.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-nosotros.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="proyectos.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-proyectos.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="contacto.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-contacto.svg");
+    }
+
+    /* --- RECURSOS --- */
+    .header-dropdown-content .header-nav-link[href="recursos.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-recursos.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="herramientas.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-herramientas.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="aviso-legal.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-aviso-legal.svg");
+    }
+
+    /* --- FERIADOS Y EFEMÉRIDES --- */
+    .header-dropdown-content .header-nav-link[href="feriados-y-efemerides.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-feriados-y-efemerides.svg");
+    }
+
+    /* --- UTILIDADES --- */
+    .header-dropdown-content .header-nav-link[href="horarios.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-horarios.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="calendario.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-calendario.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="generador-qr.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-generador-qr.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="editor-texto.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-editor-texto.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="transcriptores.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-transcriptores.svg");
+    }
+
+    /* --- PROYECTO --- */
+    .header-dropdown-content .header-nav-link[href="proyecto-web.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-proyecto-web.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="creditos.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-creditos.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="aviso-legal.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-aviso-legal.svg");
+    }
+
+    /* --- Cuadrícula de iconos rápidos --- */
     .header-icons-grid {
         display: grid !important;
-        grid-template-rows: repeat(2, 2.2rem); /* 2 filas fijas */
-        grid-template-columns: auto 2.2rem 2.2rem 2.2rem; /* 3 columnas fijas */
+        grid-template-rows: repeat(2, 2.2rem);
+        grid-template-columns: auto 2.2rem 2.2rem 2.2rem;
         align-items: center;
         justify-content: start;
     }
+
     .header-icon-button {
         display: flex;
         align-items: center;
         justify-content: center;
-        width: 2.2rem;
-        height: 2.2rem;
+        width: 2.4rem;
+        height: 2.4rem;
         border-radius: var(--radius-full);
         background-color: transparent;
         cursor: var(--pointer);
         transition: var(--transition-button);
     }
-    /* La Lupa es más grande: ocupa la primera columna abarcando ambas filas */
+
     #header-button-search {
-        grid-row: span 2; /* Abarca las dos filas de alto */
-        align-self: center; /* Lo centra verticalmente sin estirarlo */
-        justify-self: center; /* Lo centra horizontalmente en su columna */
-        width: 3.4rem; /* Un poquito más grande para que destaque */
+        grid-row: span 2;
+        align-self: center;
+        justify-self: center;
+        width: 3.4rem;
         height: 3.4rem;
     }
+
     .header-icon-button:hover {
         transform: scale(1.08);
         background-color: var(--bg-header-icon-hover);
     }
+
     .header-icon-button:active {
         transform: scale(1.06);
         background-color: var(--bg-header-icon-hover);
     }
+
+    /* ==========================================
+    ANIMACIÓN MEJORADA PARA ICONOS DEL HEADER
+    ========================================== */
+    @media (min-width: 1024px) {
+        .header-icon-button img {
+            transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* Base sutil al pasar por cualquier icono */
+        .header-icon-button:hover img,
+        .header-icon-button:focus-visible img {
+            transform: scale(1.12) translateY(-1px);
+        }
+
+        /* Toques específicos por botón para que no hagan todos lo mismo */
+        #header-button-search:hover img,
+        #header-button-search:focus-visible img {
+            transform: scale(1.14) rotate(-8deg);
+        }
+
+        #header-button-settings:hover img,
+        #header-button-settings:focus-visible img {
+            transform: scale(1.1) rotate(45deg);
+        }
+
+        #header-button-info:hover img,
+        #header-button-info:focus-visible img {
+            transform: scale(1.14) translateY(-2px);
+        }
+
+        #header-button-themes:hover img,
+        #header-button-themes:focus-visible img {
+            transform: scale(1.14) rotate(12deg);
+        }
+
+        #header-button-share:hover img,
+        #header-button-share:focus-visible img {
+            transform: scale(1.12) translate(1.5px, -1.5px);
+        }
+
+        /* Al presionar, un clic firme y natural */
+        .header-icon-button:active img {
+            transform: scale(0.94);
+            transition-duration: 0.1s;
+        }
+    }
+
     .header-progress-bar-container {
         left: 19.2%;
         width: 62.3%;
@@ -205,7 +462,7 @@
 }
 
 /* ==========================================
-    MODAL / POPUPS DEL HEADER
+    6. MODAL GLOBAL Y CONTENEDORES DE OPCIONES
 ========================================== */
 .header-modal {
     display: flex;
@@ -220,10 +477,12 @@
     pointer-events: none;
     transition: var(--transition-fade);
 }
+
 .header-modal.is-active {
     opacity: 1;
     pointer-events: auto;
 }
+
 .header-modal-overlay {
     position: absolute;
     top: 0;
@@ -232,6 +491,7 @@
     height: 100%;
     background-color: var(--blur-modal-color);
 }
+
 .header-modal-card {
     z-index: 1000;
     position: relative;
@@ -243,17 +503,18 @@
     background: var(--bg-base);
     box-shadow: var(--shadow-modal);
     color: var(--text-body);
-    /* Transición unificada y suave para cambios de tamaño o apertura */
     transition:
         transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
         width 0.3s ease,
         height 0.3s ease,
         background-color 0.3s ease;
 }
+
 .header-modal.is-active .header-modal-card {
     transform: translateY(0) scale(1);
 }
-.modal-close-button {
+
+.button-close-modal {
     position: absolute;
     top: 0.8rem;
     right: 1rem;
@@ -266,44 +527,51 @@
     cursor: var(--pointer);
     transition: var(--transition-button);
 }
-.modal-close-button:hover {
+
+.button-close-modal:hover {
     transform: scale(1.08);
-    background-color: var(--bg-header-icon-hover);
+    background-color: var(--bg-button-close);
 }
-.modal-close-button:active {
+
+.button-close-modal:active {
     transform: scale(1.06);
-    background-color: var(--bg-header-icon-hover);
+    background-color: var(--bg-button-close);
 }
+
 .modal-title {
     margin-top: 0;
     margin-bottom: var(--space-sm);
     font-size: var(--fs-md);
 }
+
 .modal-body {
     display: flex;
     flex-direction: column;
     max-height: 70vh;
     gap: var(--space-xs);
 }
-.content-themes {
+
+.modal-body::-webkit-scrollbar {
+    width: 0.3rem;
+}
+
+.modal-body::-webkit-scrollbar-thumb {
+    border-radius: var(--radius-xs);
+    background-color: var(--scrollbar-thumb);
+}
+
+.modal-body::-webkit-scrollbar-thumb:hover {
+    background-color: var(--scrollbar-thumb-hover);
+}
+
+.config-columns {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-sm);
 }
 
-.modal-body::-webkit-scrollbar {
-    width: 0.3rem;
-}
-.modal-body::-webkit-scrollbar-thumb {
-    border-radius: var(--radius-xs);
-    background-color: var(--scrollbar-thumb);
-}
-.modal-body::-webkit-scrollbar-thumb:hover {
-    background-color: var(--scrollbar-thumb-hover);
-}
-
 /* ==========================================
-    ESTILOS DEL MODAL DE BÚSQUEDA
+    7. MODAL DE BÚSQUEDA
 ========================================== */
 .search-modal-wrapper {
     display: flex;
@@ -311,14 +579,16 @@
     width: 100%;
     gap: var(--space-sm);
 }
+
 .modal-search-input {
     width: 100%;
     transition: border-color 0.2s ease;
 }
+
 .modal-search-input:focus {
     border-color: var(--primary-color, var(--link));
 }
-/* Contenedor de resultados con transición suave de altura y opacidad */
+
 .modal-search-results {
     display: flex;
     flex-direction: column;
@@ -326,12 +596,11 @@
     padding-right: 4px;
     overflow-y: auto;
     gap: var(--space-xs);
-    /* Transición fluida cuando aparecen resultados o cambia la altura */
     transition:
         opacity 0.3s ease,
         max-height 0.3s ease;
 }
-/* Animación sutil para los ítems de resultado al aparecer */
+
 .search-result-item {
     display: flex;
     flex-direction: column;
@@ -348,16 +617,19 @@
         background 0.2s ease,
         transform 0.2s ease;
 }
+
 .search-result-item:hover {
     transform: translateY(-1px);
     background: var(--bg-header-icon-hover, rgba(0, 0, 0, 0.08));
 }
+
 @keyframes searchItemFadeIn {
     to {
         transform: translateY(0);
         opacity: 1;
     }
 }
+
 .search-hint,
 .search-no-results {
     margin: 0;
@@ -367,17 +639,20 @@
     text-align: center;
     animation: searchItemFadeIn 0.25s ease forwards;
 }
+
 .search-result-title {
     color: var(--link);
     font-weight: bold;
     font-size: var(--fs-base);
 }
+
 .search-result-type {
     margin-bottom: 2px;
     font-size: 0.75rem;
     text-transform: uppercase;
     opacity: 0.7;
 }
+
 .search-result-desc {
     margin: 0;
     font-size: var(--fs-sm);
@@ -385,7 +660,7 @@
 }
 
 /* ==========================================
-    ESTILOS DEL MODAL DE INFORMACIÓN / AYUDA
+    8. MODAL DE INFORMACIÓN Y ATAJOS
 ========================================== */
 .info-modal-wrapper {
     display: flex;
@@ -414,7 +689,7 @@
 .info-table-wrapper {
     width: 100%;
     overflow-x: auto;
-    border: 1px solid var(rgba(128, 128, 128, 0.25));
+    border: 1px solid rgba(128, 128, 128, 0.25);
     border-radius: var(--radius-sm);
 }
 
@@ -427,7 +702,7 @@
 .info-shortcuts-table th,
 .info-shortcuts-table td {
     padding: 0.45rem 0.65rem;
-    border-bottom: 1px solid var(rgba(128, 128, 128, 0.18));
+    border-bottom: 1px solid rgba(128, 128, 128, 0.18);
     text-align: left;
 }
 
@@ -451,7 +726,7 @@
 }
 
 /* ==========================================
-    ESTILOS DEL MODAL DE COMPARTIR // QR
+    9. MODAL DE COMPARTIR Y CÓDIGO QR
 ========================================== */
 .site-qr-wrapper {
     display: flex;
@@ -483,3 +758,100 @@
     text-align: center;
     word-break: break-all;
 }
+
+/* ==========================================
+    10. CONTROLES ESPECÍFICOS (VOLUMEN DE SONIDO)
+========================================== */
+.sound-volume-control {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    margin: 0 auto;
+    padding: var(--space-sm);
+    border: 2px solid var(--border-input);
+    border-radius: var(--radius-md);
+    background: var(--bg-input);
+    text-align: center;
+}
+
+.sound-volume-control label {
+    margin-bottom: var(--space-xs);
+    font-weight: bold;
+}
+
+.sound-volume-slider {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 999px;
+    outline: none;
+    background: rgba(128, 128, 128, 0.35);
+    cursor: pointer;
+}
+
+/* --- Chrome, Edge, Safari --- 
+.sound-volume-slider::-webkit-slider-runnable-track {
+    height: 6px;
+    border-radius: 999px;
+    background: transparent;
+}
+
+.sound-volume-slider::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 16px;
+    height: 16px;
+    margin-top: -5px; */ /* Centra la bolita sobre la pista de 6px 
+    border: 2px solid var(--text-button, #ffffff);
+    border-radius: 50%;
+    background: var(--bg-button, #0088ff);
+    transition:
+        transform 0.15s ease,
+        background-color 0.2s ease;
+}
+
+.sound-volume-slider::-webkit-slider-thumb:hover {
+    transform: scale(1.15);
+    background: var(--bg-button-hover, #0066cc);
+}
+*/
+/* --- Firefox --- 
+.sound-volume-slider::-moz-range-track {
+    height: 6px;
+    border-radius: 999px;
+    background: rgba(128, 128, 128, 0.35);
+}
+
+.sound-volume-slider::-moz-range-thumb {
+    width: 16px;
+    height: 16px;
+    border: 2px solid var(--text-button, #ffffff);
+    border-radius: 50%;
+    background: var(--bg-button, #0088ff);
+    transition:
+        transform 0.15s ease,
+        background-color 0.2s ease;
+}
+
+.sound-volume-slider::-moz-range-thumb:hover {
+    transform: scale(1.15);
+}
+*/
+/* Foco accesible con teclado 
+.sound-volume-slider:focus-visible {
+    outline: 2px solid var(--border-input-focus, var(--link, #0088ff));
+    outline-offset: 3px;
+}
+*/
+/* En modo código mantenemos bordes rectos 
+body.code-mode .sound-volume-control,
+body.code-mode .sound-volume-slider,
+body.code-mode .sound-volume-slider::-webkit-slider-runnable-track,
+body.code-mode .sound-volume-slider::-webkit-slider-thumb,
+body.code-mode .sound-volume-slider::-moz-range-track,
+body.code-mode .sound-volume-slider::-moz-range-thumb {
+    border-radius: 0;
+}
+*/

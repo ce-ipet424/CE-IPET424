@@ -9,7 +9,7 @@ export function initHeader() {
     if (!modal) return;
     const modalTitle = document.getElementById("modal-title");
     const modalBody = document.getElementById("modal-body");
-    const closebutton = document.getElementById("modal-close-button");
+    const closebutton = document.getElementById("button-close-modal");
     const overlay = document.getElementById("modal-overlay");
     const modalMap = {
         "header-button-search": { title: "Buscador del Sitio", contentId: "content-search" },

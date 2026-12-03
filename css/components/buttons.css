@@ -117,3 +117,16 @@ a.button:focus {
 .button-pdf:hover {
     background-color: var(--bg-pdf-button-hover);
 }
+
+.config-button {
+    width: 12rem;
+    margin: var(--space-xs) auto;
+}
+.config-column-button {
+    width: 100%;
+    margin: var(--space-xs) auto;
+}
+.config-column-input {
+    width: 100%;
+    margin: var(--space-xs) auto;
+}
