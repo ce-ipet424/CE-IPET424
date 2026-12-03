@@ -9,11 +9,11 @@ const DISABLED_CLASSES = ["high-contrast-mode", "code-mode"];
 const MODE_PALETTES = {
     light: {
         palette1: ["#a8e4fa", "#fff", "#7cd7f8"],
-        palette2: ["#50c9f5", "#7cd7f8", "#ab89fc", "#00c4ff", "#0088ff"],
+        palette2: ["#50c9f5", "#7cd7f8", "#ab89fc", "#00c4ff"],
     },
     dark: {
         palette1: ["#000745", "#010f8f"],
-        palette2: ["#000745", "#010f8f", "#012eab", "#000423"],
+        palette2: ["#000745", "#010f8f", "#012eab"],
     },
     colorblind: {
         palette1: ["#0b131e", "#121d2d", "#080d14", "#1a293d", "#22344d"],
@@ -33,7 +33,7 @@ const MODE_PALETTES = {
     },
     pink: {
         palette1: ["#a8e4fa", "#fff", "#7cd7f8"],
-        palette2: ["#50c9f5", "#7cd7f8", "#00c4ff", "#ffdaf1", "#ffb4e2", "#0088ff"],
+        palette2: ["#50c9f5", "#7cd7f8", "#00c4ff", "#ffdaf1", "#ffb4e2"],
     },
 };
 

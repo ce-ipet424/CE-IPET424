@@ -211,21 +211,6 @@ _Período: fines de febrero de 2027 a marzo de 2027._
     - Auditoría con Google Lighthouse (puntaje objetivo mayor a 90 en Performance, Accesibilidad y SEO).
     - Requiere cambiar `robots.txt`, que hoy bloquea a todos los buscadores.
 
-- [ ] **v1.0 - Lanzamiento oficial (9 de marzo de 2027)**
+- [ ] **v1.0 - Lanzamiento oficial (23 de marzo de 2027)**
     - Versión estable para el inicio del ciclo lectivo 2027.
     - Presentación pública del portal a la comunidad educativa del IPET N° 424.
-
----
-
-## Correcciones pendientes
-
-Estas tareas no tienen versión asignada. Son arreglos chicos que conviene hacer antes de la v0.90.
-
-- [ ] Agregar los nueve archivos que enlaza `recursos.html` (letras de himnos, audios y banderas), o quitar los enlaces.
-- [ ] Corregir la ruta del botón de admin del header (`../admin//index.html` debe ser `admin/`).
-- [ ] Renombrar `aside-news` o cambiar su contenido: hoy el panel tiene las opciones de configuración, no novedades.
-- [ ] Asignar una función al botón de información (`Alt + I`) o quitarlo.
-- [ ] Quitar `notes.txt` del repositorio, si fue subido alguna vez.
-- [ ] Unificar el nombre de la organización del repositorio en `humans.txt`, `robots.txt` y `security.txt`.
-- [ ] Revisar la publicación de los datos de integrantes en `data/members.json`.
-- [ ] Revisar la clave de Cloudinary guardada en `admin/config.yml`.

@@ -1,0 +1,478 @@
+/* ==========================================================================
+    PORTADA INTERACTIVA Y VARIADA (css/modules/home.css)
+========================================================================== */
+
+:root {
+    /* Escala tipográfica específica de portada */
+    --fs-hero: clamp(var(--fs-xl), 4.5vw, 3.25rem);
+    --fs-section-xl: clamp(1.65rem, 3.4vw, 2.5rem);
+    --fs-section-lg: clamp(1.4rem, 2.6vw, 1.95rem);
+    --fs-lead: 1.08rem;
+
+    /* Espaciados específicos de portada */
+    --space-pill-y: 0.35rem;
+    --space-pill-x: 0.75rem;
+    --space-chip-y: 0.95rem;
+    --space-chip-x: 1.1rem;
+    --space-row-y: 0.95rem;
+    --space-row-x: 1.15rem;
+
+    /* Redondeos específicos de portada */
+    --radius-pill: 999px;
+    --radius-chip: 1.125rem;
+    --radius-mascot: 1.75rem;
+}
+
+.home-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Tipografía destacada de portada */
+.home-display-title {
+    margin: 0;
+    margin-top: var(--space-sm);
+    font-size: var(--fs-hero);
+    line-height: var(--lh-tight);
+    letter-spacing: -0.02em;
+}
+
+.home-section-xl {
+    margin: 0;
+    margin-top: var(--space-sm);
+    font-size: var(--fs-section-xl);
+    line-height: var(--lh-tight);
+    letter-spacing: -0.015em;
+}
+
+.home-section-lg {
+    margin: 0;
+    margin-top: var(--space-sm);
+    font-size: var(--fs-section-lg);
+    line-height: var(--lh-tight);
+}
+
+.home-lead {
+    max-width: 58ch;
+    font-size: var(--fs-lead);
+}
+
+.home-pill,
+.home-kicker {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-xs);
+    gap: var(--space-2xs);
+    border-radius: var(--radius-xs);
+    background-color: var(--bg-widget);
+    font-weight: 700;
+    font-size: var(--fs-xs);
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+    opacity: 0.9;
+}
+
+.home-pill {
+    padding: var(--space-pill-y) var(--space-pill-x);
+    border-radius: var(--radius-pill);
+    backdrop-filter: blur(6px);
+    background: rgba(255, 255, 255, 0.16);
+}
+
+/* 1. HERO CON MASCOTA */
+.home-hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.45fr) minmax(220px, 0.85fr);
+    align-items: center;
+    gap: var(--space-md);
+}
+
+.home-hero-copy {
+    min-width: 0;
+}
+
+.home-hero-actions {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: var(--space-sm);
+}
+
+.home-mascot-stage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+    gap: var(--space-xs);
+}
+
+.home-mascot-button {
+    padding: var(--space-base) var(--space-sm);
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--radius-mascot);
+    background: rgba(255, 255, 255, 0.14);
+    animation: homeFloat 3.6s ease-in-out infinite;
+    cursor: var(--pointer);
+    transition:
+        transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+        background-color 0.25s ease;
+}
+
+@media (hover: hover) {
+    .home-mascot-button:hover {
+        transform: translateY(-6px) scale(1.04) rotate(-2deg);
+        background: rgba(255, 255, 255, 0.24);
+    }
+}
+
+.home-mascot-button.is-popping {
+    transform: scale(1.12) rotate(6deg);
+}
+
+.home-mascot-img {
+    display: block;
+    width: clamp(110px, 16vw, 165px);
+    height: auto;
+    pointer-events: none;
+}
+
+.home-mascot-bubble {
+    max-width: 260px;
+    padding: var(--space-xs) var(--space-sm);
+    border-radius: var(--radius-pill);
+    background: rgba(255, 255, 255, 0.18);
+    font-weight: 600;
+    font-size: var(--fs-sm);
+    text-align: center;
+}
+
+@keyframes homeFloat {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+/* 2. BANDA HORIZONTAL DE NOVEDADES */
+.home-news-banner {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.home-news-left {
+    display: flex;
+    flex: 1 1 320px;
+    align-items: center;
+    min-width: 0;
+    gap: var(--space-sm);
+}
+
+.home-pulse-icon {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 64px;
+    height: 64px;
+    border-radius: var(--radius-chip);
+    background: rgba(255, 255, 255, 0.18);
+    font-size: var(--fs-xl);
+    animation: homePulse 2.4s ease-in-out infinite;
+}
+
+@keyframes homePulse {
+    0%,
+    100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.07);
+    }
+}
+
+.home-news-right {
+    flex-shrink: 0;
+}
+
+.home-cta-lg {
+    padding: var(--space-sm) var(--space-md);
+    font-size: var(--fs-base);
+}
+
+/* 3. SHOWCASE DE GENERADORES */
+.home-tools-showcase {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.home-tools-visual-strip {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-sm);
+}
+
+.home-feature-chip {
+    display: flex;
+    align-items: center;
+    min-width: 0;
+    padding: var(--space-chip-y) var(--space-chip-x);
+    gap: var(--space-sm);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-chip);
+    background: rgba(255, 255, 255, 0.12);
+    transition:
+        transform 0.22s ease,
+        background-color 0.22s ease;
+}
+
+@media (hover: hover) {
+    .home-feature-chip:hover {
+        transform: translateY(-3px);
+        background: rgba(255, 255, 255, 0.2);
+    }
+}
+
+.home-chip-icon {
+    flex-shrink: 0;
+    font-size: var(--fs-lg);
+}
+
+.home-feature-chip > div {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.home-feature-chip strong {
+    font-size: var(--fs-base);
+}
+
+.home-feature-chip span:last-child {
+    font-size: var(--fs-xs);
+    opacity: 0.88;
+}
+
+/* 4. BLOQUE DIVIDIDO ASIMÉTRICO (TRÁMITES VS PROYECTOS) */
+.home-split-band {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    min-width: 0;
+    gap: var(--space-md);
+}
+
+.home-split-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-width: 0;
+    gap: var(--space-xs);
+}
+
+.home-split-top {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+}
+
+.home-big-emoji {
+    display: inline-block;
+    font-size: var(--fs-xl);
+    line-height: var(--lh-tight);
+    transition: transform 0.25s ease;
+}
+
+@media (hover: hover) {
+    .home-split-card:hover .home-big-emoji {
+        transform: scale(1.12) rotate(-4deg);
+    }
+}
+
+/* 5. LISTA INTERACTIVA "¿RECIÉN TE ENTERÁS DEL PROYECTO?" */
+.home-about-story {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.home-link-list {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.home-link-row {
+    display: flex;
+    align-items: center;
+    padding: var(--space-row-y) var(--space-row-x);
+    gap: var(--space-sm);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-chip);
+    background: rgba(255, 255, 255, 0.12);
+    color: inherit;
+    text-decoration: none;
+    transition:
+        transform 0.22s ease,
+        background-color 0.22s ease;
+}
+
+@media (hover: hover) {
+    .home-link-row:hover {
+        transform: translateX(6px);
+        background: rgba(255, 255, 255, 0.22);
+    }
+
+    .home-link-row:hover .home-row-arrow {
+        transform: translateX(4px);
+    }
+}
+
+.home-row-icon {
+    flex-shrink: 0;
+    font-size: var(--fs-lg);
+}
+
+.home-row-text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.home-row-text strong {
+    font-size: var(--fs-base);
+}
+
+.home-row-text small {
+    font-size: var(--fs-xs);
+    opacity: 0.88;
+}
+
+.home-row-arrow {
+    font-weight: 700;
+    font-size: var(--fs-md);
+    transition: transform 0.22s ease;
+}
+
+/* RESPONSIVE */
+@media (max-width: 820px) {
+    .home-hero-grid,
+    .home-split-band,
+    .home-tools-visual-strip {
+        grid-template-columns: 1fr;
+    }
+
+    .home-mascot-stage {
+        order: -1;
+    }
+}
+
+/* RESPETO A REDUCCIÓN DE MOVIMIENTO */
+@media (prefers-reduced-motion: reduce) {
+    .home-mascot-button,
+    .home-pulse-icon,
+    .home-big-emoji,
+    .home-link-row,
+    .home-feature-chip,
+    .home-row-arrow {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* 6. BLOQUE COLEGIO Y RECURSOS */
+.home-school-resources,
+.home-contact-band {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-sm);
+}
+
+.home-dual-highlights {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-sm);
+}
+
+.home-highlight-box {
+    display: flex;
+    align-items: center;
+    padding: var(--space-row-y) var(--space-row-x);
+    gap: var(--space-sm);
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    border-radius: var(--radius-chip);
+    background: rgba(255, 255, 255, 0.12);
+    color: inherit;
+    text-decoration: none;
+    transition:
+        transform 0.22s ease,
+        background-color 0.22s ease;
+}
+
+@media (hover: hover) {
+    .home-highlight-box:hover {
+        transform: translateY(-4px);
+        background: rgba(255, 255, 255, 0.22);
+    }
+
+    .home-highlight-box:hover .home-row-arrow {
+        transform: translateX(4px);
+    }
+}
+
+.home-highlight-emoji {
+    flex-shrink: 0;
+    font-size: var(--fs-lg);
+}
+
+.home-highlight-box > div {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.home-highlight-box strong {
+    font-size: var(--fs-base);
+}
+
+.home-highlight-box small {
+    font-size: var(--fs-xs);
+    opacity: 0.88;
+}
+
+/* 7. FRANJA DE CONTACTO */
+.home-contact-band {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.home-contact-copy {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.home-contact-cta {
+    flex-shrink: 0;
+}
+
+@media (max-width: 820px) {
+    .home-dual-highlights {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-highlight-box {
+        transition: none !important;
+    }
+}

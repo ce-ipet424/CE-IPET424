@@ -2,7 +2,7 @@
   Presidente & Desarrollador Principal: Juan Martín Rodríguez Bizón
   Secretario & Asistente Creativo: Gabriel Esteban Campana
   Github: https://github.com/ce-ipet424/CE-IPET424
-  Organización: Centro de Estudiantes - IPET N° 424
+  Organización: Centro de Estudiantes IPET N° 424
   Ubicación: 20 de Junio 201, Villa Dolores, Córdoba, Argentina
 
 /* THANKS */

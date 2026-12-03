@@ -97,6 +97,7 @@ CE-IPET424/
 │   ├── modules/                                # Estilos de subpáginas con lógica propia
 │   │   ├── calendar.css                            # Calendario
 │   │   ├── controls.css                            # Paneles de personalización
+│   │   ├── home.css                                # Página principal, index
 │   │   ├── members.css                             # Grilla de integrantes
 │   │   ├── qr-code.css                             # Estilos del código QR
 │   │   ├── schedules.css                           # Horarios
@@ -138,6 +139,7 @@ CE-IPET424/
 │   │   └── terminal.js                             # Terminal de consola
 │   ├── modules/                                # Lógica de subpáginas específicas
 │   │   ├── calendar.js                             # Calendario descargable
+│   │   ├── home.js                                 # Interactividad del index
 │   │   ├── members.js                              # Carga y muestra a los integrantes
 │   │   ├── qr-code.js                              # Lógica del generador de QR
 │   │   ├── schedules.js                            # Horarios: filtros, colores y descarga
