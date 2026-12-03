@@ -7,15 +7,17 @@
         <meta name="robots" content="noindex, nofollow" />
         <meta
             name="description"
-            content="Portal oficial del Centro de Estudiantes IPET 424. Descargá formularios, trámites, fichas médicas, horarios, reglamentos y enterate de todas las novedades."
+            content="Sitio web oficial del Centro de Estudiantes IPET N° 424. Novedades, herramientas estudiantiles, trámites, proyectos y todo sobre nuestra comunidad."
         />
         <meta name="theme-color" id="theme-color" content="#0088FF" />
         <!-- TITULO DE LA PESTAÑA Y FAVICON -->
-        <title>Centro de Estudiantes IPET N° 424</title>
+        <title>Inicio | Centro de Estudiantes IPET N° 424</title>
         <link rel="icon" id="favicon" type="image/png" href="assets/img/favicons/light.png" sizes="any" />
         <!-- CSS Y JAVASCRIPT -->
         <link rel="stylesheet" href="css/styles.css" />
+        <link rel="stylesheet" href="css/modules/home.css" />
         <script type="module" src="js/main.js"></script>
+        <script type="module" src="js/modules/home.js"></script>
     </head>
 
     <body>
@@ -33,11 +35,12 @@
         <nav id="nav-card" class="nav-card" data-random-gradient>
             <button id="nav-button-menu" class="button nav-button-menu" aria-label="Abrir menú">☰</button>
             <ul id="nav-menu" class="nav-menu">
-                <li><a class="nav-menu-link" href="#tramites">Trámites y PDFs</a></li>
-                <li><a class="nav-menu-link" href="#reglamento">Reglamento y Horarios</a></li>
-                <li><a class="nav-menu-link" href="#herramientas">Calculadora</a></li>
-                <li><a class="nav-menu-link" href="#centro">Nuestro Centro</a></li>
-                <li><a class="nav-menu-link" href="#contacto">Contacto</a></li>
+                <li><a class="nav-menu-link" href="#novedades-banda">Novedades</a></li>
+                <li><a class="nav-menu-link" href="#herramientas-destacadas">Generadores</a></li>
+                <li><a class="nav-menu-link" href="#tramites-y-proyectos">Trámites y Proyectos</a></li>
+                <li><a class="nav-menu-link" href="#descubrir-proyecto">El Proyecto</a></li>
+                <li><a class="nav-menu-link" href="#colegio-y-recursos">Colegio y Recursos</a></li>
+                <li><a class="nav-menu-link" href="#contacto-directo">Contacto</a></li>
             </ul>
         </nav>
         <!-- PANEL LATERAL DE NOVEDADES -->
@@ -45,348 +48,204 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
-            <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Portal del Estudiante</h2>
-                <p class="text paragraph">
-                    Espacio oficial de consulta, recursos y trámites del Centro de Estudiantes del IPET N° 424.
-                </p>
-            </section>
-            <!-- SECCIÓN: TRÁMITES Y DESCARGAS -->
-            <section id="tramites" class="section-card tramites-section" data-random-gradient>
-                <h2>Trámites y Descargas Frecuentes</h2>
-                <p class="text paragraph">
-                    Descargá los formularios oficiales. Imprimilos y entregalos en preceptoría o dirección según
-                    corresponda.
-                </p>
-                <div class="grid-cards">
-                    <article class="subsection-card download-card" data-random-gradient>
-                        <h3>Ficha Médica</h3>
-                        <p class="text paragraph">
-                            Requisito obligatorio para educación física y actividades escolares.
+        <main id="main-content" class="main-content home-main">
+            <!-- 1. HERO VISUAL CON MASCOTA INTERACTIVA -->
+            <section id="inicio" class="section-card home-hero" data-random-gradient>
+                <div class="home-hero-grid">
+                    <div class="home-hero-copy">
+                        <span class="home-pill">Centro de Estudiantes • IPET N° 424</span>
+                        <h2 class="home-display-title">Tu sitio y tu voz, en el C.E. IPET 424</h2>
+                        <p class="text paragraph home-lead">
+                            Entrá, enterate de lo que pasa en el cole, armá tus horarios y calendarios, y conocé todo lo
+                            que hacemos desde la comisión.
                         </p>
-                        <div class="pdf-buttons">
-                            <a
-                                href="assets/docs/school/cus.pdf"
-                                data-pdf-reader
-                                data-pdf-title="CERTIFICADO UNICO DE SALUD (C.U.S.) 2026"
-                                class="button download-button"
-                                >Leer PDF</a
-                            >
-                            <a
-                                href="assets/docs/school/cus.pdf"
-                                download="CERTIFICADO UNICO DE SALUD (C.U.S.) 2026.pdf"
-                                class="button download-button"
-                                >Descargar</a
-                            >
+                        <div class="home-hero-actions">
+                            <a href="noticias.html" class="button download-button">Enterate de las noticias</a>
+                            <a href="herramientas.html" class="button download-button">Ir a herramientas útiles</a>
                         </div>
-                    </article>
-                    <article class="subsection-card download-card" data-random-gradient>
-                        <h3>Autorización de Uso de Imagen, Voz y Video</h3>
-                        <p class="text paragraph">Permiso firmado por tutor/a para salidas y eventos.</p>
-                        <div class="pdf-buttons">
-                            <a
-                                href="assets/docs/school/autorizacion-imagen-voz.pdf"
-                                data-pdf-reader
-                                data-pdf-title="AUTORIZACION DE USO DE IMAGEN, VOZ Y VIDEO 2026"
-                                class="button download-button"
-                                >Leer PDF</a
-                            >
-                            <a
-                                href="assets/docs/school/autorizacion-imagen-voz.pdf"
-                                download="AUTORIZACION DE USO DE IMAGEN, VOZ Y VIDEO 2026.pdf"
-                                class="button download-button"
-                                >Descargar</a
-                            >
-                        </div>
-                    </article>
-                    <article class="subsection-card download-card" data-random-gradient>
-                        <h3>Ficha de Datos Familiares</h3>
-                        <p class="text paragraph">Planilla con información del grupo familiar del alumno.</p>
-                        <div class="pdf-buttons">
-                            <a
-                                href="assets/docs/school/ficha-datos-familiares.pdf"
-                                data-pdf-reader
-                                data-pdf-title="FICHA DE DATOS FAMILIARES 2026"
-                                class="button download-button"
-                                >Leer PDF</a
-                            >
-                            <a
-                                href="assets/docs/school/ficha-datos-familiares.pdf"
-                                download="FICHA DE DATOS FAMILIARES.pdf"
-                                class="button download-button"
-                                >Descargar</a
-                            >
-                        </div>
-                    </article>
-                    <article class="subsection-card download-card" data-random-gradient>
-                        <h3>Informe de Salud Anual (I.S.A.)</h3>
-                        <p class="text paragraph">
-                            Planilla completada por las familias para dar a conocer detalles de salud del alumno.
-                        </p>
-                        <div class="pdf-buttons">
-                            <a
-                                href="assets/docs/school/isa.pdf"
-                                data-pdf-reader
-                                data-pdf-title="INFORME DE SALUD ANUAL (I.S.A.)"
-                                class="button download-button"
-                                >Leer PDF</a
-                            >
-                            <a
-                                href="assets/docs/school/isa.pdf"
-                                download="INFORME DE SALUD ANUAL (I.S.A.).pdf"
-                                class="button download-button"
-                                >Descargar</a
-                            >
-                        </div>
-                    </article>
-                    <article class="subsection-card download-card" data-random-gradient>
-                        <h3>Solicitud de Matrícula 2026</h3>
-                        <p class="text paragraph">Solicitud para anotarse al colegio.</p>
-                        <div class="pdf-buttons">
-                            <a
-                                href="assets/docs/school/solicitud-matricula.pdf"
-                                data-pdf-reader
-                                data-pdf-title="SOLICITUD DE MATRICULA 2026"
-                                class="button download-button"
-                                >Leer PDF</a
-                            >
-                            <a
-                                href="assets/docs/school/solicitud-matricula.pdf"
-                                download="SOLICITUD DE MATRICULA 2026.pdf"
-                                class="button download-button"
-                                >Descargar</a
-                            >
-                        </div>
-                    </article>
-                </div>
-                <div id="more-info" class="subsection-card more-info" data-random-gradient>
-                    <h3>Boleto Educativo Gratuito (BEG)</h3>
-                    <ol>
-                        <li>Ingresá a Ciudadano Digital (CiDi) con tu cuenta o la de tu tutor.</li>
-                        <li>Buscá el servicio "Boleto Educativo Cordobés".</li>
-                        <li>Completa el formulario y selecciona tu empresa de transporte habitual.</li>
-                    </ol>
-                </div>
-            </section>
-            <!-- SECCIÓN: REGLAMENTO Y HORARIOS -->
-            <section id="reglamento" class="section-card reglamento-section" data-random-gradient>
-                <h2>Reglamento Interno y Horarios</h2>
-                <div id="table-container" class="subsection-card table-container" data-random-gradient>
-                    <h3>Estructura Horaria de Turnos</h3>
-                    <table>
-                        <thead>
-                            <tr>
-                                <th>Módulo / Recreo</th>
-                                <th>Entrada</th>
-                                <th>Salida</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>1° Módulo</td>
-                                <td>07:30</td>
-                                <td>08:50</td>
-                            </tr>
-                            <tr>
-                                <td>Recreo</td>
-                                <td>08:50</td>
-                                <td>09:00</td>
-                            </tr>
-                            <tr>
-                                <td>2° Módulo</td>
-                                <td>09:00</td>
-                                <td>10:20</td>
-                            </tr>
-                            <tr>
-                                <td>Recreo Largo</td>
-                                <td>10:20</td>
-                                <td>10:35</td>
-                            </tr>
-                            <tr>
-                                <td>3° Módulo</td>
-                                <td>10:35</td>
-                                <td>12:00</td>
-                            </tr>
-                        </tbody>
-                    </table>
-                </div>
-                <div id="aec" class="subsection-card aec" data-random-gradient>
-                    <h3>Puntos clave del AEC</h3>
-                    <details>
-                        <summary>Régimen de Inasistencias y Pases</summary>
-                        <p>
-                            Se requiere un mínimo del 85% de asistencia obligatoria para mantener la regularidad en cada
-                            espacio curricular.
-                        </p>
-                    </details>
-                    <details>
-                        <summary>Condiciones de Evaluación y Promoción</summary>
-                        <p>
-                            Para acreditar la materia se requiere una nota mínima de 7 (siete) en cada cuatrimestre y
-                            aprobar los coloquios o instancias finales según cprresponda.
-                        </p>
-                    </details>
-                </div>
-                <div class="grid-cards">
-                    <article class="subsection-card download-card" data-random-gradient>
-                        <h3>AECs completos</h3>
-                        <p class="text">Leelos e informate sobre las normas de convivencia.</p>
-                        <div class="pdf-buttons">
-                            <a
-                                href="assets/docs/school/aec.pdf"
-                                data-pdf-reader
-                                data-pdf-title="Acuerdos Escolares de Convivencia - IPET 424"
-                                class="button download-button"
-                                >Leer PDF</a
-                            >
-                            <a
-                                href="assets/docs/school/aec.pdf"
-                                download="Acuerdos Escolares de Convivencia - IPET 424.pdf"
-                                class="button button-download"
-                                >Descargar</a
-                            >
-                        </div>
-                    </article>
-                    <article class="subsection-card download-card" data-random-gradient>
-                        <h3>Anexo de los AEC</h3>
-                        <p class="text">Incorporación de la tecnología.</p>
-                        <div class="pdf-buttons">
-                            <a
-                                href="assets/docs/school/aec-anexo.pdf"
-                                data-pdf-reader
-                                data-pdf-title="Acuerdos Escolares de Convivencia (Anexo: Dispositivos Digitales) - IPET 424"
-                                class="button download-button"
-                                >Leer PDF</a
-                            >
-                            <a
-                                href="assets/docs/school/aec-anexo.pdf"
-                                download="Acuerdos Escolares de Convivencia (Anexo: Dispositivos Digitales) - IPET 424.pdf"
-                                class="button button-download"
-                                >Descargar</a
-                            >
-                        </div>
-                    </article>
-                </div>
-            </section>
-            <!-- SECCIÓN: CALCULADORA DE PROMEDIOS (WIDGET JS) -->
-            <section id="herramientas" class="section-card herramientas-section" data-random-gradient>
-                <h2>Herramientas Estudiantiles</h2>
-                <div id="calculator-box" class="subsection-card calculator-box" data-random-gradient>
-                    <h3>Calculadora Rápida de Promedios</h3>
-                    <p class="text">Ingresá tus notas para calcular el promedio del trimestre o cuatrimestre:</p>
-                    <form id="form-promedio" onsubmit="event.preventDefault()">
-                        <div class="campo-nota">
-                            <label for="nota1">Nota 1:</label>
-                            <input
-                                type="number"
-                                id="nota1"
-                                class="input"
-                                min="1"
-                                max="10"
-                                step="0.5"
-                                placeholder="Ej: 7"
-                            />
-                        </div>
-                        <div class="campo-nota">
-                            <label for="nota2">Nota 2:</label>
-                            <input
-                                type="number"
-                                id="nota2"
-                                class="input"
-                                min="1"
-                                max="10"
-                                step="0.5"
-                                placeholder="Ej: 8"
-                            />
-                        </div>
-                        <div class="campo-nota">
-                            <label for="nota3">Nota 3:</label>
-                            <input
-                                type="number"
-                                id="nota3"
-                                class="input"
-                                min="1"
-                                max="10"
-                                step="0.5"
-                                placeholder="Ej: 6"
-                            />
-                        </div>
-                        <button type="button" class="button" id="button-calculate">Calcular Promedio</button>
-                    </form>
-                    <div id="result-promedio" class="result-box"></div>
-                </div>
-            </section>
-            <!-- SECCIÓN: INFORMACIÓN DEL CENTRO -->
-            <section id="centro" class="section-card centro-section" data-random-gradient>
-                <h2>El Centro de Estudiantes</h2>
-                <p class="text paragraph">
-                    Somos la comisión electa por los estudiantes para representar tus derechos, organizar jornadas y
-                    mejorar nuestro espacio escolar.
-                </p>
-                <article class="subsection-card" data-random-gradient>
-                    <h3>Conocé nuestro estatuto!</h3>
-                    <p class="text paragraph">
-                        Es el documento oficial que rige el funcionamiento del Centro de Estudiantes.
-                    </p>
-                    <div class="pdf-buttons">
-                        <a
-                            href="assets/docs/school/estatuto.pdf"
-                            data-pdf-reader
-                            data-pdf-title="ESTATUTO DEL C.E. IPET N° 424 (31-07-2022)"
-                            class="button download-button"
-                            >Leer PDF</a
-                        >
-                        <a
-                            href="assets/docs/school/estatuto.pdf"
-                            download="ESTATUTO DEL C.E. IPET N° 424 (31-07-2022).pdf"
-                            class="button download-button"
-                            >Descargar</a
-                        >
                     </div>
-                </article>
-                <div id="school-map-container" class="subsection-card school-map-container" data-random-gradient>
-                    <h3>Mapa / Ubicación de las Instalaciones</h3>
-                    <img
-                        src="assets/img/plano.jpg"
-                        alt="Plano de talleres y aulas IPET 424"
-                        id="school-map"
-                        class="img-responsive school-map"
-                        loading="lazy"
-                    />
-                    <a href="assets/img/plano.jpg" download="Plano del IPET 424.jpg" class="button download-button"
-                        >Descargar Mapa</a
-                    >
+
+                    <div class="home-mascot-stage" aria-label="Mascota interactiva del sitio">
+                        <button
+                            type="button"
+                            id="home-mascot-button"
+                            class="home-mascot-button"
+                            title="Tocame para cambiar de mensaje"
+                        >
+                            <img
+                                src="assets/img/mascot/wow.svg"
+                                alt="Mascota del Centro de Estudiantes"
+                                class="home-mascot-img"
+                            />
+                        </button>
+                        <span id="home-mascot-bubble" class="home-mascot-bubble">
+                            Hola! Tocame o elegí a dónde ir 👇
+                        </span>
+                    </div>
                 </div>
             </section>
-            <!-- SECCIÓN: BUZÓN Y CONTACTO -->
-            <section id="contacto" class="section-card contacto-section" data-random-gradient>
-                <h2>Buzón de Sugerencias y Reclamos</h2>
-                <p class="text paragraph">
-                    Tu opinión es anónima (si así lo preferís) y nos sirve para llevar propuestas a la dirección.
-                </p>
-                <div id="iframe-container" class="iframe-container">
-                    <iframe
-                        src="https://docs.google.com/forms/d/e/1FAIpQLSeHsjxAdZDWp6QH7vqKkcFEUpH4iLI4bY8FRK3d0nGlL-arpA/viewform?usp=header"
-                        id="form-contact"
-                        class="form-contact"
-                        width="100%"
-                        height="500"
-                        frameborder="0"
-                        marginheight="0"
-                        marginwidth="0"
-                        sandbox="allow-scripts allow-same-origin"
-                    ></iframe>
+
+            <!-- 2. BANDA HORIZONTAL DE NOVEDADES (NO TARJETA CUADRADA) -->
+            <section id="novedades-banda" class="section-card home-news-banner" data-random-gradient>
+                <div class="home-news-left">
+                    <div class="home-pulse-icon" aria-hidden="true">📣</div>
+                    <div>
+                        <span class="home-kicker">Cartelera activa</span>
+                        <h2 class="home-section-xl">Enterate de las últimas novedades!</h2>
+                        <p class="text paragraph">
+                            Avisos importantes, fechas de actividades, comunicados del centro y todo lo nuevo en un solo
+                            lugar.
+                        </p>
+                    </div>
                 </div>
-                <div>
-                    <a
-                        href="https://docs.google.com/forms/d/e/1FAIpQLSeHsjxAdZDWp6QH7vqKkcFEUpH4iLI4bY8FRK3d0nGlL-arpA/viewform?usp=header"
-                        target="_blank"
-                        rel="noopener"
-                        class="button download-button"
-                        >Abrir en pestaña nueva</a
-                    >
+                <div class="home-news-right">
+                    <a href="noticias.html" class="button download-button home-cta-lg">Ir a Novedades →</a>
+                </div>
+            </section>
+
+            <!-- 3. BLOQUE ASIMÉTRICO PARA GENERADORES Y HERRAMIENTAS -->
+            <section id="herramientas-destacadas" class="section-card home-tools-showcase" data-random-gradient>
+                <div class="home-tools-header">
+                    <span class="home-kicker">Creadores y utilidades</span>
+                    <h2 class="home-section-xl">Conocé nuestros generadores de horarios, calendario y más</h2>
+                    <p class="text paragraph">
+                        Herramientas pensadas para organizarte rápido sin perder tiempo: armá tu grilla de cursada, creá
+                        tu calendario anual, generá códigos QR y usá las herramientas de texto.
+                    </p>
+                </div>
+
+                <div class="home-tools-visual-strip">
+                    <div class="home-feature-chip">
+                        <span class="home-chip-icon" aria-hidden="true">🗓️</span>
+                        <div>
+                            <strong>Horarios</strong>
+                            <span>Grillas por curso y módulos</span>
+                        </div>
+                    </div>
+                    <div class="home-feature-chip">
+                        <span class="home-chip-icon" aria-hidden="true">📅</span>
+                        <div>
+                            <strong>Calendario</strong>
+                            <span>Anual o por página para imprimir</span>
+                        </div>
+                    </div>
+                    <div class="home-feature-chip">
+                        <span class="home-chip-icon" aria-hidden="true">🔲</span>
+                        <div>
+                            <strong>QR, Texto y Braille</strong>
+                            <span>Editores y transcriptores</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="home-tools-footer">
+                    <a href="herramientas.html" class="button download-button home-cta-lg">Ir a Generadores →</a>
+                </div>
+            </section>
+
+            <!-- 4. DOS BLOQUES CON ESTÉTICA DISTINTA: TRÁMITES (IZQ) Y PROYECTOS (DER) -->
+            <section id="tramites-y-proyectos" class="home-split-band">
+                <article class="section-card home-split-card home-split-tramites" data-random-gradient>
+                    <div class="home-split-top">
+                        <span class="home-big-emoji" aria-hidden="true">📂</span>
+                        <span class="home-kicker">Vida escolar</span>
+                    </div>
+                    <h2 class="home-section-lg">Trámites, turnos y normas</h2>
+                    <p class="text paragraph">
+                        Todo lo relacionado con documentación escolar, acordes de convivencia, estructura de turnos y
+                        recursos del colegio está en su subpágina dedicada.
+                    </p>
+                    <a href="tramites.html" class="button download-button">Ir a Trámites →</a>
+                </article>
+
+                <article class="section-card home-split-card home-split-proyectos" data-random-gradient>
+                    <div class="home-split-top">
+                        <span class="home-big-emoji" aria-hidden="true">🚀</span>
+                        <span class="home-kicker">Manos a la obra</span>
+                    </div>
+                    <h2 class="home-section-lg">Proyectos y actividades del centro</h2>
+                    <p class="text paragraph">
+                        Mirá qué estamos impulsando: mejoras en el colegio, torneos, talleres entre estudiantes y
+                        acciones solidarias.
+                    </p>
+                    <a href="proyectos.html" class="button download-button">Ver Proyectos →</a>
+                </article>
+            </section>
+
+            <!-- 5. ¿RECIÉN TE ENTERÁS DEL PROYECTO? (WEB + CENTRO) -->
+            <section id="descubrir-proyecto" class="section-card home-about-story" data-random-gradient>
+                <div class="home-story-head">
+                    <span class="home-kicker">Detrás de escena y representación</span>
+                    <h2 class="home-section-xl">¿Recién te enterás del proyecto?</h2>
+                    <p class="text paragraph">
+                        Conocé cómo nació esta plataforma, quiénes la construyen y cómo trabaja la comisión del Centro
+                        de Estudiantes.
+                    </p>
+                </div>
+
+                <div class="home-link-list">
+                    <a href="proyecto-web.html" class="home-link-row">
+                        <span class="home-row-icon" aria-hidden="true">💻</span>
+                        <span class="home-row-text">
+                            <strong>Sobre la página y los desarrolladores</strong>
+                            <small>Cómo se construye el sitio, tecnologías y equipo detrás</small>
+                        </span>
+                        <span class="home-row-arrow" aria-hidden="true">→</span>
+                    </a>
+
+                    <a href="nosotros.html" class="home-link-row">
+                        <span class="home-row-icon" aria-hidden="true">🤝</span>
+                        <span class="home-row-text">
+                            <strong>Centro de Estudiantes y comisión directiva</strong>
+                            <small>Quiénes nos representan, funciones de cada cargo e historia</small>
+                        </span>
+                        <span class="home-row-arrow" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 6. EL COLEGIO Y RECURSOS ÚTILES -->
+            <section id="colegio-y-recursos" class="section-card home-school-resources" data-random-gradient>
+                <div class="home-story-head">
+                    <span class="home-kicker">Institución y material de consulta</span>
+                    <h2 class="home-section-xl">El IPET 424 y tus recursos del día a día</h2>
+                    <p class="text paragraph">
+                        Información del establecimiento y archivos útiles para acompañarte en clases y trabajos.
+                    </p>
+                </div>
+
+                <div class="home-dual-highlights">
+                    <a href="escuela.html" class="home-highlight-box">
+                        <span class="home-highlight-emoji" aria-hidden="true">🏫</span>
+                        <div>
+                            <strong>Nuestra Escuela: IPET N° 424</strong>
+                            <small>Especialidades técnicas, plano, ubicación y portal oficial</small>
+                        </div>
+                        <span class="home-row-arrow" aria-hidden="true">→</span>
+                    </a>
+
+                    <a href="recursos.html" class="home-highlight-box">
+                        <span class="home-highlight-emoji" aria-hidden="true">🗺️</span>
+                        <div>
+                            <strong>Recursos Útiles y Emergencias</strong>
+                            <small>Mapas, símbolos patrios, guías rápidas y teléfonos clave</small>
+                        </div>
+                        <span class="home-row-arrow" aria-hidden="true">→</span>
+                    </a>
+                </div>
+            </section>
+
+            <!-- 7. CONTACTO DIRECTO -->
+            <section id="contacto-directo" class="section-card home-contact-band" data-random-gradient>
+                <div class="home-contact-copy">
+                    <span class="home-kicker">Canales abiertos</span>
+                    <h2 class="home-section-lg">¿Tenés dudas, propuestas o querés escribirnos?</h2>
+                    <p class="text paragraph">
+                        Accedé a la mesa de entrada, dejá tu mensaje o encontrá nuestras vías de contacto oficiales.
+                    </p>
+                </div>
+                <div class="home-contact-cta">
+                    <a href="contacto.html" class="button download-button home-cta-lg">Ir a Contacto →</a>
                 </div>
             </section>
         </main>

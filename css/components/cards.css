@@ -2,7 +2,7 @@
     TARJETAS DE SECCIONES Y SUBSECCIONES
 ========================================== */
 .section-card {
-    padding: var(--space-base) var(--space-md);
+    padding: var(--space-md) var(--space-lg);
     border-radius: var(--radius-2xl);
     background: var(--bg-section-card);
     box-shadow: var(--shadow-section-card);
@@ -15,7 +15,7 @@
 }
 .subsection-card {
     margin: var(--space-md) auto;
-    padding: var(--space-base) var(--space-md);
+    padding: var(--space-md) var(--space-lg);
     border-radius: var(--radius-lg);
     background: var(--bg-subsection-card);
     box-shadow: var(--shadow-subsection-card);

@@ -29,9 +29,9 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                         |
 | :-------------------------- | :------------------------------ |
-| Versión actual              | 0.53-alpha (02/11/2026)         |
+| Versión actual              | 0.54-alpha (02/11/2026)         |
 | Inicio del desarrollo       | 7 de agosto de 2026             |
-| Lanzamiento previsto (v1.0) | 9 de marzo de 2027              |
+| Lanzamiento previsto (v1.0) | 23 de marzo de 2027             |
 | Fase                        | Alpha                           |
 | Publicación                 | GitHub Pages y Cloudflare Pages |
 | Licencia                    | MIT                             |
@@ -141,7 +141,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
 
-La última versión, 0.53-alpha, añadió una nueva herramienta: transcriptor de texto, para transcribir a Código Morse y Braille y copiar el resultado.
+La última versión, 0.54-alpha, reworkeó el index con tarjetas dinámicas y más variadas.
 
 ## Datos personales
 
