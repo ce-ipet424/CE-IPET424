@@ -2,6 +2,9 @@
     GENERADOR DE DEGRADÉ ALEATORIO POR MODO
 ========================================== */
 
+const RANDOM_GRADIENTS_STORAGE_KEY = "randomGradientsEnabled";
+let randomGradientsEnabled = localStorage.getItem(RANDOM_GRADIENTS_STORAGE_KEY) !== "false";
+
 // Modos que NO deben recibir gradiente aleatorio (colores fijos)
 const DISABLED_CLASSES = ["high-contrast-mode", "code-mode"];
 
@@ -39,7 +42,7 @@ const MODE_PALETTES = {
 
 function getActiveModeKey() {
     const body = document.body;
-
+    if (!body) return "light";
     if (DISABLED_CLASSES.some((cls) => body.classList.contains(cls))) {
         return null;
     }
@@ -49,7 +52,6 @@ function getActiveModeKey() {
     if (body.classList.contains("summer-mode")) return "summer";
     if (body.classList.contains("pink-mode")) return "pink";
     if (body.classList.contains("dark-mode")) return "dark";
-
     return "light";
 }
 
@@ -63,13 +65,34 @@ function clearCardGradients(cards) {
     });
 }
 
+function updateRandomGradientsButton() {
+    const button = document.getElementById("button-random-gradients");
+    if (button) {
+        const label = randomGradientsEnabled ? "Gradientes dinámicos: sí" : "Gradientes dinámicos: no";
+        if (button.textContent !== label) {
+            button.textContent = label;
+        }
+        button.setAttribute("aria-pressed", String(randomGradientsEnabled));
+    }
+}
+
+export function setRandomGradientsState(enabled) {
+    randomGradientsEnabled = Boolean(enabled);
+    localStorage.setItem(RANDOM_GRADIENTS_STORAGE_KEY, String(randomGradientsEnabled));
+    updateRandomGradientsButton();
+    applyRandomGradients();
+}
+
 export function applyRandomGradients() {
     const cards = document.querySelectorAll("[data-random-gradient]");
     if (cards.length === 0) return;
 
-    const modeKey = getActiveModeKey();
+    if (!randomGradientsEnabled) {
+        clearCardGradients(cards);
+        return;
+    }
 
-    // Si está en modo código o alto contraste, removemos cualquier gradiente inline
+    const modeKey = getActiveModeKey();
     if (!modeKey) {
         clearCardGradients(cards);
         return;
@@ -93,9 +116,12 @@ export function applyRandomGradients() {
 }
 
 export function initRandomGradients() {
-    applyRandomGradients();
+    if (!document.body) return;
 
-    // Reaplica o limpia automáticamente cuando cambia la clase del <body> al cambiar de tema
+    applyRandomGradients();
+    updateRandomGradientsButton();
+
+    // Reaplica o limpia cuando cambia la clase del <body> al cambiar de tema
     const observer = new MutationObserver((mutations) => {
         for (const mutation of mutations) {
             if (mutation.type === "attributes" && mutation.attributeName === "class") {
@@ -108,5 +134,20 @@ export function initRandomGradients() {
     observer.observe(document.body, {
         attributes: true,
         attributeFilter: ["class"],
+    });
+
+    // Delegación de clic para el botón en Opciones
+    document.addEventListener("click", (e) => {
+        const toggleButton = e.target.closest("#button-random-gradients");
+        if (toggleButton) {
+            setRandomGradientsState(!randomGradientsEnabled);
+        }
+    });
+
+    // Sincroniza el texto del botón cuando se abre el modal de opciones
+    document.addEventListener("click", (e) => {
+        if (e.target.closest("#header-button-settings")) {
+            requestAnimationFrame(updateRandomGradientsButton);
+        }
     });
 }

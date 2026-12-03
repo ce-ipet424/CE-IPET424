@@ -67,19 +67,10 @@
         opacity: 0;
         transition: var(--transition-drawer-content);
     }
-    .config-button {
-        width: 12rem;
-        margin: var(--space-xs) auto;
-    }
-    .config-themes-button {
-        width: 100%;
-        margin: var(--space-xs) auto;
-    }
     .aside-title {
         margin-top: var(--space-md);
         margin-bottom: var(--space-sm);
     }
-
     .aside-options::-webkit-scrollbar {
         width: 0.3rem;
     }
@@ -151,5 +142,5 @@
 }
 
 .button-reroll-fact {
-    width: 8rem;
+    width: 100%;
 }

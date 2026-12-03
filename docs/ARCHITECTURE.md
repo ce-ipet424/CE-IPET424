@@ -163,6 +163,7 @@ CE-IPET424/
 │   │   ├── changelog.js                            # Convierte el CHANGELOG en HTML para el modal
 │   │   ├── font-size.js                            # Ajuste del tamaño de texto
 │   │   ├── gradients.js                            # Gradientes aleatorios en tarjetas
+│   │   ├── scrollspy.js                            # Sincronización del nav con el scroll
 │   │   ├── shortcuts.js                            # Atajos de teclado Alt + letra
 │   │   └── sound.js                                # Efectos de sonido y su interruptor
 │   └── main.js                                 # Punto de entrada: inicializa todos los módulos
@@ -170,24 +171,25 @@ CE-IPET424/
 ├── .nojekyll                               # Evita que GitHub Pages ignore carpetas con guion bajo
 ├── 404.html                                # Página de error 404
 ├── aviso-legal.html                        # Aviso legal del sitio: derechos y licencia
-├── CHANGELOG.md                            # Historial de cambios
-├── LICENSE                                 # Licencia MIT
-├── README.md                               # Documentación principal
 ├── calendario.html                         # Calendario descargable
+├── CHANGELOG.md                            # Historial de cambios
 ├── contacto.html                           # Formulario (Google Forms) y datos de contacto
 ├── creditos.html                           # Créditos del equipo de desarrollo
 ├── editor-texto.html                       # Herramientas de editor y contador de texto
 ├── escuela.html                            # Información institucional de la escuela
+├── feriados-y-efemerides.html              # Cultura: feriados y efemérides mundiales/nacionales
 ├── generador-qr.html                       # Código QR personalizable
 ├── herramientas.html                       # Herramientas útiles para estudiantes
 ├── horarios.html                           # Horarios con personalización y descarga
 ├── humans.txt                              # Créditos del equipo y datos técnicos del sitio
 ├── index.html                              # Portal principal
+├── LICENSE                                 # Licencia MIT
 ├── nosotros.html                           # Quiénes somos e integrantes del Centro
 ├── noticias.html                           # Noticias (sección preparada, sin contenido todavía)
 ├── notes.txt                               # Notas personales de trabajo (ignorado por Git)
 ├── proyecto-web.html                       # Sobre el proyecto web del C.E.
 ├── proyectos.html                          # Proyectos e iniciativas del Centro
+├── README.md                               # Documentación principal
 ├── recursos.html                           # Descargas y enlaces útiles (faltan algunos archivos)
 ├── robots.txt                              # Indicaciones para buscadores (bloquea la indexación)
 ├── terminos.html                           # Términos y condiciones de uso

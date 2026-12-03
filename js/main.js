@@ -22,6 +22,7 @@ import { initQuickNav } from "./ui/quick-nav.js";
 import { initFontSize } from "./utils/font-size.js";
 import { initScrollAnimations } from "./utils/animations.js";
 import { initRandomGradients } from "./utils/gradients.js";
+import { initNavScrollSpy } from "./utils/scrollspy.js";
 import { initDyslexia, initAnimations } from "./utils/accessibility.js";
 import { initSound, playSound } from "./utils/sound.js";
 import { initShortcuts } from "./utils/shortcuts.js";
@@ -47,6 +48,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     initDyslexia();
     initAnimations();
     initRandomGradients();
+    initNavScrollSpy();
     initSound();
     initShortcuts();
     initPdfReader();

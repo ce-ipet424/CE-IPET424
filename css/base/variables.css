@@ -44,17 +44,17 @@
     --bg-whats-new-version: var(--azul4);
     --text-whats-new-version: var(--blanco);
     /* CONTENIDO */
-    --bg-base: linear-gradient(90deg, var(--blanco) 0%, var(--celeste6) 100%);
-    --bg-base-inverted: linear-gradient(-90deg, var(--blanco) 0%, var(--celeste6) 100%);
+    --bg-base: linear-gradient(90deg, var(--blanco) 0%, var(--celeste5) 100%);
+    --bg-base-inverted: linear-gradient(-90deg, var(--blanco) 0%, var(--celeste5) 100%);
     /* LINK */
     --link: var(--azul1);
     --link-hover: var(--azul4);
     /* BARRA DE PROGRESO */
-    --progress-bar: var(--celeste2);
+    --progress-bar: var(--lila1);
     /* TARJETAS */
-    --bg-section-card: linear-gradient(90deg, var(--celeste6) 0%, var(--celeste5) 100%);
+    --bg-section-card: linear-gradient(90deg, var(--celeste6) 0%, var(--celeste4) 100%);
     --text-section-card: var(--azul2);
-    --bg-subsection-card: linear-gradient(-90deg, var(--celeste6) 0%, var(--celeste4) 100%);
+    --bg-subsection-card: linear-gradient(-90deg, var(--celeste5) 0%, var(--celeste3) 100%);
     --text-subsection-card: var(--azul1);
     /* TITULOS */
     --text-titles: var(--azul1);
@@ -63,15 +63,16 @@
     --bg-button-hover: var(--lila2);
     --text-button: var(--azul1);
     --text-button-hover: var(--azul1);
-    --border-button: var(--lila2);
+    --border-button: var(--lila1);
     /* BOTONES: HEADER */
-    --bg-header-icon-hover: var(--celeste5);
+    --bg-header-icon-hover: var(--celeste4);
+    --bg-button-close: rgba(129, 129, 129, 0.3);
     /* BOTONES: ASIDE */
     --bg-aside-button-hover: rgba(0, 0, 0, 0.1);
     --aside-button-icon: var(--celeste3);
     /* BOTONES: VOLVER ARRIBA */
-    --bg-scroll-button: var(--celeste5);
-    --bg-scroll-button-hover: var(--celeste3);
+    --bg-scroll-button: var(--lila2);
+    --bg-scroll-button-hover: var(--lila1);
     --arrow-button-scroll: var(--azul1);
     /* LECTOR PDF */
     --bg-pdf-reader: var(--azul2);

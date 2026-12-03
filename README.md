@@ -40,27 +40,28 @@ La fase alpha significa que el sitio ya funciona, pero algunas secciones todaví
 
 ## Qué hay en el sitio
 
-| Página                | Contenido                                                                      |
-| :-------------------- | :----------------------------------------------------------------------------- |
-| `index.html`          | Portal principal, con accesos a trámites, reglamento, herramientas y el Centro |
-| `nosotros.html`       | Quiénes somos, comisión directiva e integrantes                                |
-| `horarios.html`       | Horarios por año y curso, con personalización descarga en PNG o PDF            |
-| `calendario.html`     | Generador de calendario anual personalizable, con descarga                     |
-| `tramites.html`       | Trámites, formularios y documentos escolares                                   |
-| `recursos.html`       | Descargas, símbolos patrios, mapas, teléfonos de emergencia y guías rápidas    |
-| `contacto.html`       | Formulario de consultas (Google Forms), canales oficiales y ubicación          |
-| `editor-texto.html`   | Herramientas de edición y contador de texto                                    |
-| `escuela.html`        | Información institucional del IPET N° 424 y sus especialidades                 |
-| `generador-qr.html`   | Generador de código QR personalizable, con descarga                            |
-| `transcriptores.html` | Transcriptores a Morse y Braille                                               |
-| `herramientas.html`   | Herramientas y utilidades para estudiantes                                     |
-| `proyectos.html`      | Proyectos, talleres, torneos y acción social del Centro                        |
-| `noticias.html`       | Sección de noticias preparada, todavía sin contenido                           |
-| `proyecto-web.html`   | Información sobre el sitio web                                                 |
-| `aviso-legal.html`    | Aviso legal del sitio (Licencia)                                               |
-| `terminos.html`       | Términos, condiciones y políticas de privacidad                                |
-| `creditos.html`       | Créditos del proyecto y del equipo de desarrollo                               |
-| `404.html`            | Página de error                                                                |
+| Página                       | Contenido                                                                      |
+| :--------------------------- | :----------------------------------------------------------------------------- |
+| `index.html`                 | Portal principal, con accesos a trámites, reglamento, herramientas y el Centro |
+| `nosotros.html`              | Quiénes somos, comisión directiva e integrantes                                |
+| `horarios.html`              | Horarios por año y curso, con personalización descarga en PNG o PDF            |
+| `calendario.html`            | Generador de calendario anual personalizable, con descarga                     |
+| `tramites.html`              | Trámites, formularios y documentos escolares                                   |
+| `recursos.html`              | Descargas, símbolos patrios, mapas, teléfonos de emergencia y guías rápidas    |
+| `contacto.html`              | Formulario de consultas (Google Forms), canales oficiales y ubicación          |
+| `editor-texto.html`          | Herramientas de edición y contador de texto                                    |
+| `escuela.html`               | Información institucional del IPET N° 424 y sus especialidades                 |
+| `generador-qr.html`          | Generador de código QR personalizable, con descarga                            |
+| `transcriptores.html`        | Transcriptores a Morse y Braille                                               |
+| `feriados-y-efemerides.html` | Cultural: feriados próximos y efemérides nacionales/mundiales                  |
+| `herramientas.html`          | Herramientas y utilidades para estudiantes                                     |
+| `proyectos.html`             | Proyectos, talleres, torneos y acción social del Centro                        |
+| `noticias.html`              | Sección de noticias preparada, todavía sin contenido                           |
+| `proyecto-web.html`          | Información sobre el sitio web                                                 |
+| `aviso-legal.html`           | Aviso legal del sitio (Licencia)                                               |
+| `terminos.html`              | Términos, condiciones y políticas de privacidad                                |
+| `creditos.html`              | Créditos del proyecto y del equipo de desarrollo                               |
+| `404.html`                   | Página de error                                                                |
 
 La mayoría de las páginas comparten el mismo encabezado y pie de página. Además tienen dos paneles laterales: uno de configuración (temas, accesibilidad y opciones) y otro de widgets (próximo feriado, efeméride del día, frase, datos curiosos, clima y hora, y vistas del sitio). Los paneles no aparecen en `terminos.html` ni en la página 404, que tiene diseño propio.
 
@@ -141,7 +142,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
 
-La última versión, 0.54-alpha, reworkeó el index con tarjetas dinámicas y más variadas.
+La última versión, 0.55-alpha, añadió muchas nuevas animaciones, sonidos, opciones de interfaz y una subpágina nueva.
 
 ## Datos personales
 

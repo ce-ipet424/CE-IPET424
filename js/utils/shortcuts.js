@@ -37,5 +37,14 @@ export function initShortcuts() {
                 button.click();
             });
         }
+        // 3. Atajo Ctrl + K para abrir el buscador
+        if (e.ctrlKey && !e.altKey && !e.metaKey && key === "k") {
+            e.preventDefault();
+            const searchButton = document.getElementById("header-button-search");
+            if (searchButton) {
+                searchButton.click();
+            }
+            return;
+        }
     });
 }

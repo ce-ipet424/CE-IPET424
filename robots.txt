@@ -1,6 +1,6 @@
 # ====================================================
 #   Centro de Estudiantes IPET N° 424 - Sitio Web Oficial
-#   Desarrollado por el Centro de Estudiantes.
+#   Desarrollado por el Centro de Estudiantes
 #   ¿Revisando el código fuente?
 #   Visitá el repositorio: https://github.com/ce-ipet424/CE-IPET424
 # ====================================================

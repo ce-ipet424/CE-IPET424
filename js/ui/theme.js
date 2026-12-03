@@ -15,7 +15,7 @@ const THEMES = {
     "high-contrast": {
         class: "high-contrast-mode",
         favicon: "/assets/img/favicons/dark.png",
-        buttonText: "Modo Normal",
+        buttonText: "Modo Alto Contraste",
     },
     code: {
         class: "code-mode",
@@ -127,7 +127,7 @@ export function initTheme() {
         localStorage.setItem("restMode", enabled ? "activado" : "desactivado");
         const buttonRestMode = document.getElementById("button-rest");
         if (buttonRestMode) {
-            buttonRestMode.textContent = enabled ? "Modo Normal" : "Modo Descanso";
+            buttonRestMode.textContent = enabled ? "Modo descanso: sí" : "Modo descanso: no";
         }
         const pdfButtonRest = document.getElementById("pdf-button-rest");
         if (pdfButtonRest) {
@@ -152,7 +152,7 @@ export function initTheme() {
         const buttonRest = document.getElementById("button-rest");
         if (buttonRest) {
             const isRestActive = document.documentElement.classList.contains("rest-mode");
-            buttonRest.textContent = isRestActive ? "Modo Normal" : "Modo Descanso";
+            buttonRest.textContent = isRestActive ? "Modo descanso: sí" : "Modo descanso: no";
         }
         const pdfButtonRest = document.getElementById("pdf-button-rest");
         if (pdfButtonRest) {

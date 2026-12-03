@@ -4,13 +4,46 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.55.0-alpha - Versión Principal (03/12/26)
+
+- El modal de configuración ahora está dividido en dos columnas: Sonido (2 opciones) y Visual (3 opciones)
+- Nuevo botón en este modal, para desactivar los gradientes aleatorios de las tarjetas
+    - Cambios en `gradients.js`
+- Nuevo slider en este modal, para controlar el volumen de sonido del sitio
+    - Cambios en `sound.js`
+    - Cambios en `buttons.js`
+- Los enlaces del nav ahora se destacan a medida que se hace scroll por la página, con la nueva función en `js/utils/scrollspy.js`
+- Los enlaces del Header ahora incluyen un icono a la izquierda para destacar mejor cada enlace
+    - Estos iconos y los enlaces tienen nueva animación al hacer hover
+- Ahora el botón de la mascota, botones de cerrar y enlaces del header tienen sonido
+- Nuevas animaciones de hover más complejas para los logos, enlaces y botones del header
+- Nuevo atajo de teclado Ctrl + K para abrir el buscador del sitio
+- Se intensificaron los gradientes fijos por defecto
+- El borde de los botones e inputs ahora es más oscuro
+- El botón de volver arriba y la barra de progreso de lectura ahora son lila
+- Nueva subpágina `feriados-y-efemerides.html`, vacía de momento, accesible desde el header y el buscador
+- Ahora el botón de modo descanso incluye Sí / No al actaivarse o desactivarse
+- Nueva variable para el color de fondo del botón de cerrar modal (ya no usa la misma que el botón del header)
+- Las letras en modo código tienen menos separación
+- El subtítulo del header ahora comienza con "Sitio" en lugar de "Portal"
+- Reorganización de `header.css` debido a su extensión
+- Se arregló el formato de muchos nombres de archivos en el changelog agregando comillas invertidas
+- Se renomrbaron muchas clases del header y botones, y se crearon algunas nuevas
+- Los svg de los botones del header fueron renombrados para incluir button- al inicio
+- Los svg del footer fueron renombrados para incluir link- al inicio
+- `terminos.html` ahora incluye el modal de lectura de pdf
+- Se actualizó el README, el árbol de carpetas, humans y robots
+
+---
+
 ## v0.54.0-alpha - Versión Principal (02/12/26)
 
 - Rework del Index (página principal):
     - Todo el contenido anterior fue removido
     - Ahora las diferentes tarjetas dan información sobre el sitio completo y dirigen a las subpáginas
-    - Organización y dinamismo con `home.css` y `home.js`
+    - Organización y dinamismo con `css/modules/home.css` y `js/modules/home.js`
     - Nuevas variables únicas en `home.css` para controlar tamaños únicos del Index (de momento)
+    - El título de la pestaña volvió a tener Inicio antes del sufijo
     - Aparece la mascota por primera vez en una página regular
     - Aclaración: el plan es seguir reworkeando las subpáginas con la misma estética que el index
 - Los gradientes de modo claro y rosa ya no incluyen el celeste más oscuro, y el de modo oscuro ya no incluye el azul más oscuro
@@ -217,8 +250,8 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
     - Nuevos: abrir panel de configuración, temas, búsqueda, accesibilidad y compartir
 - Nueva sección en `nosotros.html` con los integrantes del C.E. (nombre, curso y cargo)
 - Archivos `members.css` para las tarjetas, `members.js` y `members.json` para guardar y mostrar los nombres
-- El título de pestaña de 404.html ahora no incluye el sufijo de Centro[...]
-- El título de 404.html ahora es 404 Error
+- El título de pestaña de `404.html` ahora no incluye el sufijo de Centro[...]
+- El título de `404.html` ahora es 404 Error
 - Carpeta `assets/img/gallery/members` con imágenes placeholder de los miembros del C.E.
 - Carpetas vacías futuras `assets/img/gallery/school` y `/icons/buttons`
 - Se corrigió el nombre de los mapas svg
@@ -779,11 +812,11 @@ CAMBIOS VARIADOS
 - Se agregó un nuevo archivo `assets/data/facts.json` para guardar los datos curiosos
 - Se agregaron nuevos archivos .MD:
 
-1. ARCHITECTURE.md el cual incluye el árbol de carpetas y archivos que previamente estaba en el README
-2. CONTRIBUTING.md que incluye una guía de estándares y convenciones de desarrollo para el sitio
+1. `ARCHITECTURE.md` el cual incluye el árbol de carpetas y archivos que previamente estaba en el README
+2. `CONTRIBUTING.md que incluye una guía de estándares y convenciones de desarrollo para el sitio
 
-- El archivo de changelog ahora está en formato .MD y contiene el nombre completo de las versiones
-- README.md ahora contiene un changelog más reducido y se actualizó la tabla de contenidos
+- El archivo de changelog ahora está en formato `.MD` y contiene el nombre completo de las versiones
+- `README.md` ahora contiene un changelog más reducido y se actualizó la tabla de contenidos
 - Se cambiaron algunas clases del aside
 - Se corrigió el error de la barra de progreso, ahora se encuentra centrada correctamente en el header
 - Se corrigieron rutas de sonido y de cursores
@@ -793,7 +826,7 @@ CAMBIOS VARIADOS
 
 - Ahora el escudo en el header dirige a la página web del colegio
 - Se arregló el atajo de teclado para cerrar los modales
-- El roadmap del README se movió al nuevo archivo ROADMAP.md
+- El roadmap del README se movió al nuevo archivo `ROADMAP.md`
 - Se actualizó el árbol de carpetas
 - Se cambiaron los valores de z-index
 - Se agregó la carpeta `assets/img/schedules` para una futura función
@@ -805,7 +838,7 @@ CAMBIOS VARIADOS
 
 ### v0.30.3-alpha (04/10/26)
 
-- Se agregaron temas futuros a theme.js
+- Se agregaron temas futuros a `theme.js`
 - Se actualizaron las instrucciones de CONTRIBUTING
 - Se actualizó el ROADMAP para incluir división de periodos de desarrollo y cambio de planes
 - La fecha provisional de lanzamiento ahora es el 9 de marzo de 2027
@@ -1011,15 +1044,15 @@ CAMBIOS VARIADOS
 ## v0.24-alpha - Versión Principal (13/09/26)
 
 - Se agregaron dos nuevos modos de color: alto contraste y escala de grises (monocromático). El primero modifica toda la paleta de colores y el segundo aplica un filtro a la página. Ambos modifican además el favicon
-- Se reworkeó todo el archivo theme.js y sus funciones para permitir añadir más temas de color en un futuro
+- Se reworkeó todo el archivo `theme.js` y sus funciones para permitir añadir más temas de color en un futuro
 - Se agregaron nuevos atributos a los botones del aside
-- Se cambió el texto del footer-copyright en 404.html
+- Se cambió el texto del footer-copyright en `404.html`
 
 ### v0.24.1-alpha (13/09/26)
 
-- Se prepararon todos los archivos html y components para la adición futura de un nuevo aside
+- Se prepararon todos los archivos `html` y `components` para la adición futura de un nuevo aside
 - Se actualizó el favicon de escala de grises
-- Ahora los colores de ::selection y la barra de progreso de lectura se manejan con variables
+- Ahora los colores de `::selection` y la barra de progreso de lectura se manejan con variables
 - En modo de alto contraste, se cambió el fondo del hero, así como varios colores de texto, fondo y outlines
 - Se agregó un nuevo titulo para separar más los botones del aside-config
 - Se unificó el estilo del weather-widget con los botones
@@ -1035,7 +1068,7 @@ CAMBIOS VARIADOS
 
 - Se añadió un botón de modo descanso que añade un filtro de color a toda la página
 - Se añadió una barra de scroll al aside de opciones
-- Se renombró la clase modo-oscuro a dark-mode
+- Se renombró la clase `modo-oscuro` a `dark-mode`
 
 ### v0.23.1-alpha (08/09/26)
 
@@ -1046,7 +1079,7 @@ CAMBIOS VARIADOS
 - Se modificó el nombre de muchas variables y funciones js a inglés
 - Se agregó un title al logo completo del footer
 - Se achicaron un poco los logos del header
-- Se agregaron funciones provisorias de accesibilidad en accesibility.js
+- Se agregaron funciones provisorias de accesibilidad en `accesibility.js`
 
 ---
 
@@ -1054,8 +1087,8 @@ CAMBIOS VARIADOS
 
 - Se agregó contenido de placeholder y un menú personalizado a todas las subpáginas con el objetivo de mejorar la navegación
 - Se arreglaron los button-active del menú al fondo de cada página
-- Se corrigió el footer en 404.html
-- Se eliminaron los íconos innecesarios en assets/img/icons, volviendo a tener .gitkeep
+- Se corrigió el footer en `404.html`
+- Se eliminaron los íconos innecesarios en `assets/img/icons`, volviendo a tener `.gitkeep`
 
 ### v0.22.1-alpha (06/09/26)
 
@@ -1078,11 +1111,11 @@ CAMBIOS VARIADOS
 
 ## v0.21-alpha - Versión Principal (05/09/26)
 
-- Se separaron correctamente todos los estilos de celular y base (base.css) y los de pc (desktop.css)
+- Se separaron correctamente todos los estilos de celular y base (`base.css`) y los de pc (`desktop.css`)
 - Se implementó y trabajó correctamente el layout de celular para darle una apariencia ordenada y corregida
 - Se restructuró todo el css del sitio, separando los selectores y propiedades por secciones de contenido y elementos
 - Se renombraron muchos ids y clases para mas claridad y especificidad
-- Ahora el texto tiene las clases "text" y "Paragraph" para poder centrarlos y hacer que tengan cursor:text. Además, los párrafos tienen text-wrap:balance para tener mejor estructura
+- Ahora el texto tiene las clases "text" y "Paragraph" para poder centrarlos y hacer que tengan `cursor:text`. Además, los párrafos tienen `text-wrap:balance` para tener mejor estructura
 - Ahora el cursor:text es más grande
 - Ahora el fondo del hero-section ya no se mueve al hacer scroll
 - Se oscureció el color del texto del footer en modo oscuro
@@ -1090,7 +1123,7 @@ CAMBIOS VARIADOS
 - Se cambiaron muchísimos padding, margin, border-radius y tamaños entre el diseño en pc y en celular
 - Ahora en celular el título no está en uppercase y hay un solo logo en lugar de dos
 - Los enlaces del footer ahora se encuentran divididos en dos columnas: una para redes de contacto y otra para los enlaces del proyecto
-- Se corrigieron muchos ids y clases en los archivos .js
+- Se corrigieron muchos ids y clases en los archivos `.js`
 
 ### v0.21.1-alpha (05/09/26)
 
@@ -1098,10 +1131,10 @@ CAMBIOS VARIADOS
 
 ### v0.21.2-alpha (05/09/26)
 
-- Ahora la pantalla de carga es un elemento que se inyecta en cada subpágina, así como en la principal, con una nueva función en components.js
+- Ahora la pantalla de carga es un elemento que se inyecta en cada subpágina, así como en la principal, con una nueva función en `components.js`
 - Ya no es un elemento que se encuentra únicamente en el index.html
 - En las subpáginas el h2 es Cargando...
-- Se agregó un archivo changelog.txt para llevar registro de los cambios en cada versión, tanto permanentes como temporales
+- Se agregó un archivo `changelog.txt` para llevar registro de los cambios en cada versión, tanto permanentes como temporales
 
 ### v0.21.3-alpha (06/09/26)
 
@@ -1174,7 +1207,7 @@ DISEÑO:
 
 FUNCIONES:
 
-- Se modularizó más el archivo main.js en buttons.js, banners.js y shortcuts.js el primero conteniendo los botones y el widget, el segundo conteniendo el toast, el offline-banner y la barra de lectura, y el ultimo los atajos de teclado
+- Se modularizó más el archivo `main.js` en `buttons.js`, `banners.js` y `shortcuts.js` el primero conteniendo los botones y el widget, el segundo conteniendo el toast, el offline-banner y la barra de lectura, y el ultimo los atajos de teclado
 - Sus funciones ahora se importan
 - Se cambió el funcionamiento del widget del clima
 - Se agregó un atajo de teclado para copiar el enlace de la web, y otros para el modo de escala de grises/alto contraste (aun no implementados)
@@ -1204,7 +1237,7 @@ FUNCIONES:
 
 ### v0.20.6-alpha (02/09/26)
 
-- Se automatizó el incremento en el año en el copyright del footer, con una nueva funcion en main.js
+- Se automatizó el incremento en el año en el copyright del footer, con una nueva funcion en `main.js`
 
 ### v0.20.7-alpha (02/09/26)
 
@@ -1232,7 +1265,7 @@ FUNCIONES:
 
 ## v0.19-alfa - Versión Principal (26/08/26)
 
-- Se agregó una pantalla de carga sencilla para cubrir el contendio mientras se cargan los componentes de la página. La misma se oculta con una animación con una nueva función en main.js
+- Se agregó una pantalla de carga sencilla para cubrir el contendio mientras se cargan los componentes de la página. La misma se oculta con una animación con una nueva función en `main.js`
 - Se cambió el z-index del header, pasando de 1000 a 100
 - Se agregó un border radius a la barra de progreso de lectura
 
@@ -1246,7 +1279,7 @@ FUNCIONES:
 - Se reworkeó la función de deshabilitar el menú contextual en imágenes para hacerla mas completa
 - Se personalizó la scrollbar (colores, ancho, etc)
 - Se agregaron más transiciones y animaciones
-- Se cambiaron de lugar las section cards en base.css
+- Se cambiaron de lugar las section cards en `base.css`
 - Ahora el boton de modo oscuro y el weather widget están en un contenedor aparte del nav
 
 ### v0.18.1-alfa (23/08/26)
@@ -1362,9 +1395,9 @@ FUNCIONES:
 - Se agregó contenido a robots.txt
 - Ahora el texto de los botones está en mayuscula y es un poco mas pequeño, se cambió el color del borde, y además tienen un pequeño margin arriba y abajo
 - Al hacer clic en los botones aparece una pequeña animacion
-- Se movió el css de #plano-escuela de desktop.css a base.css para arreglar el plano en celulares
-- Se agregó una función en main.js para evitar que las imágenes sean descargadas
-- Se arregló la ruta de los cursores e dark-mode.css, ahora funcionan de nuevo
+- Se movió el css de #plano-escuela de `desktop.css` a base.css para arreglar el plano en celulares
+- Se agregó una función en `main.js` para evitar que las imágenes sean descargadas
+- Se arregló la ruta de los cursores e `dark-mode.css`, ahora funcionan de nuevo
 - Se agregó un color personalizado al seleccionar texto en la web
 - Se agregaron easter eggs en el código
 
@@ -1386,13 +1419,13 @@ FUNCIONES:
 ### v0.14.5-alfa (18/08/26)
 
 - Se cambió el estilo del offline banner y el toast
-- Ahora normalize.css se importa desde styles.css en lugar de desde el head
+- Ahora `normalize.css` se importa desde `styles.css` en lugar de desde el head
 - Cambio secreto
 
 ### v0.14.6-alfa (18/08/26)
 
 - Se preparó el código para trabajar de forma diferente los modos de color
-- Se eliminó el archivo high contrast y se renombró el de dark mode a themes.css
+- Se eliminó el archivo `high contrast` y se renombró el de `dark mode` a `themes.css`
 
 ---
 
@@ -1405,8 +1438,8 @@ FUNCIONES:
 
 ## v0.12-alfa - Versión Principal (16/08/26)
 
-- Se modularizó el archivo main.js al igual que styles.js. La función de tema se encuentra en theme.js y la de cargar componentes en components.js, envueltas dentro de export
-- Se actualizó la ruta de los script en los html para incluir type="module"
+- Se modularizó el archivo `main.js` al igual que `styles.js`. La función de tema se encuentra en `theme.js` y la de cargar componentes en `components.js`, envueltas dentro de export
+- Se actualizó la ruta de los script en los html para incluir `type="module"`
 
 ### v0.12.1-alfa (16/08/26)
 
@@ -1415,14 +1448,14 @@ FUNCIONES:
 ### v0.12.2-alfa (16/08/26)
 
 - Se agregaron algunas carpetas vacías para contenido futuro
-- Se creó el archivo manifies.json en assets/data, para manejar el ícono que se le pone a la página al crear un acceso directo en celular
+- Se creó el archivo `manifies.json` en `assets/data`, para manejar el ícono que se le pone a la página al crear un acceso directo en celular
 - Los svg de cursores fueron movidos a su propia carpeta
 - Los png del favicon fueron renombrados y movidos a su propia carpeta
-- Se agregaron etiquetas meta="theme-color" al index para cambiar el color de la pestaña en celular, según el modo
+- Se agregaron etiquetas `meta="theme-color"` al index para cambiar el color de la pestaña en celular, según el modo
 
 ### v0.12.3-alfa (16/08/26)
 
-- Se agregó meta="theme-color" y el enlace a manifiest.json a todas las sub-paginas
+- Se agregó meta="theme-color" y el enlace a `manifiest.json` a todas las sub-paginas
 
 ### v0.12.4-alfa (16/08/26)
 
@@ -1446,7 +1479,7 @@ FUNCIONES:
 
 ### v0.12.9-alfa (16/08/26)
 
-- Se corrigió el nombre del icono en manifest.json para que funcione
+- Se corrigió el nombre del icono en `manifest.json` para que funcione
 
 ---
 
@@ -1466,10 +1499,10 @@ FUNCIONES:
 
 ## v0.10-alfa - Versión Principal (16/08/26)
 
-- Se reorganizó toda la estructura de styles.css. Ahora contiene @import a archivos modulares con ramas de estilos (fonts, variables, modos de color y diseños por resolucion)
-- Se crearon archivos .js para modularizar main.js en un futuro, además de links type="module" en los archivos .html, comentados por ahora para usarlos en un futuro
-- Se eliminó el archivo script.js
-- Se creó la página de error 404.html con la intención de hacerla personalizada en el futuro
+- Se reorganizó toda la estructura de `styles.css`. Ahora contiene `@import` a archivos modulares con ramas de estilos (fonts, variables, modos de color y diseños por resolucion)
+- Se crearon archivos `.js` para modularizar `main.js` en un futuro, además de links `type="module"` en los archivos .html, comentados por ahora para usarlos en un futuro
+- Se eliminó el archivo `script.js`
+- Se creó la página de error `404.html` con la intención de hacerla personalizada en el futuro
 - Se agregaron títulos de pestaña personalizados a las sub-páginas
 
 ### v0.10.1-alfa (16/08/26)
@@ -1481,11 +1514,11 @@ FUNCIONES:
 ## v0.9-alfa - Versión Principal (15/08/26)
 
 - Se crearon sub-páginas provisorias para la futura creación del SITIO web
-- Se agregaron muchas carpetas nuevas para una mejor organización futura (gallery, icons, etc) con archivos .gitkeep dentro
-- Ahora las fuentes de texto se encuentran en assets/fonts y se conectan con @font-face, en lugar de conectarse desde Google Fonts
+- Se agregaron muchas carpetas nuevas para una mejor organización futura (gallery, icons, etc) con archivos `.gitkeep` dentro
+- Ahora las fuentes de texto se encuentran en `assets/fonts` y se conectan con `@font-face`, en lugar de conectarse desde Google Fonts
 - Se renombraron los logos del CE y todos los pdfs a fin de acortar los nombres
-- Los pdfs ahora tienen el atributo download="" el cual contiene el nombre de descarga
-- Se reorganizaron todas las secciones de styles.css, añadiendo grandes títulos para separar mejor
+- Los pdfs ahora tienen el atributo `download=""` el cual contiene el nombre de descarga
+- Se reorganizaron todas las secciones de `styles.css`, añadiendo grandes títulos para separar mejor
 - Ahora los nombres de carpetas y archivos generales están en inglés
 
 ### v0.9.1-alfa (15/08/26)
@@ -1498,13 +1531,13 @@ FUNCIONES:
 ## v0.8-alfa - Versión Principal (15/08/26)
 
 - Restructuración del index: ahora el header y el footer se encuentran en archivos individuales
-- Se creó una carpeta "components" con header.html y footer.html, los cuales se conectan al index con una nueva funcion para cargar componentes en main.js (usando la función FETCH)
-- Se reordenaron algunas líneas de styles.css y main.js y se eliminaron algunas líneas vacías
+- Se creó una carpeta `components/` con `header.html` y `footer.html`, los cuales se conectan al index con una nueva funcion para cargar componentes en `main.js` (usando la función FETCH)
+- Se reordenaron algunas líneas de `styles.css` y `main.js` y se eliminaron algunas líneas vacías
 - Se unificaron Nunito y Nunito Sans en un mismo enlace a G. Fonts
 - Se eliminaron etiquetas meta obsoletas
 - Se agregó una descripcion en meta description
 - Se eliminaron los link "preload"
-- Se cambió la ubicación del link a main.js pasando a estar en el head con el atributo DEFER
+- Se cambió la ubicación del link a `main.js` pasando a estar en el head con el atributo DEFER
 
 ### v0.8.1-alfa (15/08/26)
 
@@ -1515,7 +1548,7 @@ FUNCIONES:
 ### v0.8.2-alfa (15/08/26)
 
 - Se corrigió el botón de modo oscuro, ya funciona de nuevo
-- En la carpeta js se añadio el archivo script.js para hacer pruebas de codigo
+- En la carpeta js se añadio el archivo `script.js` para hacer pruebas de codigo
 
 ### v0.8.3-alfa (15/08/26)
 
@@ -1614,7 +1647,7 @@ FUNCIONES:
 
 ## v0.4-alfa (09/08/26)
 
-- Modo oscuro (primera funcion en main.js)
+- Modo oscuro (primera funcion en `main.js`)
 - Cambiado el color de fondo a un gris claro
 
 ### v0.4.1-alfa (09/08/26)
@@ -1630,7 +1663,7 @@ FUNCIONES:
 - Logo del CE
 - Pdf del estatuto
 - Carpeta con svg de la mascota del CE
-- Colores del CE como variables en styles.css
+- Colores del CE como variables en `styles.css`
 
 ### v0.3.1-alfa (08/08/26)
 
@@ -1650,8 +1683,8 @@ FUNCIONES:
 
 ## v0.2-alfa (07/08/26)
 
-- Normalize.css
-- Link a main.js
+- `Normalize.css`
+- Link a `main.js`
 - Footer básico
 - Link rel "preload"
 
@@ -1668,5 +1701,5 @@ FUNCIONES:
 ### v0.1.2-alfa (07/08/26)
 
 - Meta tags (description, keywords, author, title)
-- Link for styles.css and favicon
+- Link for `styles.css` and favicon
 - Agregado el escudo del colegio (escudo.png)
