@@ -514,7 +514,7 @@
     transform: translateY(0) scale(1);
 }
 
-.button-close-modal {
+.button-close-header-modal {
     position: absolute;
     top: 0.8rem;
     right: 1rem;
@@ -528,12 +528,12 @@
     transition: var(--transition-button);
 }
 
-.button-close-modal:hover {
+.button-close-header-modal:hover {
     transform: scale(1.08);
     background-color: var(--bg-button-close);
 }
 
-.button-close-modal:active {
+.button-close-header-modal:active {
     transform: scale(1.06);
     background-color: var(--bg-button-close);
 }

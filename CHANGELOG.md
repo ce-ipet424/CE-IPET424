@@ -34,6 +34,10 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 - `terminos.html` ahora incluye el modal de lectura de pdf
 - Se actualizó el README, el árbol de carpetas, humans y robots
 
+## v0.55.1-alpha (03/12/26)
+
+- Se renombró la clase del botón de Cerrar Modal del header para solucionar el conflicto con el otro botón de cerrar modal
+
 ---
 
 ## v0.54.0-alpha - Versión Principal (02/12/26)
