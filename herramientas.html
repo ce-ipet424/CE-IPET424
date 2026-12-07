@@ -45,25 +45,38 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
+        <main id="main-content" class="main-content sp-main">
             <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Herramientas y Utilidades Estudiantiles</h2>
-                <p class="text paragraph">
-                    Espacio digital del Centro de Estudiantes del IPET N° 424 destinado a facilitar la organización
-                    académica. Accedé a creadores personalizados de horarios de cursada y calendarios anuales diseñados
-                    a medida para la comunidad escolar.
-                </p>
+            <section id="inicio" class="section-card hero-section sp-hero-card">
+                <span class="sp-corner-badge">🛠️ Utilidades</span>
+                <div class="sp-hero-split">
+                    <div>
+                        <span class="sp-inline-pill">Organización Escolar</span>
+                        <h2 class="sp-hero-title">Herramientas y Utilidades Estudiantiles</h2>
+                        <p class="text paragraph">
+                            Espacio digital del Centro de Estudiantes del IPET N° 424 destinado a facilitar la
+                            organización académica. Accedé a creadores personalizados de horarios de cursada y
+                            calendarios anuales diseñados a medida para la comunidad escolar.
+                        </p>
+                    </div>
+                    <img
+                        src="assets/img/mascot/wow.svg"
+                        alt="Mascota sorprendida en Herramientas"
+                        class="sp-mascot-float"
+                    />
+                </div>
             </section>
             <!-- SECCIÓN: TARJETAS DE ACCESO A HERRAMIENTAS NUEVAS -->
-            <section id="herramientas-interactivas" class="section-card" data-random-gradient>
+            <section id="herramientas-interactivas" class="section-card sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Online</span>
                 <h2>Generadores y Utilidades Online</h2>
                 <p class="text paragraph">
                     Herramientas diseñadas para organizar tu cursada, consultar módulos y planificar el año lectivo.
                 </p>
                 <div class="grid-cards">
                     <!-- Tarjeta 1: Horarios -->
-                    <article id="horarios-card" class="subsection-card download-card" data-random-gradient>
+                    <article id="horarios-card" class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Grillas</span>
                         <div>
                             <h3>Generador de Horarios</h3>
                             <p class="text paragraph">
@@ -72,12 +85,13 @@
                                 manera rápida.
                             </p>
                         </div>
-                        <div>
+                        <div class="sp-action-row">
                             <a href="horarios.html" class="button download-button"> Ir a Horarios </a>
                         </div>
                     </article>
                     <!-- Tarjeta 2: Calendario -->
-                    <article id="calendario-card" class="subsection-card download-card" data-random-gradient>
+                    <article id="calendario-card" class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">12 Meses / 1 Pág</span>
                         <div>
                             <h3>Generador de Calendario Anual</h3>
                             <p class="text paragraph">
@@ -86,12 +100,13 @@
                                 imprimir.
                             </p>
                         </div>
-                        <div>
+                        <div class="sp-action-row">
                             <a href="calendario.html" class="button download-button"> Ir a Calendario </a>
                         </div>
                     </article>
                     <!-- Tarjeta 3: Generador QR -->
-                    <article id="qr-card" class="subsection-card download-card" data-random-gradient>
+                    <article id="qr-card" class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Enlaces y Texto</span>
                         <div>
                             <h3>Generador de Código QR</h3>
                             <p class="text paragraph">
@@ -100,12 +115,13 @@
                                 imprimir.
                             </p>
                         </div>
-                        <div>
+                        <div class="sp-action-row">
                             <a href="generador-qr.html" class="button download-button"> Ir al Generador </a>
                         </div>
                     </article>
                     <!-- Tarjeta 4: Editor de Texto -->
-                    <article id="texto-card" class="subsection-card download-card" data-random-gradient>
+                    <article id="texto-card" class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Formato</span>
                         <div>
                             <h3>Herramientas de Texto</h3>
                             <p class="text paragraph">
@@ -113,12 +129,17 @@
                                 lectura estimado.
                             </p>
                         </div>
-                        <div>
+                        <div class="sp-action-row">
                             <a href="editor-texto.html" class="button download-button"> Ir al Editor </a>
                         </div>
                     </article>
                     <!-- Tarjeta 5: Transcriptores -->
-                    <article id="transcriptores-card" class="subsection-card download-card" data-random-gradient>
+                    <article
+                        id="transcriptores-card"
+                        class="subsection-card download-card sp-card sp-wide-card"
+                        data-random-gradient
+                    >
+                        <span class="sp-corner-badge">Morse y Braille</span>
                         <div>
                             <h3>Transcriptores de Texto</h3>
                             <p class="text paragraph">
@@ -127,7 +148,7 @@
                                 para personas con discapacidad visual. Copiá el resultado y entendé como funciona.
                             </p>
                         </div>
-                        <div>
+                        <div class="sp-action-row">
                             <a href="transcriptores.html" class="button download-button"> Ir al Transcriptor </a>
                         </div>
                     </article>

@@ -1,7 +1,7 @@
 {
-    "label": "v0.55.1-alpha",
-    "version": "0.55.1",
+    "label": "v0.56.0-alpha",
+    "version": "0.56.0",
     "phase": "alpha",
-    "type": "minor",
-    "date": "2026-12-03"
+    "type": "major",
+    "date": "2026-12-07"
 }

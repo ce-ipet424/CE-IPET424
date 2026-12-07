@@ -45,30 +45,40 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
+        <main id="main-content" class="main-content sp-main">
             <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Créditos del Proyecto Web</h2>
+            <section id="inicio" class="section-card hero-section sp-hero-card">
+                <span class="sp-corner-badge">🙌 Reconocimiento</span>
+                <span class="sp-inline-pill">Comunidad IPET 424</span>
+                <h2 class="sp-hero-title">Créditos del Proyecto Web</h2>
                 <p class="text paragraph">
                     Reconocimiento al equipo técnico y estudiantes que hicieron posible este sitio.
                 </p>
             </section>
             <!-- SECCIÓN: EQUIPO WEB -->
-            <section id="desarrolladores" class="section-card desarrolladores-section" data-random-gradient>
+            <section
+                id="desarrolladores"
+                class="section-card desarrolladores-section sp-hero-card"
+                data-random-gradient
+            >
+                <span class="sp-corner-badge">Equipo</span>
                 <h2>Equipo de Desarrollo</h2>
                 <div id="grid-cards" class="grid-cards">
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Código</span>
                         <h3>Desarrollo Frontend</h3>
                         <p class="text paragraph">Diseño de interfaz, maquetación CSS y JavaScript dinámico.</p>
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Visual</span>
                         <h3>Diseño UI/UX</h3>
                         <p class="text paragraph">Estructuración visual y paletas de colores del Centro.</p>
                     </article>
                 </div>
             </section>
             <!-- SECCIÓN: ESTUDIANTES COLABORADORES -->
-            <section id="colaboradores" class="section-card colaboradores-section" data-random-gradient>
+            <section id="colaboradores" class="section-card colaboradores-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Especialidad</span>
                 <h2>Estudiantes Colaboradores</h2>
                 <p class="text paragraph">
                     Agradecimiento a los alumnos de la especialidad Informática por redactar contenidos y probar las
@@ -76,7 +86,8 @@
                 </p>
             </section>
             <!-- SECCIÓN: STACK TECNOLÓGICO -->
-            <section id="tecnologias" class="section-card tecnologias-section" data-random-gradient>
+            <section id="tecnologias" class="section-card tecnologias-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Stack</span>
                 <h2>Stack Tecnológico</h2>
                 <div id="table-container" class="table-container">
                     <h3>Herramientas Utilizadas</h3>
@@ -105,17 +116,32 @@
                 </div>
             </section>
             <!-- SECCIÓN: AGRADECIMIENTOS -->
-            <section id="agradecimientos" class="section-card agradecimientos-section" data-random-gradient>
-                <h2>Agradecimientos Especiales</h2>
-                <p class="text paragraph">
-                    A la directiva del IPET N° 424 y al equipo de profesores de especialidad por apoyar el desarrollo de
-                    software hecho por estudiantes.
-                </p>
+            <section
+                id="agradecimientos"
+                class="section-card agradecimientos-section sp-hero-card"
+                data-random-gradient
+            >
+                <span class="sp-corner-badge">Gracias</span>
+                <div class="sp-hero-split">
+                    <div>
+                        <h2>Agradecimientos Especiales</h2>
+                        <p class="text paragraph">
+                            A la directiva del IPET N° 424 y al equipo de profesores de especialidad por apoyar el
+                            desarrollo de software hecho por estudiantes.
+                        </p>
+                    </div>
+                    <img
+                        src="assets/img/mascot/happy.svg"
+                        alt="Mascota agradecida en Créditos"
+                        class="sp-mascot-float"
+                    />
+                </div>
             </section>
             <!-- SECCIÓN: LICENCIA ABIERTA -->
-            <section id="licencia" class="section-card licencia-section" data-random-gradient>
+            <section id="licencia" class="section-card licencia-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Open Source</span>
                 <h2>Código Abierto y Licencia</h2>
-                <article class="download-card">
+                <article class="download-card sp-card">
                     <h3>Licencia MIT</h3>
                     <p class="text paragraph">
                         Este proyecto es de código libre. Revisá nuestro repositorio oficial en GitHub.

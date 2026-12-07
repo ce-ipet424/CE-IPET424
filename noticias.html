@@ -7,7 +7,7 @@
         <meta name="robots" content="noindex, nofollow" />
         <meta
             name="description"
-            content="Enterate de las últimas novedades, anuncios y avisos importantes compartidos por el Centro de Estudiantes del IPET N° 424."
+            content="Enterate de las últimas novedades, convocatorias, comunicados y avisos importantes del Centro de Estudiantes del IPET N° 424."
         />
         <meta name="theme-color" id="theme-color" content="#0088FF" />
         <!-- TITULO DE LA PESTAÑA Y FAVICON -->
@@ -33,11 +33,8 @@
         <nav id="nav-card" class="nav-card" data-random-gradient>
             <button id="nav-button-menu" class="button nav-button-menu" aria-label="Abrir menú">☰</button>
             <ul id="nav-menu" class="nav-menu">
-                <li><a class="nav-menu-link" href="#desarrolladores">Equipo Web</a></li>
-                <li><a class="nav-menu-link" href="#colaboradores">Estudiantes Colaboradores</a></li>
-                <li><a class="nav-menu-link" href="#tecnologias">Stack Tecnológico</a></li>
-                <li><a class="nav-menu-link" href="#agradecimientos">Agradecimientos</a></li>
-                <li><a class="nav-menu-link" href="#licencia">Licencia Abierta</a></li>
+                <li><a class="nav-menu-link" href="#inicio">Cartelera</a></li>
+                <li><a class="nav-menu-link" href="#tablero-noticias">Novedades</a></li>
             </ul>
         </nav>
         <!-- PANEL LATERAL DE NOVEDADES -->
@@ -45,13 +42,64 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
+        <main id="main-content" class="main-content sp-main">
             <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Noticias y Novedades</h2>
-                <p class="text paragraph">
-                    Mantente informado sobre las últimas actualizaciones y novedades del Centro de Estudiantes.
-                </p>
+            <section id="inicio" class="section-card sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">📣 Cartelera</span>
+                <div class="sp-news-hero-row">
+                    <div>
+                        <span class="sp-inline-pill">IPET N° 424</span>
+                        <h2 class="sp-hero-title">Noticias y Novedades</h2>
+                        <p class="text paragraph">
+                            Avisos del día a día, convocatorias y novedades del Centro. (Contenido de ejemplo listo para
+                            cargar).
+                        </p>
+                    </div>
+                    <img
+                        src="assets/img/mascot/hello.svg"
+                        alt="Mascota saludando en Noticias"
+                        class="sp-mascot-float"
+                    />
+                </div>
+            </section>
+            <!-- SECCIÓN: TABLERO ASIMÉTRICO DE NOTICIAS -->
+            <section id="tablero-noticias" class="section-card" data-random-gradient>
+                <h2 class="sp-block-title">Lo más reciente</h2>
+                <div class="sp-news-grid">
+                    <article class="sp-card sp-news-featured">
+                        <span class="sp-corner-badge">Destacado</span>
+                        <div>
+                            <h3>Reunión abierta de delegados y cursos</h3>
+                            <p class="text paragraph">
+                                Espacio de intercambio para acercar inquietudes de cada división, coordinar actividades
+                                y sumar propuestas estudiantiles.
+                            </p>
+                        </div>
+                        <a href="contacto.html" class="button download-button">Enviar propuesta →</a>
+                    </article>
+
+                    <article class="sp-card">
+                        <span class="sp-corner-badge">Utilidades</span>
+                        <div>
+                            <h3>Generadores listos para usar</h3>
+                            <p class="text paragraph">
+                                Armá tu grilla horaria o calendario anual desde la sección de generadores.
+                            </p>
+                        </div>
+                        <a href="herramientas.html" class="button download-button">Ir a Generadores →</a>
+                    </article>
+
+                    <article class="sp-card">
+                        <span class="sp-corner-badge">Comunidad</span>
+                        <div>
+                            <h3>Proyectos en movimiento</h3>
+                            <p class="text paragraph">
+                                Consultá las iniciativas y actividades que impulsa la comisión.
+                            </p>
+                        </div>
+                        <a href="proyectos.html" class="button download-button">Ver Proyectos →</a>
+                    </article>
+                </div>
             </section>
         </main>
         <!-- PIE DE PÁGINA -->

@@ -29,7 +29,6 @@
     gap: var(--space-md);
 }
 
-/* Tipografía destacada de portada */
 .home-display-title {
     margin: 0;
     margin-top: var(--space-sm);
@@ -80,7 +79,6 @@
     background: rgba(255, 255, 255, 0.16);
 }
 
-/* 1. HERO CON MASCOTA */
 .home-hero-grid {
     display: grid;
     grid-template-columns: minmax(0, 1.45fr) minmax(220px, 0.85fr);
@@ -157,7 +155,6 @@
     }
 }
 
-/* 2. BANDA HORIZONTAL DE NOVEDADES */
 .home-news-banner {
     display: flex;
     flex-wrap: wrap;
@@ -205,7 +202,6 @@
     font-size: var(--fs-base);
 }
 
-/* 3. SHOWCASE DE GENERADORES */
 .home-tools-showcase {
     display: flex;
     flex-direction: column;
@@ -259,7 +255,6 @@
     opacity: 0.88;
 }
 
-/* 4. BLOQUE DIVIDIDO ASIMÉTRICO (TRÁMITES VS PROYECTOS) */
 .home-split-band {
     display: grid;
     grid-template-columns: 1.15fr 0.85fr;
@@ -295,7 +290,6 @@
     }
 }
 
-/* 5. LISTA INTERACTIVA "¿RECIÉN TE ENTERÁS DEL PROYECTO?" */
 .home-about-story {
     display: flex;
     flex-direction: column;
@@ -361,33 +355,6 @@
     transition: transform 0.22s ease;
 }
 
-/* RESPONSIVE */
-@media (max-width: 820px) {
-    .home-hero-grid,
-    .home-split-band,
-    .home-tools-visual-strip {
-        grid-template-columns: 1fr;
-    }
-
-    .home-mascot-stage {
-        order: -1;
-    }
-}
-
-/* RESPETO A REDUCCIÓN DE MOVIMIENTO */
-@media (prefers-reduced-motion: reduce) {
-    .home-mascot-button,
-    .home-pulse-icon,
-    .home-big-emoji,
-    .home-link-row,
-    .home-feature-chip,
-    .home-row-arrow {
-        animation: none !important;
-        transition: none !important;
-    }
-}
-
-/* 6. BLOQUE COLEGIO Y RECURSOS */
 .home-school-resources,
 .home-contact-band {
     display: flex;
@@ -448,7 +415,6 @@
     opacity: 0.88;
 }
 
-/* 7. FRANJA DE CONTACTO */
 .home-contact-band {
     flex-direction: row;
     flex-wrap: wrap;
@@ -466,13 +432,27 @@
 }
 
 @media (max-width: 820px) {
+    .home-hero-grid,
+    .home-split-band,
+    .home-tools-visual-strip,
     .home-dual-highlights {
         grid-template-columns: 1fr;
+    }
+
+    .home-mascot-stage {
+        order: -1;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .home-mascot-button,
+    .home-pulse-icon,
+    .home-big-emoji,
+    .home-link-row,
+    .home-feature-chip,
+    .home-row-arrow,
     .home-highlight-box {
+        animation: none !important;
         transition: none !important;
     }
 }

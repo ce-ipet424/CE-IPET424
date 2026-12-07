@@ -45,21 +45,33 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
+        <main id="main-content" class="main-content sp-main">
             <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Atención y Contacto</h2>
-                <p class="text paragraph">
-                    Ponete en contacto directo con el Centro de Estudiantes o envianos tu mensaje.
-                </p>
+            <section id="inicio" class="section-card hero-section sp-hero-card">
+                <span class="sp-corner-badge">💬 Canales Abiertos</span>
+                <div class="sp-hero-split">
+                    <div>
+                        <span class="sp-inline-pill">Centro de Estudiantes</span>
+                        <h2 class="sp-hero-title">Atención y Contacto</h2>
+                        <p class="text paragraph">
+                            Ponete en contacto directo con el Centro de Estudiantes o envianos tu mensaje.
+                        </p>
+                    </div>
+                    <img
+                        src="assets/img/mascot/hello.svg"
+                        alt="Mascota saludando en Contacto"
+                        class="sp-mascot-float"
+                    />
+                </div>
             </section>
             <!-- SECCIÓN: MESA DE ENTRADA -->
-            <section id="formulario" class="section-card formulario-section" data-random-gradient>
+            <section id="formulario" class="section-card formulario-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Directo</span>
                 <h2>Mesa de Entrada Digital</h2>
                 <p class="text paragraph">
                     Completá el formulario para enviar tus consultas de forma rápida y directa.
                 </p>
-                <div id="iframe-container" class="iframe-container">
+                <div id="iframe-container" class="iframe-container sp-frame-box">
                     <iframe
                         src="https://docs.google.com/forms/d/e/1FAIpQLSeHsjxAdZDWp6QH7vqKkcFEUpH4iLI4bY8FRK3d0nGlL-arpA/viewform?usp=header"
                         id="form-contact"
@@ -72,7 +84,7 @@
                         sandbox="allow-scripts allow-same-origin"
                     ></iframe>
                 </div>
-                <div>
+                <div class="sp-action-row">
                     <a
                         href="https://docs.google.com/forms/d/e/1FAIpQLSeHsjxAdZDWp6QH7vqKkcFEUpH4iLI4bY8FRK3d0nGlL-arpA/viewform?usp=header"
                         target="_blank"
@@ -83,10 +95,12 @@
                 </div>
             </section>
             <!-- SECCIÓN: REDES SOCIALES -->
-            <section id="redes" class="section-card redes-section" data-random-gradient>
+            <section id="redes" class="section-card redes-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Oficial</span>
                 <h2>Canales Oficiales</h2>
                 <div id="grid-cards" class="grid-cards">
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Social</span>
                         <h3>Instagram</h3>
                         <p class="text paragraph">Seguinos para enterarte de todas las novedades diarias.</p>
                         <a
@@ -97,7 +111,8 @@
                             >Ir a Instagram</a
                         >
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Correo</span>
                         <h3>Correo Electrónico</h3>
                         <p class="text paragraph">Contacto institucional formal para dudas y notas.</p>
                         <a href="mailto:ceipet424@gmail.com" class="button download-button">Enviar Mail</a>
@@ -105,7 +120,8 @@
                 </div>
             </section>
             <!-- SECCIÓN: BUZÓN DE SUGERENCIAS -->
-            <section id="buzon" class="section-card buzon-section" data-random-gradient>
+            <section id="buzon" class="section-card buzon-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Tu voz</span>
                 <h2>Buzón Anónimo</h2>
                 <p class="text paragraph">
                     Tu opinión importa. Podés dejarnos tus comentarios y críticas constructivas sin revelar tu
@@ -113,10 +129,15 @@
                 </p>
             </section>
             <!-- SECCIÓN: CÓMO LLEGAR -->
-            <section id="ubicacion" class="section-card ubicacion-section" data-random-gradient>
+            <section id="ubicacion" class="section-card ubicacion-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Sede</span>
                 <h2>Ubicación del Establecimiento</h2>
                 <p class="text paragraph">Dirección: 20 de Junio 201, Bº Porvenir.</p>
-                <div id="school-map-container" class="subsection-card school-map-container" data-random-gradient>
+                <div
+                    id="school-map-container"
+                    class="subsection-card school-map-container sp-card"
+                    data-random-gradient
+                >
                     <h3>Mapa Institucional</h3>
                     <a
                         href="https://maps.app.goo.gl/sc4sqfdvuMJjbHG78"
@@ -128,9 +149,10 @@
                 </div>
             </section>
             <!-- SECCIÓN: PREGUNTAS FRECUENTES -->
-            <section id="faq" class="section-card faq-section" data-random-gradient>
+            <section id="faq" class="section-card faq-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Consultas</span>
                 <h2>Preguntas Frecuentes</h2>
-                <div id="aec" class="subsection-card aec" data-random-gradient>
+                <div id="aec" class="subsection-card aec sp-card" data-random-gradient>
                     <h3>Consultas Comunes</h3>
                     <details>
                         <summary>¿Cuándo se reúnen?</summary>

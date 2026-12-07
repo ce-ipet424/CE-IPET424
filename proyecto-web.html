@@ -7,7 +7,7 @@
         <meta name="robots" content="noindex, nofollow" />
         <meta
             name="description"
-            content="Enterate de las últimas novedades, anuncios y avisos importantes compartidos por el Centro de Estudiantes del IPET N° 424."
+            content="Conocé cómo nació y se desarrolla el sitio web del Centro de Estudiantes IPET N° 424, su stack tecnológico y cómo sumarte al proyecto."
         />
         <meta name="theme-color" id="theme-color" content="#0088FF" />
         <!-- TITULO DE LA PESTAÑA Y FAVICON -->
@@ -33,11 +33,8 @@
         <nav id="nav-card" class="nav-card" data-random-gradient>
             <button id="nav-button-menu" class="button nav-button-menu" aria-label="Abrir menú">☰</button>
             <ul id="nav-menu" class="nav-menu">
-                <li><a class="nav-menu-link" href="#desarrolladores">Equipo Web</a></li>
-                <li><a class="nav-menu-link" href="#colaboradores">Estudiantes Colaboradores</a></li>
-                <li><a class="nav-menu-link" href="#tecnologias">Stack Tecnológico</a></li>
-                <li><a class="nav-menu-link" href="#agradecimientos">Agradecimientos</a></li>
-                <li><a class="nav-menu-link" href="#licencia">Licencia Abierta</a></li>
+                <li><a class="nav-menu-link" href="#inicio">El Proyecto</a></li>
+                <li><a class="nav-menu-link" href="#detalles-web">Arquitectura</a></li>
             </ul>
         </nav>
         <!-- PANEL LATERAL DE NOVEDADES -->
@@ -45,11 +42,55 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
+        <main id="main-content" class="main-content sp-main">
             <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Proyecto Web</h2>
-                <p class="text paragraph">Nuestro proyecto de sitio</p>
+            <section id="inicio" class="section-card sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">💻 Proyecto Web</span>
+                <span class="sp-inline-pill">Por y para estudiantes</span>
+                <h2 class="sp-hero-title">Nuestro proyecto de sitio</h2>
+                <p class="text paragraph">
+                    Una plataforma pensada para centralizar información, utilidades y novedades del IPET N° 424.
+                </p>
+            </section>
+            <!-- SECCIÓN: ARQUITECTURA Y PARTICIPACIÓN -->
+            <section id="detalles-web" class="section-card" data-random-gradient>
+                <h2 class="sp-block-title">Cómo se construye</h2>
+                <div class="sp-lab-grid">
+                    <article class="sp-card">
+                        <span class="sp-corner-badge">Stack</span>
+                        <h3>Tecnologías base</h3>
+                        <p class="text paragraph">
+                            Desarrollo modular en web estándar con temas dinámicos y variables CSS.
+                        </p>
+                        <div class="sp-stack-tags">
+                            <span class="sp-inline-pill">HTML5</span>
+                            <span class="sp-inline-pill">CSS Variables</span>
+                            <span class="sp-inline-pill">JS Modules</span>
+                        </div>
+                    </article>
+
+                    <article class="sp-card">
+                        <span class="sp-corner-badge">Sumate</span>
+                        <h3>¿Tenés ideas o querés colaborar?</h3>
+                        <p class="text paragraph">
+                            Cada sugerencia, corrección o aporte de estudiantes ayuda a mejorar la experiencia del
+                            portal.
+                        </p>
+                        <a href="contacto.html" class="button download-button">Contactar al equipo →</a>
+                    </article>
+                </div>
+
+                <div class="sp-lab-mascot-bar">
+                    <div>
+                        <span class="sp-inline-pill">En evolución</span>
+                        <p class="text paragraph">¡Seguimos sumando mejoras y secciones paso a paso!</p>
+                    </div>
+                    <img
+                        src="assets/img/mascot/wow.svg"
+                        alt="Mascota sorprendida en Proyecto Web"
+                        class="sp-mascot-float"
+                    />
+                </div>
             </section>
         </main>
         <!-- PIE DE PÁGINA -->
