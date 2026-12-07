@@ -77,6 +77,7 @@ CE-IPET424/
 │   │   ├── cards.css                               # Tarjetas
 │   │   ├── inputs.css                              # Campos de formulario y controles
 │   │   ├── modals.css                              # Ventanas modales
+│   │   ├── pills.css                               # Pastillas transparentes
 │   │   ├── toasts.css                              # Notificaciones flotantes
 │   │   └── widgets.css                             # Widgets del panel lateral
 │   ├── global/                                 # Estilos de componentes únicos
@@ -93,7 +94,8 @@ CE-IPET424/
 │   ├── misc/                                   # Estilos sueltos
 │   │   ├── error.css                               # Página 404 y errores
 │   │   ├── extras.css                              # Easter eggs
-│   │   └── specific.css                            # Estilos de casos particulares
+│   │   ├── specific.css                            # Estilos de casos particulares
+│   │   └── subpages.css                            # Subpáginas
 │   ├── modules/                                # Estilos de subpáginas con lógica propia
 │   │   ├── calendar.css                            # Calendario
 │   │   ├── controls.css                            # Paneles de personalización

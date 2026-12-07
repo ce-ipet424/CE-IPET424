@@ -29,7 +29,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                         |
 | :-------------------------- | :------------------------------ |
-| Versión actual              | 0.54-alpha (02/11/2026)         |
+| Versión actual              | 0.56-alpha (07/11/2026)         |
 | Inicio del desarrollo       | 7 de agosto de 2026             |
 | Lanzamiento previsto (v1.0) | 23 de marzo de 2027             |
 | Fase                        | Alpha                           |
@@ -142,7 +142,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
 
-La última versión, 0.55-alpha, añadió muchas nuevas animaciones, sonidos, opciones de interfaz y una subpágina nueva.
+La última versión, 0.56-alpha, ajustó la estética de las subpáginas a la del Inicio añadiendo interactividad, agregó un nuevo modo estacional Patrio, un nuevo botón en el Quick Nav y eliminó el contenido obsoleto del aside de novedades.
 
 ## Datos personales
 

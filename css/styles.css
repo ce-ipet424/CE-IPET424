@@ -19,8 +19,6 @@
 @import "global/quick-nav.css";
 
 /* COMPONENTES REUTILIZABLES */
-@import "components/loader.css";
-@import "components/scrollbar.css";
 @import "components/banners.css";
 @import "components/toasts.css";
 @import "components/modals.css";
@@ -29,6 +27,7 @@
 @import "components/cards.css";
 @import "components/accordion.css";
 @import "components/widgets.css";
+@import "components/pills.css";
 
 /* ESTRUCTURA Y LAYOUT */
 @import "layout/header.css";
@@ -38,6 +37,7 @@
 @import "layout/footer.css";
 
 /* ESTILOS ESPECÍFICOS */
+@import "misc/subpages.css";
 @import "misc/specific.css";
 @import "misc/error.css";
 @import "misc/extras.css";

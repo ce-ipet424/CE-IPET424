@@ -51,17 +51,25 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
+        <main id="main-content" class="main-content sp-main">
             <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Recursos Útiles y Herramientas</h2>
-                <p class="text paragraph">
-                    Espacio de consulta con material patrio, símbolos nacionales para trabajos prácticos, números de
-                    emergencia y guías escolares.
-                </p>
+            <section id="inicio" class="section-card hero-section sp-hero-card">
+                <span class="sp-corner-badge">📚 Biblioteca</span>
+                <div class="sp-hero-split">
+                    <div>
+                        <span class="sp-inline-pill">Material de Consulta</span>
+                        <h2 class="sp-hero-title">Recursos Útiles y Herramientas</h2>
+                        <p class="text paragraph">
+                            Espacio de consulta con material patrio, símbolos nacionales para trabajos prácticos,
+                            números de emergencia y guías escolares.
+                        </p>
+                    </div>
+                    <img src="assets/img/mascot/wow.svg" alt="Mascota en Recursos Útiles" class="sp-mascot-float" />
+                </div>
             </section>
             <!-- SECCIÓN: HIMNOS Y CANCIONES PATRIAS -->
-            <section id="himnos" class="section-card himnos-section" data-random-gradient>
+            <section id="himnos" class="section-card himnos-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Audio y Letra</span>
                 <h2>Símbolos y Canciones Patrias</h2>
                 <p class="text paragraph">
                     Escuchá las versiones oficiales, descargá la pista de audio o bajá la letra en formato PDF para los
@@ -69,86 +77,73 @@
                 </p>
                 <div id="grid-cards" class="grid-cards">
                     <!-- Tarjeta: Himno Nacional Argentino -->
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Oficial</span>
                         <h3>Himno Nacional Argentino</h3>
                         <p class="text paragraph">Versión oficial completa.</p>
                         <audio controls class="audio-player">
                             <source src="assets/audio/music/himno-nacional.mp3" type="audio/mpeg" />
                             Tu navegador no soporta la reproducción de audio.
                         </audio>
-                        <!-- Contenedor de botones de descarga dual -->
-                        <div
-                            class="download-buttons-group"
-                            style="display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap"
-                        >
+                        <div class="download-buttons-group sp-action-row">
                             <a
                                 href="assets/audio/music/himno-nacional.mp3"
                                 download="Himno_Nacional_Argentino.mp3"
                                 class="button download-button"
-                                style="flex: 1; text-align: center"
                                 >Descargar Música</a
                             >
                             <a
                                 href="assets/docs/patria/himno-nacional-letra.pdf"
                                 download="Himno_Nacional_Letra.pdf"
                                 class="button download-button"
-                                style="flex: 1; text-align: center"
                                 >Descargar Letra</a
                             >
                         </div>
                     </article>
                     <!-- Tarjeta: Marcha de San Lorenzo -->
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Marcha</span>
                         <h3>Marcha de San Lorenzo</h3>
                         <p class="text paragraph">Homenaje al General José de San Martín.</p>
                         <audio controls class="audio-player">
                             <source src="assets/audio/music/marcha-san-lorenzo.mp3" type="audio/mpeg" />
                             Tu navegador no soporta la reproducción de audio.
                         </audio>
-                        <div
-                            class="download-buttons-group"
-                            style="display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap"
-                        >
+                        <div class="download-buttons-group sp-action-row">
                             <a
                                 href="assets/audio/music/marcha-san-lorenzo.mp3"
                                 download="Marcha_San_Lorenzo.mp3"
                                 class="button download-button"
-                                style="flex: 1; text-align: center"
                                 >Descargar Música</a
                             >
                             <a
                                 href="assets/docs/patria/marcha-san-lorenzo-letra.pdf"
                                 download="Marcha_San_Lorenzo_Letra.pdf"
                                 class="button download-button"
-                                style="flex: 1; text-align: center"
                                 >Descargar Letra</a
                             >
                         </div>
                     </article>
                     <!-- Tarjeta: Canción a la Bandera (Aurora) -->
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Izamiento</span>
                         <h3>Canción a la Bandera (Aurora)</h3>
                         <p class="text paragraph">Interpretación para izamiento.</p>
                         <audio controls class="audio-player">
                             <source src="assets/audio/music/aurora.mp3" type="audio/mpeg" />
                             Tu navegador no soporta la reproducción de audio.
                         </audio>
-                        <div
-                            class="download-buttons-group"
-                            style="display: flex; gap: 10px; margin-top: 12px; flex-wrap: wrap"
-                        >
+                        <div class="download-buttons-group sp-action-row">
                             <a
                                 href="assets/audio/music/aurora.mp3"
                                 download="Aurora_Himno.mp3"
                                 class="button download-button"
-                                style="flex: 1; text-align: center"
                                 >Descargar Música</a
                             >
                             <a
                                 href="assets/docs/patria/aurora-letra.pdf"
                                 download="Aurora_Letra.pdf"
                                 class="button download-button"
-                                style="flex: 1; text-align: center"
                                 >Descargar Letra</a
                             >
                         </div>
@@ -156,14 +151,20 @@
                 </div>
             </section>
             <!-- SECCIÓN: DESCARGA DE MAPAS, BANDERAS Y ESCUDOS -->
-            <section id="descargas-patrias" class="section-card descargas-patrias-section" data-random-gradient>
+            <section
+                id="descargas-patrias"
+                class="section-card descargas-patrias-section sp-hero-card"
+                data-random-gradient
+            >
+                <span class="sp-corner-badge">Alta Calidad</span>
                 <h2>Mapas, Escudos y Banderas</h2>
                 <p class="text paragraph">
                     Archivos e imágenes vectoriales en alta calidad sin marcas de agua para maquetas, láminas y trabajos
                     prácticos.
                 </p>
                 <div class="grid-cards">
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">PNG / SVG</span>
                         <h3>Bandera Argentina (HD)</h3>
                         <p class="text paragraph">Formato transparente PNG y SVG oficial.</p>
                         <a
@@ -173,7 +174,8 @@
                             >Descargar Bandera</a
                         >
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">PNG</span>
                         <h3>Escudo Nacional Argentino</h3>
                         <p class="text paragraph">Imagen vectorizada limpia para portadas.</p>
                         <a
@@ -183,7 +185,8 @@
                             >Descargar Escudo</a
                         >
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">SVG A4</span>
                         <h3>Mapa Político de Argentina</h3>
                         <p class="text paragraph">Mapa con división política en formato A4 listo para imprimir.</p>
                         <a
@@ -193,7 +196,8 @@
                             >Descargar Mapa</a
                         >
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">SVG</span>
                         <h3>Mapa de Córdoba (Provincial)</h3>
                         <p class="text paragraph">Mapa de departamentos e hidrografía escolar.</p>
                         <a
@@ -203,7 +207,8 @@
                             >Descargar Mapa</a
                         >
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">SVG</span>
                         <h3>Bandera de Córdoba</h3>
                         <p class="text paragraph">
                             Diseño oficial de la Provincia de Córdoba en alta resolución (PNG/SVG).
@@ -215,7 +220,8 @@
                             >Descargar Bandera</a
                         >
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Local</span>
                         <h3>Bandera de Villa Dolores</h3>
                         <p class="text paragraph">Símbolo oficial de nuestra ciudad sede escolar.</p>
                         <a
@@ -225,7 +231,8 @@
                             >Descargar Bandera</a
                         >
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Mundial</span>
                         <h3>Planisferio Mundial (Escolar)</h3>
                         <p class="text paragraph">Mapa mundial político y físico en formato PDF listo para imprimir.</p>
                         <a
@@ -235,7 +242,8 @@
                             >Descargar Mapa</a
                         >
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Institucional</span>
                         <h3>Escudo del IPET N° 424</h3>
                         <p class="text paragraph">
                             Logotipo institucional oficial en alta calidad para portadas de trabajos.
@@ -250,7 +258,8 @@
                 </div>
             </section>
             <!-- SECCIÓN: CONTACTOS Y NÚMEROS DE EMERGENCIA -->
-            <section id="emergencias" class="section-card emergencias-section" data-random-gradient>
+            <section id="emergencias" class="section-card emergencias-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Urgencias</span>
                 <h2>Teléfonos y Líneas de Emergencia</h2>
                 <p class="text paragraph">
                     Líneas de asistencia gratuita y directa ante urgencias o situaciones de riesgo. Toca cualquier botón
@@ -292,9 +301,10 @@
                 </div>
             </section>
             <!-- SECCIÓN: PLACEHOLDER / GUÍAS ESTUDIANTILES (Futuros módulos) -->
-            <section id="guias-estudiantiles" class="section-card guias-section" data-random-gradient>
+            <section id="guias-estudiantiles" class="section-card guias-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Guías</span>
                 <h2>Guías Rápidas y Tutoriales</h2>
-                <div id="more-info" class="subsection-card more-info" data-random-gradient>
+                <div id="more-info" class="subsection-card more-info sp-card" data-random-gradient>
                     <h3>Próximos Instructivos en Desarrollo</h3>
                     <ol>
                         <li>Cómo gestionar el Boleto Educativo Cordobés (BEC).</li>

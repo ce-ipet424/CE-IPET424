@@ -47,6 +47,11 @@ const THEMES = {
         favicon: "/assets/img/favicons/light.png",
         buttonText: "Modo Rosa",
     },
+    arg: {
+        class: "arg-mode",
+        favicon: "/assets/img/favicons/light.png",
+        buttonText: "Modo Argentina",
+    },
 };
 
 export function initTheme() {
@@ -65,23 +70,60 @@ export function initTheme() {
             }
         }
     }
-    function updateLogo(themeKey) {
+    const DARK_VARIANT_THEMES = new Set(["dark", "high-contrast", "code"]);
+    const FULL_LOGO_THEMES = new Set(["dark", "mistery", "holidays", "summer", "pink", "arg"]);
+
+    function updateLogos(themeKey) {
         const logoHeader = document.getElementById("header-logo-centro");
+        const logoFooter = document.getElementById("footer-logo");
+        const normalizedTheme = DARK_VARIANT_THEMES.has(themeKey) ? "dark" : themeKey;
+        const footerVariant = FULL_LOGO_THEMES.has(normalizedTheme) ? normalizedTheme : "light";
         if (logoHeader) {
-            if (themeKey === "dark" || themeKey === "high-contrast" || themeKey === "code") {
+            if (normalizedTheme === "dark") {
                 logoHeader.src = "assets/img/logos/ce/dark.png";
-            } else if (themeKey === "mistery") {
+            } else if (normalizedTheme === "mistery") {
                 logoHeader.src = "assets/img/logos/ce/mistery.png";
-            } else if (themeKey === "holidays") {
+            } else if (normalizedTheme === "holidays") {
                 logoHeader.src = "assets/img/logos/ce/holidays.png";
-            } else if (themeKey === "summer") {
+            } else if (normalizedTheme === "summer") {
                 logoHeader.src = "assets/img/logos/ce/summer.png";
-            } else if (themeKey === "pink") {
+            } else if (normalizedTheme === "pink") {
                 logoHeader.src = "assets/img/logos/ce/pink.png";
+            } else if (normalizedTheme === "arg") {
+                logoHeader.src = "assets/img/logos/ce/arg.png";
             } else {
                 logoHeader.src = "assets/img/logos/ce/light.png";
             }
         }
+        if (logoFooter) {
+            logoFooter.src = `assets/img/logos/full/${footerVariant}.png`;
+        }
+    }
+    function getMascotSuffix(themeKey) {
+        if (themeKey === "dark" || themeKey === "high-contrast" || themeKey === "code") {
+            return "-dark";
+        }
+        if (themeKey === "pink") {
+            return "-pink";
+        }
+        if (themeKey === "arg") {
+            // Elige aleatoriamente entre arg1 y arg2 cada vez que se aplica el tema
+            return Math.random() < 0.5 ? "-arg1" : "-arg2";
+        }
+        return "";
+    }
+    function updateMascots(themeKey) {
+        const suffix = getMascotSuffix(themeKey);
+        const mascotImages = document.querySelectorAll('img[src*="assets/img/mascot/"]');
+        mascotImages.forEach((img) => {
+            const currentSrc = img.getAttribute("src");
+            // Extrae el nombre base (happy, hello, normal, wow) quitando cualquier sufijo previo
+            const match = currentSrc.match(/assets\/img\/mascot\/(happy|hello|normal|wow)(?:-[a-z0-9]+)?\.svg$/i);
+            if (match) {
+                const baseName = match[1];
+                img.src = `assets/img/mascot/${baseName}${suffix}.svg`;
+            }
+        });
     }
     function getActiveThemeFromDOM() {
         const body = document.body;
@@ -93,6 +135,7 @@ export function initTheme() {
         if (body.classList.contains("holidays-mode")) return "holidays";
         if (body.classList.contains("summer-mode")) return "summer";
         if (body.classList.contains("pink-mode")) return "pink";
+        if (body.classList.contains("arg-mode")) return "arg";
         return "light";
     }
     function applyTheme(themeKey) {
@@ -107,6 +150,7 @@ export function initTheme() {
             "holidays-mode",
             "summer-mode",
             "pink-mode",
+            "arg-mode",
         );
         html.classList.remove("grayscale-mode");
         if (THEMES[themeKey] && THEMES[themeKey].class) {
@@ -117,7 +161,8 @@ export function initTheme() {
         }
         localStorage.setItem("activeTheme", themeKey);
         updateFavicon(themeKey);
-        updateLogo(themeKey);
+        updateLogos(themeKey);
+        updateMascots(themeKey);
         setTimeout(updateMetaThemeColor, 50);
         syncUIButtons();
     }
@@ -138,14 +183,14 @@ export function initTheme() {
         const html = document.documentElement;
         html.classList.toggle("grayscale-mode", enabled);
         localStorage.setItem("grayscaleMode", enabled ? "activado" : "desactivado");
-        const buttonGrayscale = document.getElementById("button-grayscale");
+        const buttonGrayscale = document.getElementById("button-theme-grayscale");
         if (buttonGrayscale) {
             buttonGrayscale.textContent = enabled ? "Modo Normal" : "Escala de grises";
         }
     }
     function syncUIButtons() {
         const currentTheme = getActiveThemeFromDOM();
-        const buttonDark = document.getElementById("button-dark");
+        const buttonDark = document.getElementById("button-theme-dark");
         if (buttonDark) {
             buttonDark.textContent = currentTheme === "light" ? "Modo Oscuro" : "Modo Claro";
         }
@@ -194,6 +239,13 @@ export function initTheme() {
         if ((month === 1 && day >= 7) || (month === 2 && day <= 20)) {
             return "summer";
         }
+        if (
+            (month === 5 && day >= 18 && day <= 26) ||
+            (month === 6 && day >= 16 && day <= 21) ||
+            (month === 7 && day >= 7 && day <= 10)
+        ) {
+            return "arg";
+        }
         if (month === 10 && day >= 1 && day <= 26) {
             return "pink";
         }
@@ -216,14 +268,14 @@ export function initTheme() {
     }
     // 2. DELEGACIÓN DE EVENTOS DE CLIC (BOTONES)
     document.addEventListener("click", (e) => {
-        if (e.target.closest("#button-dark")) {
+        if (e.target.closest("#button-theme-dark")) {
             const currentTheme = getActiveThemeFromDOM();
             const nextTheme = currentTheme === "light" ? "dark" : "light";
             applyTheme(nextTheme);
         } else if (e.target.closest("#button-rest") || e.target.closest("#pdf-button-rest")) {
             const isRestActive = document.documentElement.classList.contains("rest-mode");
             setRestMode(!isRestActive);
-        } else if (e.target.closest("#button-grayscale")) {
+        } else if (e.target.closest("#button-theme-grayscale")) {
             const isGrayscaleActive = document.documentElement.classList.contains("grayscale-mode");
             setGrayscaleMode(!isGrayscaleActive);
         } else if (e.target.closest("[data-set-theme]")) {
@@ -239,9 +291,10 @@ export function initTheme() {
     });
     // 3. MUTATION OBSERVER (Para botones cargados por fetch en el Aside)
     const observer = new MutationObserver(() => {
-        const buttonDark = document.getElementById("button-dark");
+        const buttonDark = document.getElementById("button-theme-dark");
         if (buttonDark) {
             syncUIButtons();
+            updateMascots(getActiveThemeFromDOM());
             observer.disconnect(); // Detiene el observador inmediatamente
         }
     });

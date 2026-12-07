@@ -52,17 +52,25 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
+        <main id="main-content" class="main-content sp-main">
             <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Nuestra Institución</h2>
-                <p class="text paragraph">
-                    Conocé más sobre el IPET N° 424, su historia técnica, orientación y el acceso directo al portal
-                    oficial del colegio.
-                </p>
+            <section id="inicio" class="section-card hero-section sp-hero-card">
+                <span class="sp-corner-badge">🏫 Institución</span>
+                <div class="sp-hero-split">
+                    <div>
+                        <span class="sp-inline-pill">Villa Dolores, Córdoba</span>
+                        <h2 class="sp-hero-title">Nuestra Institución</h2>
+                        <p class="text paragraph">
+                            Conocé más sobre el IPET N° 424, su historia técnica, orientación y el acceso directo al
+                            portal oficial del colegio.
+                        </p>
+                    </div>
+                    <img src="assets/img/mascot/normal.svg" alt="Mascota en Nuestra Escuela" class="sp-mascot-float" />
+                </div>
             </section>
             <!-- SECCIÓN: INFORMACIÓN GENERAL DE LA ESCUELA -->
-            <section id="institucional" class="section-card institucional-section" data-random-gradient>
+            <section id="institucional" class="section-card institucional-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Taller y Aula</span>
                 <h2>Sobre el IPET N° 424</h2>
                 <p class="text paragraph">
                     Nuestro establecimiento educativo forma jóvenes profesionales con fuertes valores técnicos, humanos
@@ -70,13 +78,15 @@
                     talleres y desarrollo tecnológico constante.
                 </p>
                 <div id="grid-cards" class="grid-cards">
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Técnica</span>
                         <h3>Educación Técnica</h3>
                         <p class="text paragraph">
                             Articulación entre saberes teóricos y práctica intensiva en talleres especializados.
                         </p>
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Unión</span>
                         <h3>Comunidad Activa</h3>
                         <p class="text paragraph">
                             Un espacio donde directivos, docentes, familias y el centro de estudiantes tiran para el
@@ -84,7 +94,12 @@
                         </p>
                     </article>
                 </div>
-                <div id="school-map-container" class="subsection-card school-map-container" data-random-gradient>
+                <div
+                    id="school-map-container"
+                    class="subsection-card school-map-container sp-card"
+                    data-random-gradient
+                >
+                    <span class="sp-corner-badge">Plano</span>
                     <h3>Mapa / Ubicación de las Instalaciones</h3>
                     <img
                         src="assets/img/plano.jpg"
@@ -99,22 +114,14 @@
                 </div>
             </section>
             <!-- SECCIÓN: IFRAME DEL SITIO OFICIAL DE LA ESCUELA -->
-            <section id="portal-oficial" class="section-card portal-section" data-random-gradient>
+            <section id="portal-oficial" class="section-card portal-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Web Oficial</span>
                 <h2>Portal Oficial de la Escuela</h2>
                 <p class="text paragraph">
                     Visualizá en tiempo real la página web institucional del IPET N° 424 directamente desde este visor
                     integrado.
                 </p>
-                <div
-                    id="iframe-container"
-                    class="iframe-container"
-                    style="
-                        border-radius: 12px;
-                        overflow: hidden;
-                        border: 2px solid var(--border-color, #ccc);
-                        margin-top: 15px;
-                    "
-                >
+                <div id="iframe-container" class="iframe-container sp-frame-box">
                     <iframe
                         src="https://ipet424.edu.ar"
                         id="school-website-frame"
@@ -128,26 +135,29 @@
                     >
                     </iframe>
                 </div>
-                <div>
+                <div class="sp-action-row">
                     <a href="https://www.ipet424.edu.ar/" target="_blank" rel="noopener" class="button download-button"
                         >Abrir en pestaña nueva</a
                     >
                 </div>
             </section>
             <!-- SECCIÓN: ESPECIALIDADES TÉCNICAS -->
-            <section id="especialidades" class="section-card orientaciones-section" data-random-gradient>
+            <section id="especialidades" class="section-card orientaciones-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Tecnicaturas</span>
                 <h2>Especialidades de la Institución</h2>
                 <p class="text paragraph">
                     El colegio ofrece tecnicaturas preparadas para el mundo laboral actual y estudios superiores:
                 </p>
                 <div class="grid-cards">
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Software y Redes</span>
                         <h3>Informática</h3>
                         <p class="text paragraph">
                             Desarrollo de software, redes, bases de datos y soporte técnico especializado.
                         </p>
                     </article>
-                    <article class="subsection-card download-card" data-random-gradient>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Sistemas y Taller</span>
                         <h3>Programación</h3>
                         <p class="text paragraph">
                             Sistemas mecánicos, electricidad industrial, neumática y automatización.
@@ -156,13 +166,18 @@
                 </div>
             </section>
             <!-- SECCIÓN: UBICACIÓN Y CONTACTO ESCOLAR -->
-            <section id="ubicacion" class="section-card ubicacion-section" data-random-gradient>
+            <section id="ubicacion" class="section-card ubicacion-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Dirección</span>
                 <h2>Ubicación del Establecimiento</h2>
                 <p class="text paragraph">
                     Nos encontramos en <strong>20 de Junio 201, Bº Porvenir</strong>, Villa Dolores, Provincia de
                     Córdoba.
                 </p>
-                <div id="school-map-container" class="subsection-card school-map-container" data-random-gradient>
+                <div
+                    id="school-map-container"
+                    class="subsection-card school-map-container sp-card"
+                    data-random-gradient
+                >
                     <h3>Dirección y Accesos</h3>
                     <a
                         href="https://maps.app.goo.gl/BfdwEmhCQtiKi5qL9"

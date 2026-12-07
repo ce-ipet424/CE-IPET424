@@ -4,6 +4,31 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.56.0-alpha - Versión Principal (07/12/26)
+
+- Las subpáginas ahora siguen una estética dinámica similar a la del Index, con nuevos estilos manejados desde `css/misc/subpages.css`:
+    - Se añadieron badges en las esquinas (`.sp-corner-badge`) y píldoras inline (`.sp-inline-pill`) en los heroes, secciones y tarjetas
+    - Se aplicaron clases base del sistema de subpáginas (`.sp-main`, `.sp-hero-card`, `.sp-card` y `.sp-hero-title`) manteniendo intacto el contenido original, formularios, audios, PDFs.
+    - Se sumaron clases en `subpages.css` para estructuras divididas en el hero (`.sp-hero-split`), marcos de iframes (`.sp-frame-box`), filas de botones/acciones (`.sp-action-row`), grillas compactas (`.sp-compact-grid`), tarjetas a ancho completo (`.sp-wide-card`) y bloques inline para la mascota (`.sp-mascot-inline`)
+    - Se agregó adaptación responsive en `subpages.css` para apilar el contenido de `.sp-hero-split` en pantallas menores a 820px
+    - Se incorporó la mascota flotante (`.sp-mascot-float`) en distintas secciones según cada página (`hello.svg` en contacto y nosotros, `happy.svg` en creditos y proyectos, `normal.svg` en escuela y tramites, y `wow.svg` en herramientas y recursos)
+- Nuevo modo estacional: Patrio, el cual se activar automáticamente en las fechas como la Semana de Mayo, Día de la Bandera y de la Independencia
+    - Los colores de la paleta y la distribución aún son placeholder
+- Se agregó contenido placeholder a las subpáginas vacías `noticias.html`, `proyecto-web.html`, `aviso-legal.html` y `feriados-y-efemerides.html`,
+- Cambios en `themes.js`: Ahora también modifican el logo completo del footer y el disfraz de la mascota
+    - El logo completo del C.E. fue movido a `assets/img/logos/full` y ahora hay variaciones para los diferentes temas
+- Nuevo botón en el Quick Nav para acceder a Feriados y Efemérides
+- El aside de novedades ya no incluye todos los botones de opciones. De momento, únicamente un título de "Noticias recientes"
+- Se arreglaron algunos estilos de `home.css`
+- Nuevo archivo `css/components/pills.css`, vacío de momento
+- Se renombraron los svg del Quick Nav a español
+- Se renombraron las clases e ID de todos los botones de tema
+- Se eliminó la carga de hojas de estilo obsoletas en `styles.css`
+- Nuevo gradiente para el modo Arg
+- Se actualizó el árbol de carpetas, readme y humans
+
+---
+
 ## v0.55.0-alpha - Versión Principal (03/12/26)
 
 - El modal de configuración ahora está dividido en dos columnas: Sonido (2 opciones) y Visual (3 opciones)

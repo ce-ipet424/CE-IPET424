@@ -7,7 +7,7 @@
         <meta name="robots" content="noindex, nofollow" />
         <meta
             name="description"
-            content="Enterate de las últimas novedades, anuncios y avisos importantes compartidos por el Centro de Estudiantes del IPET N° 424."
+            content="Consultá el calendario de feriados nacionales, fechas patrias y efemérides escolares de referencia para el IPET N° 424."
         />
         <meta name="theme-color" id="theme-color" content="#0088FF" />
         <!-- TITULO DE LA PESTAÑA Y FAVICON -->
@@ -33,11 +33,8 @@
         <nav id="nav-card" class="nav-card" data-random-gradient>
             <button id="nav-button-menu" class="button nav-button-menu" aria-label="Abrir menú">☰</button>
             <ul id="nav-menu" class="nav-menu">
-                <li><a class="nav-menu-link" href="#desarrolladores">Equipo Web</a></li>
-                <li><a class="nav-menu-link" href="#colaboradores">Estudiantes Colaboradores</a></li>
-                <li><a class="nav-menu-link" href="#tecnologias">Stack Tecnológico</a></li>
-                <li><a class="nav-menu-link" href="#agradecimientos">Agradecimientos</a></li>
-                <li><a class="nav-menu-link" href="#licencia">Licencia Abierta</a></li>
+                <li><a class="nav-menu-link" href="#inicio">Calendario</a></li>
+                <li><a class="nav-menu-link" href="#fechas-clave">Fechas Clave</a></li>
             </ul>
         </nav>
         <!-- PANEL LATERAL DE NOVEDADES -->
@@ -45,11 +42,53 @@
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
-        <main id="main-content" class="main-content">
+        <main id="main-content" class="main-content sp-main">
             <!-- SECCIÓN: INICIO / INFORMATIVA -->
-            <section id="inicio" class="section-card hero-section">
-                <h2>Proyecto Web</h2>
-                <p class="text paragraph">Nuestro proyecto de sitio</p>
+            <section id="inicio" class="section-card sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">🇦🇷 Efemérides</span>
+                <div class="sp-dates-hero">
+                    <div>
+                        <span class="sp-inline-pill">Agenda Escolar</span>
+                        <h2 class="sp-hero-title">Feriados y Efemérides</h2>
+                        <p class="text paragraph">
+                            Fechas patrias y jornadas conmemorativas de referencia para planificar el año. (Datos
+                            placeholder para completar).
+                        </p>
+                    </div>
+                    <img
+                        src="assets/img/mascot/happy.svg"
+                        alt="Mascota alegre en Feriados y Efemérides"
+                        class="sp-mascot-float"
+                    />
+                </div>
+            </section>
+            <!-- SECCIÓN: FECHAS CLAVE -->
+            <section id="fechas-clave" class="section-card" data-random-gradient>
+                <h2 class="sp-block-title">Hitos del calendario</h2>
+                <div class="sp-dates-strip">
+                    <article class="sp-card">
+                        <span class="sp-corner-badge">Patria</span>
+                        <span class="sp-date-pill-big">25 de Mayo</span>
+                        <h3>Revolución de Mayo</h3>
+                        <p class="text paragraph">
+                            Fecha histórica central del calendario y temporada temática celeste, blanca y amarilla.
+                        </p>
+                    </article>
+
+                    <article class="sp-card">
+                        <span class="sp-corner-badge">Símbolo</span>
+                        <span class="sp-date-pill-big">20 de Junio</span>
+                        <h3>Día de la Bandera</h3>
+                        <p class="text paragraph">Homenaje a Manuel Belgrano y a nuestra bandera.</p>
+                    </article>
+
+                    <article class="sp-card">
+                        <span class="sp-corner-badge">Independencia</span>
+                        <span class="sp-date-pill-big">9 de Julio</span>
+                        <h3>Día de la Independencia</h3>
+                        <p class="text paragraph">Conmemoración de la declaración de 1816.</p>
+                    </article>
+                </div>
             </section>
         </main>
         <!-- PIE DE PÁGINA -->

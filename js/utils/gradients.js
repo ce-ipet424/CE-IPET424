@@ -38,6 +38,10 @@ const MODE_PALETTES = {
         palette1: ["#a8e4fa", "#fff", "#7cd7f8"],
         palette2: ["#50c9f5", "#7cd7f8", "#00c4ff", "#ffdaf1", "#ffb4e2"],
     },
+    arg: {
+        palette1: ["#74acdf", "#a8cef0", "#3b7db8"],
+        palette2: ["#ffffff"],
+    },
 };
 
 function getActiveModeKey() {
@@ -52,6 +56,7 @@ function getActiveModeKey() {
     if (body.classList.contains("summer-mode")) return "summer";
     if (body.classList.contains("pink-mode")) return "pink";
     if (body.classList.contains("dark-mode")) return "dark";
+    if (body.classList.contains("arg-mode")) return "arg";
     return "light";
 }
 

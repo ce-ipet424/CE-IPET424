@@ -1,0 +1,301 @@
+/* ==========================================================================
+    SUBPÁGINAS MODERNAS COMPARTIDAS (css/modules/subpages.css)
+========================================================================== */
+
+:root {
+    --fs-sp-hero: clamp(var(--fs-xl), 4vw, 2.85rem);
+    --fs-sp-title: clamp(1.35rem, 2.5vw, 1.9rem);
+    --space-sp-card-y: 1.25rem;
+    --space-sp-card-x: 1.35rem;
+    --radius-sp-card: 1.5rem;
+    --radius-sp-pill: 999px;
+}
+
+.sp-main {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+/* Pill en la esquina de tarjetas o encabezados */
+.sp-corner-badge {
+    display: inline-flex;
+    position: absolute;
+    top: var(--space-sm);
+    right: var(--space-sm);
+    align-items: center;
+    padding: var(--space-2xs) var(--space-xs);
+    gap: var(--space-2xs);
+    border: 1px solid var(--border-widget);
+    border-radius: var(--radius-sp-pill);
+    backdrop-filter: blur(6px);
+    background: var(--bg-widget);
+    color: var(--text-widget);
+    font-weight: 700;
+    font-size: var(--fs-2xs);
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.sp-inline-pill {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-2xs) var(--space-xs);
+    gap: var(--space-2xs);
+    border: 1px solid var(--border-widget);
+    border-radius: var(--radius-sp-pill);
+    background: var(--bg-widget);
+    color: var(--text-widget);
+    font-weight: 700;
+    font-size: var(--fs-xs);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+.sp-hero-card {
+    position: relative;
+}
+
+.sp-hero-title {
+    margin: 0;
+    margin-top: var(--space-sm);
+    font-size: var(--fs-sp-hero);
+    line-height: var(--lh-tight);
+    letter-spacing: -0.02em;
+}
+
+.sp-block-title {
+    margin: 0;
+    margin-top: var(--space-xs);
+    font-size: var(--fs-sp-title);
+    line-height: var(--lh-tight);
+}
+
+/* Mascota reutilizable en distintas posiciones */
+.sp-mascot-float {
+    display: block;
+    width: clamp(88px, 12vw, 130px);
+    height: auto;
+    animation: spMascotBob 3.4s ease-in-out infinite;
+    transition: transform var(--transition-smooth);
+}
+
+@media (hover: hover) {
+    .sp-mascot-float:hover {
+        transform: scale(1.08) rotate(-4deg);
+    }
+}
+
+@keyframes spMascotBob {
+    0%,
+    100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+/* Tarjetas base con esquina para pill y hover vivo */
+.sp-card {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    justify-content: space-between;
+    min-width: 0;
+    padding: var(--space-sp-card-y) var(--space-sp-card-x);
+    padding-top: var(--space-lg);
+    gap: var(--space-xs);
+    border: 1px solid var(--border-widget);
+    border-radius: var(--radius-sp-card);
+    background: var(--bg-widget);
+    color: var(--text-widget);
+    transition:
+        transform var(--transition-smooth),
+        background-color var(--transition-fast);
+}
+
+@media (hover: hover) {
+    .sp-card:hover {
+        transform: translateY(-4px);
+    }
+}
+
+/* ==========================================================================
+    1. NOTICIAS: Editorial asimétrico (1 nota grande + 2 notas chicas)
+========================================================================== */
+.sp-news-grid {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    margin-top: var(--space-sm);
+    gap: var(--space-sm);
+}
+
+.sp-news-featured {
+    grid-row: span 2;
+    justify-content: flex-start;
+    gap: var(--space-sm);
+}
+
+.sp-news-hero-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+/* ==========================================================================
+    2. FERIADOS Y EFEMÉRIDES: Banda de fechas destacadas + grilla escalonada
+========================================================================== */
+.sp-dates-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.sp-dates-strip {
+    display: grid;
+    grid-template-columns: 1.2fr 0.9fr 0.9fr;
+    margin-top: var(--space-sm);
+    gap: var(--space-sm);
+}
+
+.sp-date-pill-big {
+    font-weight: 800;
+    font-size: var(--fs-lg);
+    line-height: var(--lh-tight);
+}
+
+/* ==========================================================================
+    3. AVISO LEGAL: Bloque superior ancho + columnas de distinto peso
+========================================================================== */
+.sp-legal-top-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.sp-legal-grid {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    margin-top: var(--space-sm);
+    gap: var(--space-sm);
+}
+
+.sp-legal-wide {
+    grid-column: 1 / -1;
+}
+
+/* ==========================================================================
+    4. PROYECTO WEB: Layout tipo lab con mascota al pie y pills de stack
+========================================================================== */
+.sp-lab-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    margin-top: var(--space-sm);
+    gap: var(--space-sm);
+}
+
+.sp-stack-tags {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: var(--space-xs);
+    gap: var(--space-xs);
+}
+
+.sp-lab-mascot-bar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: var(--space-sm);
+    padding: var(--space-sm) var(--space-base);
+    gap: var(--space-sm);
+    border: 1px solid var(--border-widget);
+    border-radius: var(--radius-sp-card);
+    background: var(--bg-widget);
+}
+
+@media (max-width: 820px) {
+    .sp-news-grid,
+    .sp-dates-strip,
+    .sp-legal-grid,
+    .sp-lab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sp-news-featured {
+        grid-row: auto;
+    }
+
+    .sp-news-hero-row,
+    .sp-dates-hero,
+    .sp-legal-top-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sp-mascot-float,
+    .sp-card {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* ==========================================================================
+    COMPONENTES EXTRA PARA SUBPÁGINAS REWORKED (css/modules/subpages.css)
+========================================================================== */
+
+.sp-hero-split {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-md);
+}
+
+.sp-frame-box {
+    margin-top: var(--space-sm);
+    overflow: hidden;
+    border: 1px solid var(--border-widget);
+    border-radius: var(--radius-sp-card);
+    background: var(--bg-widget);
+}
+
+.sp-action-row {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: var(--space-xs);
+    gap: var(--space-xs);
+}
+
+.sp-compact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    margin-top: var(--space-sm);
+    gap: var(--space-sm);
+}
+
+.sp-wide-card {
+    grid-column: 1 / -1;
+}
+
+.sp-mascot-inline {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-xs) var(--space-sm);
+    gap: var(--space-sm);
+    border: 1px solid var(--border-widget);
+    border-radius: var(--radius-sp-card);
+    background: var(--bg-widget);
+}
+
+@media (max-width: 820px) {
+    .sp-hero-split {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

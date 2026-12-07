@@ -266,3 +266,81 @@ body.pink-mode {
     --bg-editor-info: var(--claro2);
     /* PATRÓN DE FONDO */
 }
+
+/* ==========================================
+    MODO ARGENTINA (Fechas Patrias)
+========================================== */
+body.arg-mode {
+    /* Paleta base Argentina */
+    --celeste-arg: #74acdf;
+    --amarillo-arg: #f6b40e;
+    --blanco-arg: #ffffff;
+    --marron-arg: #85340a;
+
+    /* Variables derivadas para contraste y superficies */
+    --celeste-arg-oscuro: #3b7db8;
+    --celeste-arg-claro: #a8cef0;
+    --amarillo-arg-claro: #fdd063;
+    --marron-arg-oscuro: #541f04;
+    --marron-arg-claro: #b54c14;
+
+    /* Mapeo */
+    --bg-body: var(--celeste2);
+    --text-body: var(--marron-arg-oscuro);
+    --bg-loader-screen: var(--celeste-arg);
+    --text-loader-screen: var(--blanco-arg);
+    --bg-whats-new-version: var(--marron-arg);
+    --text-whats-new-version: var(--blanco-arg);
+    --bg-base: linear-gradient(90deg, var(--blanco-arg) 0%, var(--celeste-arg-claro) 55%, var(--celeste-arg) 100%);
+    --bg-base-inverted: linear-gradient(
+        -90deg,
+        var(--blanco-arg) 0%,
+        var(--celeste-arg-claro) 55%,
+        var(--celeste-arg) 100%
+    );
+    --link: var(--marron-arg);
+    --link-hover: var(--marron-arg-oscuro);
+    --progress-bar: var(--amarillo-arg);
+    --bg-section-card: linear-gradient(90deg, var(--blanco-arg) 0%, var(--celeste-arg-claro) 100%);
+    --text-section-card: var(--marron-arg-oscuro);
+    --bg-subsection-card: linear-gradient(-90deg, var(--celeste-arg-claro) 0%, var(--blanco-arg) 100%);
+    --text-subsection-card: var(--marron-arg);
+    --text-titles: var(--marron-arg);
+    --bg-button: var(--blanco-arg);
+    --bg-button-hover: var(--amarillo-arg);
+    --text-button: var(--marron-arg);
+    --text-button-hover: var(--marron-arg-oscuro);
+    --border-button: var(--amarillo-arg);
+    --bg-header-icon-hover: var(--celeste-arg-claro);
+    --bg-aside-button-hover: rgba(133, 52, 10, 0.12);
+    --aside-button-icon: var(--amarillo-arg);
+    --bg-scroll-button: var(--amarillo-arg);
+    --bg-scroll-button-hover: var(--marron-arg);
+    --arrow-button-scroll: var(--marron-arg-oscuro);
+    --bg-input: var(--blanco-arg);
+    --text-input: var(--marron-arg-oscuro);
+    --border-input: var(--celeste-arg-oscuro);
+    --border-input-focus: var(--marron-arg);
+    --bg-footer: linear-gradient(
+        90deg,
+        var(--celeste-arg-oscuro) 0%,
+        var(--celeste-arg) 55%,
+        var(--marron-arg-oscuro) 100%
+    );
+    --text-footer: var(--blanco-arg);
+    --text-footer-hover: var(--amarillo-arg-claro);
+    --text-copy: var(--blanco-arg);
+    --bg-toast: var(--amarillo-arg);
+    --text-toast: var(--marron-arg-oscuro);
+    --bg-banner: var(--marron-arg);
+    --bg-selection: var(--amarillo-arg);
+    --text-selection: var(--marron-arg-oscuro);
+    --scrollbar-thumb: var(--celeste-arg-oscuro);
+    --scrollbar-thumb-hover: var(--amarillo-arg);
+    --bg-widget: rgba(255, 255, 255, 0.35);
+    --text-widget: var(--marron-arg-oscuro);
+    --border-widget: var(--amarillo-arg);
+    /* MÓDULOS */
+    --bg-editor-info: var(--celeste-arg-claro);
+    /* PATRÓN DE FONDO */
+}
