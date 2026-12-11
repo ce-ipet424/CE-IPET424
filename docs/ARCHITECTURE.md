@@ -194,7 +194,8 @@ CE-IPET424/
 ├── proyectos.html                          # Proyectos e iniciativas del Centro
 ├── README.md                               # Documentación principal
 ├── recursos.html                           # Descargas y enlaces útiles (faltan algunos archivos)
-├── robots.txt                              # Indicaciones para buscadores (bloquea la indexación)
+├── robots.txt                              # Indicaciones para buscadores
+├── sitemap.xml                             # Árbol de páginas, para buscadores
 ├── terminos.html                           # Términos y condiciones de uso
 ├── tramites.html                           # Trámites y formularios en PDF
 └── transcriptores.html                     # Transcriptores de texto a Morse o Braille

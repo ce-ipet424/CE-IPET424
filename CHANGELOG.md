@@ -4,6 +4,20 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.58.0-alpha - Versión Principal (11/12/26)
+
+Actualización de SEO y Metadatos
+
+- Se habilitó la indexación (`index, follow`) en las 20 páginas públicas
+- Se abrió el acceso en `robots.txt`.
+    - Se mantuvo excluida de los buscadores la página de error `404.html`.
+- Se creó el archivo `sitemap.xml` con toda la estructura de rutas públicas del sitio.
+- Se agregaron etiquetas Open Graph y Twitter Cards personalizadas en todas las subpáginas para mejorar la vista previa al compartir enlaces en redes sociales y WhatsApp.
+- Nuevo `link rel="author"` en el index, para dirigir a `humans.txt`
+- Se actualizó el árbol de carpetas
+
+---
+
 ## v0.57.0-alpha - Versión Principal (11/12/26)
 
 HORARIOS Y CALENDARIO
