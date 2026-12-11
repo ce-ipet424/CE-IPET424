@@ -27,7 +27,7 @@
             {
                 "type": "subject",
                 "time": "09:30 a 10:10",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "tuesday": { "subject": "ARTES VISUALES", "teacher": "Melisa Ochoa" },
                 "wednesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "thursday": { "subject": "FÍSICA", "teacher": "Gloria Gazzia" },
@@ -36,7 +36,7 @@
             {
                 "type": "subject",
                 "time": "10:10 a 10:50",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Melisa Regis" },
                 "wednesday": { "subject": "DIBUJO TÉCNICO", "teacher": "Gabriel Zelada" },
                 "thursday": { "subject": "FÍSICA", "teacher": "Gloria Gazzia" },
@@ -52,7 +52,7 @@
                 "monday": { "subject": "INGLÉS", "teacher": "Gabriela Suárez (Sup.)" },
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Melisa Regis" },
                 "wednesday": { "subject": "DIBUJO TÉCNICO", "teacher": "Gabriel Zelada" },
-                "thursday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "thursday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "friday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Olga Bonino" }
             },
             {
@@ -61,10 +61,10 @@
                 "monday": { "subject": "INGLÉS", "teacher": "Gabriela Suárez (Sup.)" },
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Melisa Regis" },
                 "wednesday": {
-                    "subject": "LENGUA Y LIT.",
+                    "subject": "LENGUA Y LITERATURA",
                     "teacher": "Marisa Sappia"
                 },
-                "thursday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "thursday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "friday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Olga Bonino" }
             }
         ]
@@ -106,12 +106,12 @@
             {
                 "type": "subject",
                 "time": "15:40 a 16:20",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Maximiliano González" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Valentina Carreras (Sup.)" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Gloria Gazzia" },
                 "wednesday": { "subject": "MATEMÁTICA", "teacher": "Gloria Gazzia" },
                 "thursday": {
-                    "subject": "LENGUA Y LIT.",
-                    "teacher": "Maximiliano González (Sup. Valentina Carreras)"
+                    "subject": "LENGUA Y LITERATURA",
+                    "teacher": "Valentina Carreras (Sup.)"
                 },
                 "friday": { "subject": "EDUCACIÓN TECNOLÓGICA", "teacher": "Mario Tomassini" }
             },
@@ -122,19 +122,19 @@
             {
                 "type": "subject",
                 "time": "16:30 a 17:10",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Maximiliano González" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Valentina Carreras (Sup.)" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Gloria Gazzia" },
                 "wednesday": { "subject": "BIOLOGÍA", "teacher": "Sandra Altamirano" },
                 "thursday": {
-                    "subject": "LENGUA Y LIT.",
-                    "teacher": "Maximiliano González (Sup. Valentina Carreras)"
+                    "subject": "LENGUA Y LITERATURA",
+                    "teacher": "Valentina Carreras (Sup.)"
                 },
                 "friday": { "subject": "FÍSICA", "teacher": "Darío Aguirre" }
             },
             {
                 "type": "subject",
                 "time": "17:10 a 17:50",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Maximiliano González" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Valentina Carreras (Sup.)" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Gloria Gazzia" },
                 "wednesday": { "subject": "BIOLOGÍA", "teacher": "Sandra Altamirano" },
                 "thursday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Victoria Oviedo" },
@@ -182,16 +182,16 @@
                 "monday": { "subject": "CIUDADANÍA", "teacher": "Olga Bonino" },
                 "tuesday": { "subject": "INGLÉS", "teacher": "Elizabeth Suarez" },
                 "wednesday": { "subject": "QUÍMICA", "teacher": "Lourdes Torres" },
-                "thursday": { "subject": "LENGUA Y LIT.", "teacher": "Silvia Ligorria" },
+                "thursday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "friday": { "subject": "BIOLOGÍA", "teacher": "Lourdes Torres" }
             },
             {
                 "type": "subject",
                 "time": "10:10 a 10:50",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "INGLÉS", "teacher": "Elizabeth Suarez" },
                 "wednesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
-                "thursday": { "subject": "LENGUA Y LIT.", "teacher": "Silvia Ligorria" },
+                "thursday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "friday": { "subject": "MÚSICA / ED. FÍSICA", "teacher": "Vanesa Oliva / Marita Molfa" }
             },
             {
@@ -201,7 +201,7 @@
             {
                 "type": "subject",
                 "time": "11:00 a 11:40",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "INGLÉS", "teacher": "Elizabeth Suarez" },
                 "wednesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "thursday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
@@ -210,7 +210,7 @@
             {
                 "type": "subject",
                 "time": "11:40 a 12:20",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "DIBUJO TÉCNICO", "teacher": "Belén Quinteros" },
                 "wednesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "thursday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
@@ -243,7 +243,7 @@
                     "subject": "MÚSICA / ED. FÍSICA",
                     "teacher": "Emanuel Pérez / Cynthia Barrionuevo"
                 },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
                 "type": "break",
@@ -259,16 +259,16 @@
                     "subject": "MÚSICA / ED. FÍSICA",
                     "teacher": "Emanuel Pérez / Cynthia Barrionuevo"
                 },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
                 "type": "subject",
                 "time": "15:40 a 16:20",
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Facundo Sosena" },
-                "tuesday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "tuesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "wednesday": { "subject": "HISTORIA", "teacher": "Victoria Oviedo" },
                 "thursday": { "subject": "EDUCACIÓN TECNOLÓGICA", "teacher": "Mario Tomassini" },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
                 "type": "break",
@@ -278,7 +278,7 @@
                 "type": "subject",
                 "time": "16:30 a 17:10",
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Facundo Sosena" },
-                "tuesday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "tuesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "wednesday": { "subject": "QUÍMICA", "teacher": "Lorena Bequis" },
                 "thursday": { "subject": "EDUCACIÓN TECNOLÓGICA", "teacher": "Mario Tomassini" },
                 "friday": { "subject": "HISTORIA", "teacher": "Victoria Oviedo" }
@@ -324,18 +324,18 @@
             {
                 "type": "subject",
                 "time": "08:00 a 08:40",
-                "monday": { "subject": "LENGUA", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "F.V.T.", "teacher": "Myriam Ribba" },
-                "wednesday": { "subject": "LENGUA", "teacher": "Silvia Ligorria" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "thursday": { "subject": "INGLÉS", "teacher": "Luciana Alasia (Sup.)" },
                 "friday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" }
             },
             {
                 "type": "subject",
                 "time": "08:40 a 09:20",
-                "monday": { "subject": "LENGUA", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "F.V.T.", "teacher": "Myriam Ribba" },
-                "wednesday": { "subject": "LENGUA", "teacher": "Silvia Ligorria" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "thursday": { "subject": "INGLÉS", "teacher": "Luciana Alasia (Sup.)" },
                 "friday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" }
             },
@@ -346,7 +346,7 @@
             {
                 "type": "subject",
                 "time": "09:30 a 10:10",
-                "monday": { "subject": "LENGUA", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Valeria Altamirano" },
                 "wednesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
                 "thursday": { "subject": "INGLÉS", "teacher": "Luciana Alasia (Sup.)" },
@@ -446,18 +446,18 @@
                 "time": "16:30 a 17:10",
                 "monday": { "subject": "INGLÉS", "teacher": "Romina Escudero (Sup.)" },
                 "tuesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
-                "wednesday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "thursday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
                 "type": "subject",
                 "time": "17:10 a 17:50",
                 "monday": { "subject": "QUÍMICA", "teacher": "Lorena Bequis" },
                 "tuesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
-                "wednesday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "thursday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
                 "type": "subject",
@@ -466,7 +466,7 @@
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Valeria Altamirano" },
                 "wednesday": { "subject": "GEOGRAFÍA", "teacher": "Valeria Altamirano" },
                 "thursday": { "subject": "INGLÉS", "teacher": "Romina Escudero (Sup.)" },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             }
         ]
     },
@@ -476,7 +476,7 @@
             {
                 "type": "subject",
                 "time": "08:00 a 08:40",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Paola Ramírez" },
                 "wednesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
                 "thursday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" },
@@ -485,7 +485,7 @@
             {
                 "type": "subject",
                 "time": "08:40 a 09:20",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Paola Ramírez" },
                 "wednesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
                 "thursday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" },
@@ -500,7 +500,7 @@
                 "time": "09:30 a 10:10",
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Paola Ramírez" },
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Yamilé Garay (Sup.)" },
-                "wednesday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "thursday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" },
                 "friday": { "subject": "ARTES VISUALES", "teacher": "Melisa Ochoa" }
             },
@@ -509,7 +509,7 @@
                 "time": "10:10 a 10:50",
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Paola Ramírez" },
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Yamilé Garay (Sup.)" },
-                "wednesday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "thursday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" },
                 "friday": { "subject": "ARTES VISUALES", "teacher": "Melisa Ochoa" }
             },
@@ -625,8 +625,8 @@
             {
                 "type": "subject",
                 "time": "09:30 a 10:10",
-                "monday": { "subject": "LÓGICA MAT.", "teacher": "Fátima Escudero" },
-                "tuesday": { "subject": "INFORM. APLIC. I", "teacher": "Franco Prigent" },
+                "monday": { "subject": "LÓGICA MATEMÁTICA", "teacher": "Fátima Escudero" },
+                "tuesday": { "subject": "INFORMÁTICA APLICADA I", "teacher": "Franco Prigent" },
                 "wednesday": { "subject": "PROGRAMACIÓN I", "teacher": "Walter Melián" },
                 "thursday": { "subject": "PROGRAMACIÓN I", "teacher": "Walter Melián" },
                 "friday": { "subject": "", "teacher": "" }
@@ -634,8 +634,8 @@
             {
                 "type": "subject",
                 "time": "10:10 a 10:50",
-                "monday": { "subject": "LÓGICA MAT.", "teacher": "Fátima Escudero" },
-                "tuesday": { "subject": "INFORM. APLIC. I", "teacher": "Franco Prigent" },
+                "monday": { "subject": "LÓGICA MATEMÁTICA", "teacher": "Fátima Escudero" },
+                "tuesday": { "subject": "INFORMÁTICA APLICADA I", "teacher": "Franco Prigent" },
                 "wednesday": { "subject": "PROGRAMACIÓN I", "teacher": "Walter Melián" },
                 "thursday": { "subject": "PROGRAMACIÓN I", "teacher": "Walter Melián" },
                 "friday": { "subject": "", "teacher": "" }
@@ -648,18 +648,18 @@
                 "type": "subject",
                 "time": "11:00 a 11:40",
                 "monday": { "subject": "BIOLOGÍA", "teacher": "Sandra Altamirano" },
-                "tuesday": { "subject": "LÓGICA MAT.", "teacher": "Fátima Escudero" },
+                "tuesday": { "subject": "LÓGICA MATEMÁTICA", "teacher": "Fátima Escudero" },
                 "wednesday": { "subject": "PROGRAMACIÓN I", "teacher": "Walter Melián" },
-                "thursday": { "subject": "INFORM. APLIC. I", "teacher": "Franco Prigent" },
+                "thursday": { "subject": "INFORMÁTICA APLICADA I", "teacher": "Franco Prigent" },
                 "friday": { "subject": "", "teacher": "" }
             },
             {
                 "type": "subject",
                 "time": "11:40 a 12:20",
                 "monday": { "subject": "BIOLOGÍA", "teacher": "Sandra Altamirano" },
-                "tuesday": { "subject": "LÓGICA MAT.", "teacher": "Fátima Escudero" },
+                "tuesday": { "subject": "LÓGICA MATEMÁTICA", "teacher": "Fátima Escudero" },
                 "wednesday": { "subject": "PROGRAMACIÓN I", "teacher": "Walter Melián" },
-                "thursday": { "subject": "INFORM. APLIC. I", "teacher": "Franco Prigent" },
+                "thursday": { "subject": "INFORMÁTICA APLICADA I", "teacher": "Franco Prigent" },
                 "friday": { "subject": "", "teacher": "" }
             },
             {
@@ -670,16 +670,16 @@
                 "type": "subject",
                 "time": "13:00 a 13:40",
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Fátima Escudero" },
-                "tuesday": { "subject": "LENGUA Y LIT.", "teacher": "Rocio Dambolena" },
+                "tuesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocio Dambolena" },
                 "wednesday": { "subject": "BIOLOGÍA", "teacher": "Sandra Altamirano" },
                 "thursday": { "subject": "MATEMÁTICA", "teacher": "Fátima Escudero" },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Rocio Dambolena" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocio Dambolena" }
             },
             {
                 "type": "subject",
                 "time": "13:40 a 14:20",
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Fátima Escudero" },
-                "tuesday": { "subject": "LENGUA Y LIT.", "teacher": "Rocio Dambolena" },
+                "tuesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocio Dambolena" },
                 "wednesday": { "subject": "BIOLOGÍA", "teacher": "Sandra Altamirano" },
                 "thursday": { "subject": "MATEMÁTICA", "teacher": "Fátima Escudero" },
                 "friday": { "subject": "INGLÉS", "teacher": "Carlos R. Bustos" }
@@ -688,7 +688,7 @@
                 "type": "subject",
                 "time": "14:20 a 15:00",
                 "monday": { "subject": "INGLÉS", "teacher": "Carlos R. Bustos" },
-                "tuesday": { "subject": "LENGUA Y LIT.", "teacher": "Rocio Dambolena" },
+                "tuesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocio Dambolena" },
                 "wednesday": { "subject": "HISTORIA", "teacher": "Noemi Salgado" },
                 "thursday": { "subject": "MATEMÁTICA", "teacher": "Fátima Escudero" },
                 "friday": { "subject": "HISTORIA", "teacher": "Noemi Salgado" }
@@ -833,7 +833,7 @@
             {
                 "type": "subject",
                 "time": "15:40 a 16:20",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "wednesday": { "subject": "INGLÉS", "teacher": "Trescher Bibiana" },
                 "thursday": { "subject": "", "teacher": "" },
@@ -846,7 +846,7 @@
             {
                 "type": "subject",
                 "time": "16:30 a 17:10",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "wednesday": { "subject": "INGLÉS", "teacher": "Trescher Bibiana" },
                 "thursday": { "subject": "", "teacher": "" },
@@ -855,7 +855,7 @@
             {
                 "type": "subject",
                 "time": "17:10 a 17:50",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Silvia Ligorria" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "wednesday": { "subject": "", "teacher": "" },
                 "thursday": { "subject": "", "teacher": "" },
@@ -868,39 +868,30 @@
         "rows": [
             {
                 "type": "subject",
-                "time": "08:00 a 08:40",
-                "monday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo" },
-                "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": { "subject": "", "teacher": "" },
-                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo" },
-                "friday": { "subject": "", "teacher": "" }
-            },
-            {
-                "type": "subject",
                 "time": "08:50 a 09:30",
                 "monday": { "subject": "", "teacher": "" },
                 "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": { "subject": "INFORM. APLIC. II", "teacher": "Franco Prigent" },
+                "wednesday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
                 "thursday": { "subject": "PROGRAMACIÓN II", "teacher": "Miguel Berezosky" },
-                "friday": { "subject": "SIST. DE INFO.", "teacher": "Luciano Gigena" }
+                "friday": { "subject": "SISTEMAS DE INFORMACIÓN", "teacher": "Luciano Gigena" }
             },
             {
                 "type": "subject",
                 "time": "09:30 a 10:10",
-                "monday": { "subject": "INFORM. APLIC. II", "teacher": "Franco Prigent" },
+                "monday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
                 "tuesday": { "subject": "PROGRAMACIÓN II", "teacher": "Miguel Berezosky" },
-                "wednesday": { "subject": "INFORM. APLIC. II", "teacher": "Franco Prigent" },
-                "thursday": { "subject": "INFORM. APLIC. II", "teacher": "Franco Prigent" },
-                "friday": { "subject": "SIST. DE INFO.", "teacher": "Luciano Gigena" }
+                "wednesday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
+                "thursday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
+                "friday": { "subject": "SISTEMAS DE INFORMACIÓN", "teacher": "Luciano Gigena" }
             },
             {
                 "type": "subject",
                 "time": "10:10 a 10:50",
-                "monday": { "subject": "INFORM. APLIC. II", "teacher": "Franco Prigent" },
+                "monday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
                 "tuesday": { "subject": "PROGRAMACIÓN II", "teacher": "Miguel Berezosky" },
-                "wednesday": { "subject": "SIST. DE INFO.", "teacher": "Luciano Gigena" },
+                "wednesday": { "subject": "SISTEMAS DE INFORMACIÓN", "teacher": "Luciano Gigena" },
                 "thursday": { "subject": "PROGRAMACIÓN II", "teacher": "Miguel Berezosky" },
-                "friday": { "subject": "SIST. DE INFO.", "teacher": "Luciano Gigena" }
+                "friday": { "subject": "SISTEMAS DE INFORMACIÓN", "teacher": "Luciano Gigena" }
             },
             {
                 "type": "break",
@@ -909,18 +900,18 @@
             {
                 "type": "subject",
                 "time": "11:00 a 11:40",
-                "monday": { "subject": "INFORM. APLIC. II", "teacher": "Franco Prigent" },
+                "monday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
                 "tuesday": { "subject": "PROGRAMACIÓN II", "teacher": "Miguel Berezosky" },
-                "wednesday": { "subject": "SIST. DE INFO.", "teacher": "Luciano Gigena" },
+                "wednesday": { "subject": "SISTEMAS DE INFORMACIÓN", "teacher": "Luciano Gigena" },
                 "thursday": { "subject": "PROGRAMACIÓN II", "teacher": "Miguel Berezosky" },
-                "friday": { "subject": "SIST. DE INFO.", "teacher": "Luciano Gigena" }
+                "friday": { "subject": "SISTEMAS DE INFORMACIÓN", "teacher": "Luciano Gigena" }
             },
             {
                 "type": "subject",
                 "time": "11:40 a 12:20",
-                "monday": { "subject": "INFORM. APLIC. II", "teacher": "Franco Prigent" },
-                "tuesday": { "subject": "PSICOLOGÍA", "teacher": "Soledad Rojas" },
-                "wednesday": { "subject": "LENGUA Y LIT.", "teacher": "Rocío Dambolena" },
+                "monday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
+                "tuesday": { "subject": "PSICOLOGÍA", "teacher": "Lucero Palacios (Sup.)" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocío Dambolena" },
                 "thursday": { "subject": "PROGRAMACIÓN II", "teacher": "Miguel Berezosky" },
                 "friday": { "subject": "HISTORIA", "teacher": "Victoria Oviedo (Sup.)" }
             },
@@ -932,8 +923,8 @@
                 "type": "subject",
                 "time": "13:00 a 13:40",
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
-                "tuesday": { "subject": "PSICOLOGÍA", "teacher": "Soledad Rojas" },
-                "wednesday": { "subject": "LENGUA Y LIT.", "teacher": "Rocío Dambolena" },
+                "tuesday": { "subject": "PSICOLOGÍA", "teacher": "Lucero Palacios (Sup.)" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocío Dambolena" },
                 "thursday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "friday": { "subject": "HISTORIA", "teacher": "Victoria Oviedo (Sup.)" }
             },
@@ -941,8 +932,8 @@
                 "type": "subject",
                 "time": "13:40 a 14:20",
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
-                "tuesday": { "subject": "PSICOLOGÍA", "teacher": "Soledad Rojas" },
-                "wednesday": { "subject": "LENGUA Y LIT.", "teacher": "Rocío Dambolena" },
+                "tuesday": { "subject": "PSICOLOGÍA", "teacher": "Lucero Palacios (Sup.)" },
+                "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocío Dambolena" },
                 "thursday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "friday": { "subject": "HISTORIA", "teacher": "Victoria Oviedo (Sup.)" }
             },
@@ -1002,7 +993,7 @@
                 "tuesday": { "subject": "LABORATORIO DE PROGRAMACIÓN", "teacher": "Aldana Cruceño (Sup.)" },
                 "wednesday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Lucas Oviedo" },
                 "thursday": { "subject": "LABORATORIO DE PROGRAMACIÓN", "teacher": "Aldana Cruceño (Sup.)" },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
                 "type": "subject",
@@ -1011,7 +1002,7 @@
                 "tuesday": { "subject": "LABORATORIO DE PROGRAMACIÓN", "teacher": "Aldana Cruceño (Sup.)" },
                 "wednesday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Lucas Oviedo" },
                 "thursday": { "subject": "LABORATORIO DE PROGRAMACIÓN", "teacher": "Aldana Cruceño (Sup.)" },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
                 "type": "break",
@@ -1027,7 +1018,7 @@
                     "subject": "ECONOMÍA Y G. DE LA P.I.",
                     "teacher": "Myriam Ribba"
                 },
-                "friday": { "subject": "LENGUA Y LIT.", "teacher": "Marisa Sappia" }
+                "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
                 "type": "subject",
@@ -1180,7 +1171,7 @@
             {
                 "type": "subject",
                 "time": "13:00 a 13:40",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Rocio Dambolena" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocio Dambolena" },
                 "tuesday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Paola Ramírez (Sup.)" },
                 "wednesday": { "subject": "PROGRAMACIÓN III", "teacher": "Marcelo Ramirez (Sup.)" },
                 "thursday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Paola Ramírez (Sup.)" },
@@ -1189,7 +1180,7 @@
             {
                 "type": "subject",
                 "time": "13:40 a 14:20",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Rocio Dambolena" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocio Dambolena" },
                 "tuesday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Paola Ramírez (Sup.)" },
                 "wednesday": { "subject": "PROGRAMACIÓN III", "teacher": "Marcelo Ramirez (Sup.)" },
                 "thursday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Paola Ramírez (Sup.)" },
@@ -1198,7 +1189,7 @@
             {
                 "type": "subject",
                 "time": "14:20 a 15:00",
-                "monday": { "subject": "LENGUA Y LIT.", "teacher": "Rocio Dambolena" },
+                "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Rocio Dambolena" },
                 "tuesday": { "subject": "RECURSOS HUMANOS", "teacher": "Luciana Farias" },
                 "wednesday": { "subject": "ESTADÍSTICA", "teacher": "Romina Sosa" },
                 "thursday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Paola Ramírez (Sup.)" },
@@ -1309,8 +1300,8 @@
                 "monday": { "subject": "MARCO JURÍDICO", "teacher": "Claudia Petraco" },
                 "tuesday": { "subject": "MHMYS", "teacher": "Franco Prigent" },
                 "wednesday": { "subject": "HIGIENE Y SEGURIDAD", "teacher": "Emiliano Romero" },
-                "thursday": { "subject": "EMPRENDIMIENTO", "teacher": "Alicia Ortíz (Sup. Romina Carreras)" },
-                "friday": { "subject": "EMPRENDIMIENTO", "teacher": "Alicia Ortíz (Sup. Romina Carreras)" }
+                "thursday": { "subject": "EMPRENDIMIENTO", "teacher": "Romina Carreras (Sup.)" },
+                "friday": { "subject": "EMPRENDIMIENTO", "teacher": "Romina Carreras (Sup.)" }
             },
             {
                 "type": "subject",
@@ -1318,8 +1309,8 @@
                 "monday": { "subject": "MARCO JURÍDICO", "teacher": "Claudia Petraco" },
                 "tuesday": { "subject": "MHMYS", "teacher": "Franco Prigent" },
                 "wednesday": { "subject": "HIGIENE Y SEGURIDAD", "teacher": "Emiliano Romero" },
-                "thursday": { "subject": "EMPRENDIMIENTO", "teacher": "Alicia Ortíz (Sup. Romina Carreras)" },
-                "friday": { "subject": "EMPRENDIMIENTO", "teacher": "Alicia Ortíz (Sup. Romina Carreras)" }
+                "thursday": { "subject": "EMPRENDIMIENTO", "teacher": "Romina Carreras (Sup.)" },
+                "friday": { "subject": "EMPRENDIMIENTO", "teacher": "Romina Carreras (Sup.)" }
             },
             {
                 "type": "subject",
@@ -1432,7 +1423,7 @@
                 "type": "subject",
                 "time": "13:30 a 14:10",
                 "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Trescher Bibiana" },
-                "tuesday": { "subject": "LABORATORIO DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
+                "tuesday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
                 "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" },
                 "thursday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
                 "friday": { "subject": "HIGIENE Y SEGURIDAD", "teacher": "Emiliano Romero" }
@@ -1441,7 +1432,7 @@
                 "type": "subject",
                 "time": "14:10 a 14:50",
                 "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Trescher Bibiana" },
-                "tuesday": { "subject": "LABORATORIO DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
+                "tuesday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
                 "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" },
                 "thursday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
                 "friday": { "subject": "HIGIENE Y SEGURIDAD", "teacher": "Emiliano Romero" }
@@ -1454,7 +1445,7 @@
                 "type": "subject",
                 "time": "15:00 a 15:40",
                 "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Trescher Bibiana" },
-                "tuesday": { "subject": "LABORATORIO DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
+                "tuesday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
                 "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" },
                 "thursday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
                 "friday": { "subject": "HIGIENE Y SEGURIDAD", "teacher": "Emiliano Romero" }
@@ -1463,9 +1454,9 @@
                 "type": "subject",
                 "time": "15:40 a 16:20",
                 "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "TrescherBibiana" },
-                "tuesday": { "subject": "LABORATORIO DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
-                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba (Sup. Martínez F.)" },
-                "thursday": { "subject": "LABORATORIO DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
+                "tuesday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
+                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba" },
+                "thursday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
                 "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" }
             },
             {
@@ -1476,27 +1467,27 @@
                 "type": "subject",
                 "time": "16:30 a 17:10",
                 "monday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
-                "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba (Sup. Rovetto Natali)" },
-                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba (Sup. Martínez F.)" },
-                "thursday": { "subject": "LABORATORIO DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
+                "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba" },
+                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba" },
+                "thursday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
                 "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" }
             },
             {
                 "type": "subject",
                 "time": "17:10 a 17:50",
                 "monday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
-                "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba (Sup. Rovetto Natali)" },
-                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba (Sup. Martínez F.)" },
-                "thursday": { "subject": "LABORATORIO DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
+                "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba" },
+                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba" },
+                "thursday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
                 "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" }
             },
             {
                 "type": "subject",
                 "time": "17:55 a 18:35",
                 "monday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
-                "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba (Sup. Rovetto Natali)" },
-                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba (Sup. Martínez F.)" },
-                "thursday": { "subject": "LABORATORIO DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
+                "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba" },
+                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba" },
+                "thursday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
                 "friday": { "subject": "", "teacher": "" }
             }
         ]

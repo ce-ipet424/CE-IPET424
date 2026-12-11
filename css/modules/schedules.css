@@ -20,10 +20,45 @@
     --time-bg: #e2e8f0; /* Gris para Hora */
     --break-bg: #cbd5e1; /* Lila/Grisáceo para Recreo */
     --subject-bg: #ffffff; /* Blanco para Materias */
+
+    --cell-outline-width: 0px;
+    --cell-outline-color: #000745;
+    --cell-outline-offset: -2px;
 }
+.schedule-container.cell-outline-thin {
+    --cell-outline-width: 1.5px;
+    --cell-outline-offset: -1.5px;
+}
+
+.schedule-container.cell-outline-thick {
+    --cell-outline-width: 2.5px;
+    --cell-outline-offset: -2.5px;
+}
+
+.schedule-course-banner,
+.schedule-header,
+.schedule-time,
+.schedule-cell,
+.schedule-break-row {
+    outline: var(--cell-outline-width) solid var(--cell-outline-color);
+    outline-offset: var(--cell-outline-offset);
+}
+
 .schedule-container > .placeholder-text {
     grid-column: 1 / -1;
     color: var(--azul1);
+}
+.schedule-course-banner {
+    grid-column: 1 / -1;
+    padding: 10px 14px;
+    border-radius: 6px;
+    background-color: var(--header-bg);
+    color: var(--blanco);
+    font-weight: bold;
+    font-size: 1em;
+    letter-spacing: 0.5px;
+    text-align: center;
+    text-transform: uppercase;
 }
 .schedule-header {
     padding: 10px;

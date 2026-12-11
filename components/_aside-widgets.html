@@ -21,7 +21,7 @@
         <div id="day-widget" class="day-widget widget">
             <div id="day-header" class="widget-header">
                 <img src="assets/img/icons/widget/day.svg" class="widget-icon" loading="lazy" />
-                <h3 class="widget-title">Efeméride de hoy</h3>
+                <h3 class="widget-title">Efeméride de Hoy</h3>
             </div>
             <div class="widget-content">
                 <h4 id="day-title" class="day-title" style="font-weight: bold; margin-bottom: 5px">Cargando...</h4>
@@ -43,17 +43,21 @@
         <div id="facts-widget" class="widget facts-widget">
             <div id="facts-header" class="widget-header">
                 <img src="assets/img/icons/widget/fact.svg" class="widget-icon" loading="lazy" />
-                <h3 class="widget-title">¿Sabías que...?</h3>
+                <h3 class="widget-title">¿Sabías que...</h3>
             </div>
             <div class="facts-content">
+                <span id="fact-badge" class="fact-badge"></span>
                 <p id="fact-text">Cargando dato curioso...</p>
             </div>
             <button
                 id="button-reroll-fact"
-                class="button config-button button-reroll-fact"
+                class="button button-small button-reroll-fact"
                 aria-label="Mostrar otro dato"
             >
-                Otro dato ⟲
+                Otro
+            </button>
+            <button id="button-copy-fact" class="button button-small button-copy-fact" aria-label="Copiar dato curioso">
+                Copiar
             </button>
         </div>
         <!-- WIDGET DE TIEMPO ATMOSFÉRICO -->
@@ -78,7 +82,7 @@
         <div id="views-widget" class="views-widget widget">
             <div id="views-header" class="widget-header">
                 <img src="assets/img/icons/widget/views.svg" class="widget-icon" loading="lazy" />
-                <h3 class="widget-title">Vistas del sitio</h3>
+                <h3 class="widget-title">Vistas del Sitio</h3>
             </div>
             <div class="widget-content views-stats">
                 <div>Hoy: <strong id="views-daily">--</strong></div>

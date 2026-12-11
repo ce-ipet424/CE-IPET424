@@ -29,7 +29,7 @@
         <div id="loader-screen" class="loader-screen">
             <div id="loader-content" class="loader-content">
                 <div id="loader-spinner" class="loader-spinner"></div>
-                <h2 id="loader-title">Horarios</h2>
+                <h2 id="loader-title">Horarios Escolares</h2>
                 <div id="loader-subtext"><p>Cargando...</p></div>
             </div>
         </div>
@@ -65,13 +65,22 @@
                                 <option value="6-B">6° B</option>
                                 <option value="7-A">7° A</option>
                                 <option value="7-B">7° B</option>
-                                <!-- Opciones cargadas o dinámicas -->
                             </select>
+                        </div>
+                        <div class="control-group">
+                            <label for="button-download-schedule">Formato y descarga</label>
+                            <div class="two-inputs">
+                                <select class="select" id="select-format">
+                                    <option value="image" selected>PNG</option>
+                                    <option value="pdf">PDF</option>
+                                </select>
+                                <button id="button-download-schedule" class="button">Descargar</button>
+                            </div>
                         </div>
                         <div class="control-group">
                             <label for="button-toggle-customize">Personalizar diseño</label>
                             <button type="button button-toggle-customize" id="button-toggle-customize" class="button">
-                                Abrir panel de opciones
+                                Abrir opciones
                             </button>
                         </div>
                     </div>
@@ -432,34 +441,36 @@
                                 </div>
                             </div>
                         </div>
-                        <div class="control-group font-size-control-container">
+                        <div class="control-group">
                             <span class="font-size-label">Tamaño de Texto</span>
-                            <div class="font-size-buttons-group">
-                                <button
-                                    type="button"
-                                    id="controls-button-font-decrease"
-                                    class="button button-small"
-                                    aria-label="Achicar tamaño de texto"
-                                >
-                                    A-
-                                </button>
-                                <span id="controls-font-size-indicator" class="font-size-value">100%</span>
-                                <button
-                                    type="button"
-                                    id="controls-button-font-increase"
-                                    class="button button-small"
-                                    aria-label="Agrandar tamaño de texto"
-                                >
-                                    A+
-                                </button>
-                                <button
-                                    type="button"
-                                    id="controls-button-font-reset"
-                                    class="button button-small"
-                                    aria-label="Restablecer tamaño de texto"
-                                >
-                                    ⟲
-                                </button>
+                            <div class="font-size-control">
+                                <div class="font-size-buttons">
+                                    <button
+                                        type="button"
+                                        id="controls-button-font-decrease"
+                                        class="button button-small"
+                                        aria-label="Achicar tamaño de texto"
+                                    >
+                                        A-
+                                    </button>
+                                    <span id="controls-font-size-indicator" class="font-size-value">100%</span>
+                                    <button
+                                        type="button"
+                                        id="controls-button-font-increase"
+                                        class="button button-small"
+                                        aria-label="Agrandar tamaño de texto"
+                                    >
+                                        A+
+                                    </button>
+                                    <button
+                                        type="button"
+                                        id="controls-button-font-reset"
+                                        class="button button-small"
+                                        aria-label="Restablecer tamaño de texto"
+                                    >
+                                        ⟲
+                                    </button>
+                                </div>
                             </div>
                         </div>
                         <div class="control-group">
@@ -467,16 +478,20 @@
                             <input type="checkbox" class="toggle-teachers" id="toggle-teachers" />
                         </div>
                         <div class="control-group">
-                            <label for="select-format">Formato de descarga</label>
-                            <select class="select" id="select-format">
-                                <option value="image" selected>Imagen PNG</option>
-                                <option value="pdf">Documento PDF</option>
-                            </select>
+                            <label for="select-cell-outline-width">Borde de celdas</label>
+                            <div class="two-inputs">
+                                <select class="select" id="select-cell-outline-width">
+                                    <option value="none" selected>Ninguno</option>
+                                    <option value="thin">Fino</option>
+                                    <option value="thick">Ancho</option>
+                                </select>
+                                <input type="color" id="color-cell-outline" class="input-color" value="#000745" />
+                            </div>
                         </div>
-                        <!-- Botón de descarga -->
+
                         <div class="control-group">
-                            <label for="button-download-schedule">Exportar archivo</label>
-                            <button id="button-download-schedule" class="button">Descargar horario</button>
+                            <label for="button-reset-styles">Restablecer estilos</label>
+                            <button type="button" id="button-reset-styles" class="button">Restablecer ⟲</button>
                         </div>
                     </div>
                 </div>

@@ -4,6 +4,87 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.57.0-alpha - Versión Principal (11/12/26)
+
+HORARIOS Y CALENDARIO
+
+- Resideño del panel de control de Horarios y Calendario
+    - El formato y descarga se encuentran en la barra superior, así como la selección de Vista en Calendario
+    - Nuevas opciones de personalización: Bordes y Color de Borde para ambos
+    - Checkboxes para resaltar feriados, sábados o domingos en el Calendario (conectado con `holidays.json`)
+    - Nuevo botón en ambos para restablecer los estilos por defecto una vez modificado
+    - El botón de personalizar ahora solo dice Abrir panel
+    - Se modificó el nombre de descarga, ahora usa espacios en vez de guiones bajos
+    - En el nombre de descarga del horario ahora usa una variable de año dinámica
+    - Nuevas variables y estilos en `schedules.css` y `calendar.css` para controlar los nuevos cambios
+    - Muchos cambios en `schedules.js` y `calendar.js`
+- El horario ahora muestra un header con el nombre del curso, división, turno y especialidad
+- Las tarjetas de mes ahora usan color fijo en lugar de un gradiente
+- Se eliminaron muchas abreviaturas en nombres de materias y se corrigieron suplentes en `schedules.json`
+
+GENERADOR QR
+
+- El estilo por defecto del qr del generador ahora es más cuadrado y color azul oscuro
+- Nuevo botón para restablecer los estilos por defecto una vez modificado
+- El panel de opciones ya no está abierto por defecto
+- Se arreglaron las clases e id del qr que impedían la edición
+- Varios cambios en `qr-code.css` y `qr-code.js`
+
+SUBPÁGINAS
+
+- Nueva subpágina: Exámenes y coloquios, para visualizar horarios, fechas y profesores de mesas de examen, coloquios y previas, con opción de buscar y filtrar (el contenido es placeholder aún)
+- Esta página es accesible desde la sección de Escuela en el nav
+- La subpágina de horarios ahora es accesible desde la sección Escuela y su icono fue modificado
+- Se modificó completamente el contenido de `nosotros.html`, ahora basándose únicamente en la información del Estatuto del C.E.
+- Se modificaton muchos títulos del loader:
+  index: Inicio en lugar de ¡Bienvenido al sitio!
+  contacto: Contacto y Redes en lugar de Contacto
+  horarios: Horarios Escolares en lugar de Horarios
+  proyecto-web: Sobre el Sitio Web en lugar de Proyecto Web
+  transcriptores: Transcriptores de Texto en lugar de Transcriptores
+
+HEADER y FOOTER
+
+- Ahora el botón de Admin abre un modal que pide una clave, en lugar de dirigir directamente a `admin/index.html`
+- La clave no es de difícil acceso; este camibio tiene como objetivo mantener coherencia entre los demás botones del header y evitar la entrada por accidente a este apartado
+- El qr del modal de Compartir ahora es más oscuro
+- Ahora los iconos del footer son un elemento `::before` igual que los dle Header dropdown, por lo que cambian de color igual que el link y tienen una pequeña animación de agrandamiento
+- El logo commpleto ahora tiene la misma animación de hover que los logos del header
+- Se modificó el gradiente de fondo del footer en modo claro
+- Nuevo icono en `assets/img/icons/footer` para el link del Código de Conducta
+
+QUICK NAV
+
+- Nuevos botones en el Quick Nav: Exámenes y Horarios
+- Ahora la grilla del Quick Nav es de 4 x 3
+- La navegación ahora distingue entre las teclas de Izquierda/Derecha y las de Arriba/Abajo para una mejor navegación
+- Los botones ahora se achican más al haver focus para destacar más la navegación
+
+WIDGETS
+
+- Más de 40 nuevas Frases diarias y más de 40 Datos curiosos para los widgets
+- El contenido de los widgets ya no se capitaliza automáticamente
+- `facts.json` tiene un nuevo campo de Categoría para cada dato. La categoría se muestra en un nuevo badge en el widget
+- Nuevo botón para copiar el dato curioso en wl widget
+- El botón de Otro dato ahora solo dice Otro, y ambos tienen la clase de `button-small`
+
+OTROS
+
+- Nuevos disfraces navideños de la Mascota, los cuales son actualizados desde `themes.js`
+- Se modificaron todos los colores y variables del tema Navideño
+- El controlador de texto ahora usa las variables del inputen lugar del botón
+- Se movieron los estilos del controlador de texto a `header.css`
+- Los input y select ahora tienen una pequeña animación como los botones
+- Los select ahora tienen un color suave al hacer hover
+- Nuevas opciones de búsqueda, para la nueva subpágina y los pdf con rutas actualizadas
+- Se agregaron los feriados de 2027 en `holidays.json`
+- Se eliminó la barra de progreso de lectura del header
+- Se eliminó una función obsoleta de `buttons.js` la cual iba a servir para el botón de resetear estilos
+- Se renombraron algunas clases
+- Se reordenaron las subpáginas del readme y se actualizó humans
+
+---
+
 ## v0.56.0-alpha - Versión Principal (07/12/26)
 
 - Las subpáginas ahora siguen una estética dinámica similar a la del Index, con nuevos estilos manejados desde `css/misc/subpages.css`:

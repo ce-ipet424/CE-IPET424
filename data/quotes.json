@@ -1,28 +1,84 @@
 {
-  "items": [
-    {
-      "quote": "La educación es el arma más poderosa que puedes usar para cambiar el mundo.",
-      "author": "Nelson Mandela"
-    },
-    {
-      "quote": "No busques los errores, busca un remedio.",
-      "author": "Henry Ford"
-    },
-    {
-      "quote": "La mente que se abre a una nueva idea jamás vuelve a su tamaño original.",
-      "author": "Albert Einstein"
-    },
-    {
-      "quote": "Lo que sabemos es una gota de agua; lo que ignoramos es el océano.",
-      "author": "Isaac Newton"
-    },
-    {
-      "quote": "El único modo de hacer un gran trabajo es amar lo que haces.",
-      "author": "Steve Jobs"
-    },
-    {
-      "quote": "Vive como si fueras a morir mañana; aprende como si fueras a vivir siempre.",
-      "author": "Mahatma Gandhi"
-    }
-  ]
+    "items": [
+        {
+            "quote": "La educación es el arma más poderosa que puedes usar para cambiar el mundo.",
+            "author": "Nelson Mandela"
+        },
+        {
+            "quote": "No busques los errores, busca un remedio.",
+            "author": "Henry Ford"
+        },
+        {
+            "quote": "La mente que se abre a una nueva idea jamás vuelve a su tamaño original.",
+            "author": "Albert Einstein"
+        },
+        {
+            "quote": "Lo que sabemos es una gota de agua; lo que ignoramos es el océano.",
+            "author": "Isaac Newton"
+        },
+        {
+            "quote": "El único modo de hacer un gran trabajo es amar lo que haces.",
+            "author": "Steve Jobs"
+        },
+        {
+            "quote": "Vive como si fueras a morir mañana; aprende como si fueras a vivir siempre.",
+            "author": "Mahatma Gandhi"
+        },
+        {
+            "quote": "La educación no es llenar un balde, sino encender un fuego.",
+            "author": "William Butler Yeats"
+        },
+        {
+            "quote": "Dime y lo olvido, enséñame y lo recuerdo, involúcrame y lo aprendo.",
+            "author": "Benjamin Franklin"
+        },
+        {
+            "quote": "El futuro pertenece a quienes se preparan para él hoy.",
+            "author": "Malcolm X"
+        },
+        {
+            "quote": "Cualquier tecnología suficientemente avanzada es indistinguible de la magia.",
+            "author": "Arthur C. Clarke"
+        },
+        {
+            "quote": "La simplicidad es la máxima sofisticación.",
+            "author": "Leonardo da Vinci"
+        },
+        {
+            "quote": "El arte no reproduce lo visible; sino que hace visible lo que no siempre lo es.",
+            "author": "Paul Klee"
+        },
+        {
+            "quote": "La creatividad es pensar cosas nuevas. La innovación es hacer cosas nuevas.",
+            "author": "Theodore Levitt"
+        },
+        {
+            "quote": "La mejor manera de predecir el futuro es inventarlo.",
+            "author": "Alan Kay"
+        },
+        {
+            "quote": "Aprender es descubrir que algo es posible.",
+            "author": "Fritz Perls"
+        },
+        {
+            "quote": "El conocimiento habla, pero la sabiduría escucha.",
+            "author": "Jimi Hendrix"
+        },
+        {
+            "quote": "No hay nada más práctico que una buena teoría.",
+            "author": "Kurt Lewin"
+        },
+        {
+            "quote": "La curiosidad es la mecha que enciende el aprendizaje.",
+            "author": "Anónimo"
+        },
+        {
+            "quote": "Cada dificultad superada es una herramienta que ganás para el futuro.",
+            "author": "Anónimo"
+        },
+        {
+            "quote": "Crear es también una forma de comprender el mundo.",
+            "author": "Anónimo"
+        }
+    ]
 }

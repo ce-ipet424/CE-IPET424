@@ -25,7 +25,6 @@ export function initBanners() {
         }
     });
     // Banner de sin conexión a internet (offline toast)
-    // Banner de sin conexión a internet (offline toast)
     function offlineBanner() {
         let banner = document.getElementById("offline-banner");
         if (!banner) {

@@ -59,42 +59,62 @@
                             </select>
                         </div>
                         <div class="control-group">
+                            <label for="select-view">Visualización</label>
+                            <select class="select" id="select-view">
+                                <option value="12-hojas">Mensual (12 pág.)</option>
+                                <option value="1-hoja">Anual (1 pág.)</option>
+                            </select>
+                        </div>
+                        <!-- Formato y descarga -->
+                        <div class="control-group">
+                            <label for="button-download-calendar">Formato y descarga</label>
+                            <div class="two-inputs">
+                                <select class="select" id="select-format">
+                                    <option value="image" selected>PNG</option>
+                                    <option value="pdf">PDF</option>
+                                </select>
+                                <button id="button-download-calendar" class="button">Descargar</button>
+                            </div>
+                        </div>
+                        <div class="control-group">
                             <label for="button-toggle-customize">Personalizar diseño</label>
                             <button type="button" id="button-toggle-customize" class="button button-toggle-customize">
-                                Abrir panel de opciones
+                                Abrir opciones
                             </button>
                         </div>
                     </div>
                     <div id="customize-panel" class="customize-panel">
                         <!-- Control de Tamaño de Texto -->
-                        <div class="control-group font-size-control-container">
+                        <div class="control-group">
                             <span class="font-size-label">Tamaño de Texto</span>
-                            <div class="font-size-buttons-group">
-                                <button
-                                    type="button"
-                                    id="controls-button-font-decrease"
-                                    class="button button-small"
-                                    aria-label="Achicar tamaño de texto"
-                                >
-                                    A-
-                                </button>
-                                <span id="controls-font-size-indicator" class="font-size-value">100%</span>
-                                <button
-                                    type="button"
-                                    id="controls-button-font-increase"
-                                    class="button button-small"
-                                    aria-label="Agrandar tamaño de texto"
-                                >
-                                    A+
-                                </button>
-                                <button
-                                    type="button"
-                                    id="controls-button-font-reset"
-                                    class="button button-small"
-                                    aria-label="Restablecer tamaño de texto"
-                                >
-                                    ⟲
-                                </button>
+                            <div class="font-size-control">
+                                <div class="font-size-buttons">
+                                    <button
+                                        type="button"
+                                        id="controls-button-font-decrease"
+                                        class="button button-small"
+                                        aria-label="Achicar tamaño de texto"
+                                    >
+                                        A-
+                                    </button>
+                                    <span id="controls-font-size-indicator" class="font-size-value">100%</span>
+                                    <button
+                                        type="button"
+                                        id="controls-button-font-increase"
+                                        class="button button-small"
+                                        aria-label="Agrandar tamaño de texto"
+                                    >
+                                        A+
+                                    </button>
+                                    <button
+                                        type="button"
+                                        id="controls-button-font-reset"
+                                        class="button button-small"
+                                        aria-label="Restablecer tamaño de texto"
+                                    >
+                                        ⟲
+                                    </button>
+                                </div>
                             </div>
                         </div>
                         <!-- Contenedor de los 5 selectores de color -->
@@ -455,23 +475,36 @@
                             </select>
                         </div>
                         <div class="control-group">
-                            <label for="select-view">Visualización</label>
-                            <select class="select" id="select-view">
-                                <option value="12-hojas">Mensual (12 páginas)</option>
-                                <option value="1-hoja">Anual (1 página)</option>
-                            </select>
+                            <label for="select-cell-outline-width">Borde de celdas</label>
+                            <div class="two-inputs">
+                                <select class="select" id="select-cell-outline-width">
+                                    <option value="none" selected>Ninguno</option>
+                                    <option value="thin">Fino</option>
+                                    <option value="thick">Ancho</option>
+                                </select>
+                                <input type="color" id="color-cell-outline" class="input-color" value="#000745" />
+                            </div>
                         </div>
                         <div class="control-group">
-                            <label for="select-format">Formato de descarga</label>
-                            <select class="select" id="select-format">
-                                <option value="image" selected>Imagen PNG</option>
-                                <option value="pdf">Documento PDF</option>
-                            </select>
+                            <span>Resaltar días</span>
+                            <div class="highlight-checks-group">
+                                <label class="checkbox-label" for="toggle-highlight-holidays">
+                                    <input type="checkbox" class="highlight-checkbox" id="toggle-highlight-holidays" />
+                                    Feriados
+                                </label>
+                                <label class="checkbox-label" for="toggle-highlight-saturdays">
+                                    <input type="checkbox" class="highlight-checkbox" id="toggle-highlight-saturdays" />
+                                    Sábados
+                                </label>
+                                <label class="checkbox-label" for="toggle-highlight-sundays">
+                                    <input type="checkbox" class="highlight-checkbox" id="toggle-highlight-sundays" />
+                                    Domingos
+                                </label>
+                            </div>
                         </div>
-                        <!-- Botón de descarga -->
                         <div class="control-group">
-                            <label for="button-download-calendar">Exportar archivo</label>
-                            <button id="button-download-calendar" class="button">Descargar Calendario</button>
+                            <label for="button-reset-styles">Restablecer estilos</label>
+                            <button type="button" id="button-reset-styles" class="button">Restablecer ⟲</button>
                         </div>
                     </div>
                 </div>

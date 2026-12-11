@@ -66,14 +66,22 @@ export function initSchedules() {
     }
 
     // 2. Renderizar la grilla en pantalla
+    // 2. Renderizar la grilla en pantalla
     function renderSchedule(claveCurso) {
         if (!claveCurso || !dataSchedules[claveCurso]) {
             container.innerHTML = `<p class="placeholder-text">Seleccioná un curso arriba para ver su horario.</p>`;
             return;
         }
         const yearData = dataSchedules[claveCurso];
-        // Armar la estructura de la grilla con las cabeceras
+        // Formatear el título del curso:
+        // 1) Cambia "T." por "Turno"
+        // 2) Si tiene especialidad al final (después del segundo guion), le antepone "Especialidad: "
+        const formattedCourseTitle = yearData.year
+            .replace("T.", "Turno")
+            .replace(/ - (Informática|Programación)$/i, " - Especialidad: $1");
+        // Armar la estructura de la grilla con el título del curso arriba y las cabeceras
         let html = `
+            <div class="schedule-course-banner">${formattedCourseTitle}</div>
             <div class="schedule-header schedule-header-time">HORARIO</div>
             <div class="schedule-header">LUNES</div>
             <div class="schedule-header">MARTES</div>
@@ -159,8 +167,8 @@ export function initSchedules() {
     // ==========================================
     // CONTROL DE TAMAÑO DE TEXTO DEL HORARIO
     // ==========================================
-    const LEVELS = [80, 90, 100, 110, 120]; // Porcentajes de escala
-    let currentLevelIndex = 2; // Por defecto 100% (índice 2)
+    const LEVELS = [80, 85, 90, 95, 100, 105, 110, 115, 120]; // Porcentajes de escala
+    let currentLevelIndex = 4; // Por defecto 100% (índice 4)
     const buttonDecrease = document.getElementById("controls-button-font-decrease");
     const buttonIncrease = document.getElementById("controls-button-font-increase");
     const buttonReset = document.getElementById("controls-button-font-reset");
@@ -195,14 +203,40 @@ export function initSchedules() {
             updateScheduleFontSize();
         });
     }
+    // ==========================================
+    // BORDE INTERNO DE CELDAS (OUTLINE)
+    // ==========================================
+    const selectCellOutlineWidth = document.getElementById("select-cell-outline-width");
+    const colorCellOutline = document.getElementById("color-cell-outline");
+
+    function updateCellOutline() {
+        container.classList.remove("cell-outline-thin", "cell-outline-thick");
+        const mode = selectCellOutlineWidth?.value || "none";
+        if (mode === "thin") {
+            container.classList.add("cell-outline-thin");
+        } else if (mode === "thick") {
+            container.classList.add("cell-outline-thick");
+        }
+    }
+
+    if (selectCellOutlineWidth) {
+        selectCellOutlineWidth.addEventListener("change", updateCellOutline);
+    }
+
+    if (colorCellOutline) {
+        colorCellOutline.addEventListener("input", (e) => {
+            container.style.setProperty("--cell-outline-color", e.target.value);
+        });
+    }
     // 3. Descargar horario (Imagen PNG o PDF)
     buttonDownload.addEventListener("click", () => {
         if (!selectYear.value) {
             alert("Por favor, seleccioná un curso antes de descargar.");
             return;
         }
+        const currentYear = new Date().getFullYear();
         const downloadFormat = document.getElementById("select-format")?.value || "image";
-        buttonDownload.textContent = "Generando archivo...";
+        buttonDownload.textContent = "Generando...";
         buttonDownload.disabled = true;
         html2canvas(container, { scale: 2 })
             .then((canvas) => {
@@ -210,7 +244,7 @@ export function initSchedules() {
                 if (downloadFormat === "image") {
                     // Opción A: Descargar como Imagen PNG
                     const enlace = document.createElement("a");
-                    enlace.download = `Horario_${selectYear.value}_CE_IPET_424_2026.png`;
+                    enlace.download = `Horario ${selectYear.value} - CE IPET 424 - ${currentYear}.png`;
                     enlace.href = imgData;
                     enlace.click();
                 } else {
@@ -224,19 +258,59 @@ export function initSchedules() {
                     const pdfWidth = pdf.internal.pageSize.getWidth();
                     const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
                     pdf.addImage(imgData, "PNG", 0, 10, pdfWidth, pdfHeight);
-                    pdf.save(`Horario_${selectYear.value}_CE_IPET_424_2026.pdf`);
+                    pdf.save(`Horario ${selectYear.value} - CE IPET 424 - ${currentYear}.pdf`);
                 }
-                buttonDownload.textContent = "Descargar Horario";
+                buttonDownload.textContent = "Descargar";
                 buttonDownload.disabled = false;
             })
             .catch((error) => {
                 console.error("Error al generar la descarga:", error);
                 alert("Ocurrió un error al generar el archivo.");
-                buttonDownload.textContent = "Descargar Horario";
+                buttonDownload.textContent = "Descargar";
                 buttonDownload.disabled = false;
             });
     });
     loadData();
+    // ==========================================
+    // RESTABLECER ESTILOS POR DEFECTO
+    // ==========================================
+    const buttonResetStyles = document.getElementById("button-reset-styles");
+    const defaultScheduleColors = {
+        "color-header": { cssVar: "--header-bg", value: "#0088ff", buttonId: "button-color-header" },
+        "color-time": { cssVar: "--time-bg", value: "#e2e8f0", buttonId: "button-color-time" },
+        "color-break": { cssVar: "--break-bg", value: "#cbd5e1", buttonId: "button-color-break" },
+        "color-subjects": { cssVar: "--subject-bg", value: "#ffffff", buttonId: "button-color-subjects" },
+        "color-grid": { cssVar: "--grid-bg", value: "#eee", buttonId: "button-color-grid" },
+    };
+    if (buttonResetStyles) {
+        buttonResetStyles.addEventListener("click", () => {
+            // 1. Restaurar colores
+            Object.entries(defaultScheduleColors).forEach(([inputId, cfg]) => {
+                const input = document.getElementById(inputId);
+                const btn = document.getElementById(cfg.buttonId);
+                container.style.setProperty(cfg.cssVar, cfg.value);
+                if (input) input.value = cfg.value;
+                if (btn) btn.style.backgroundColor = cfg.value;
+            });
+            // 2. Restaurar tipografía
+            if (selectFont) {
+                selectFont.value = "Nunito";
+            }
+            container.style.fontFamily = "Nunito";
+            // 3. Restaurar tamaño de texto (100% -> índice 4 en LEVELS)
+            currentLevelIndex = 4;
+            updateScheduleFontSize();
+            // 4. Restaurar checkbox de ocultar profesores
+            if (toggleTeachers) {
+                toggleTeachers.checked = false;
+            }
+            container.classList.remove("no-teachers");
+            if (selectCellOutlineWidth) selectCellOutlineWidth.value = "none";
+            updateCellOutline();
+            if (colorCellOutline) colorCellOutline.value = "#000745";
+            container.style.setProperty("--cell-outline-color", "#000745");
+        });
+    }
 }
 
 // EJECUCIÓN AUTOMÁTICA AL CARGAR LA PÁGINA

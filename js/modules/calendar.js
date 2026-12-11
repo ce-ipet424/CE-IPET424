@@ -9,6 +9,10 @@ export function initCalendar() {
     const selectFont = document.getElementById("select-font");
     const buttonDownload = document.getElementById("button-download-calendar");
 
+    const toggleHighlightHolidays = document.getElementById("toggle-highlight-holidays");
+    const toggleHighlightSundays = document.getElementById("toggle-highlight-sundays");
+    const toggleHighlightSaturdays = document.getElementById("toggle-highlight-saturdays");
+
     // NOTA: El botón "Personalizar" (#button-toggle-customize) y el panel
     // ya se manejan automáticamente de forma global en buttons.js,
     // por lo que no hace falta duplicar su listener aquí.
@@ -69,6 +73,7 @@ export function initCalendar() {
             d.classList.remove("show");
         });
     });
+
     const monthNames = [
         "Enero",
         "Febrero",
@@ -85,13 +90,38 @@ export function initCalendar() {
     ];
     const dayNames = ["L", "M", "X", "J", "V", "S", "D"];
 
+    let holidayDatesSet = new Set();
+
+    function updateHighlightClasses() {
+        calendarContainer.classList.toggle("highlight-holidays", Boolean(toggleHighlightHolidays?.checked));
+        calendarContainer.classList.toggle("highlight-sundays", Boolean(toggleHighlightSundays?.checked));
+        calendarContainer.classList.toggle("highlight-saturdays", Boolean(toggleHighlightSaturdays?.checked));
+    }
+
+    async function loadHolidays() {
+        try {
+            const res = await fetch("data/holidays.json");
+            if (!res.ok) throw new Error(`HTTP ${res.status}`);
+            const data = await res.json();
+            const items = Array.isArray(data.items) ? data.items : [];
+            holidayDatesSet = new Set(items.map((item) => item?.fecha).filter(Boolean));
+            renderCalendar();
+        } catch (error) {
+            console.warn("No se pudieron cargar los feriados:", error);
+        }
+    }
+
     // Función principal para renderizar el calendario completo
     function renderCalendar() {
         const selectedYear = parseInt(selectYear.value) || 2026;
         const formatoVista = selectView.value;
+        const chosenFont = selectFont?.value;
+
         // Mantener la clase base y actualizar la vista dinámicamente sin borrar clases previas
         calendarContainer.className = `calendar-container calendar-grid-${formatoVista}`;
+        updateHighlightClasses();
         calendarContainer.innerHTML = "";
+
         // Generar los 12 meses
         for (let month = 0; month < 12; month++) {
             const monthDiv = document.createElement("div");
@@ -118,9 +148,18 @@ export function initCalendar() {
                 emptySpace.className = "cell-day empty";
                 daysGrid.appendChild(emptySpace);
             }
+            const mm = String(month + 1).padStart(2, "0");
             for (let day = 1; day <= totalMonthDays; day++) {
+                const dd = String(day).padStart(2, "0");
+                const dateKey = `${selectedYear}-${mm}-${dd}`;
+                const dayOfWeek = new Date(selectedYear, month, day).getDay(); // 0 = Domingo, 6 = Sábado
+
                 const cellDay = document.createElement("div");
                 cellDay.className = "cell-day";
+                if (dayOfWeek === 6) cellDay.classList.add("is-saturday");
+                if (dayOfWeek === 0) cellDay.classList.add("is-sunday");
+                if (holidayDatesSet.has(dateKey)) cellDay.classList.add("is-holiday");
+
                 const spanNum = document.createElement("span");
                 spanNum.className = "number-day";
                 spanNum.textContent = day;
@@ -130,10 +169,23 @@ export function initCalendar() {
             monthDiv.appendChild(daysGrid);
             calendarContainer.appendChild(monthDiv);
         }
+
+        if (chosenFont) {
+            calendarContainer.style.fontFamily = chosenFont;
+            const cards = calendarContainer.querySelectorAll(".month-card, .month-title, .header-day, .cell-day");
+            cards.forEach((el) => {
+                el.style.fontFamily = chosenFont;
+            });
+        }
     }
+
     // Eventos para actualizar en tiempo real
     selectYear.addEventListener("change", renderCalendar);
     selectView.addEventListener("change", renderCalendar);
+    toggleHighlightHolidays?.addEventListener("change", updateHighlightClasses);
+    toggleHighlightSundays?.addEventListener("change", updateHighlightClasses);
+    toggleHighlightSaturdays?.addEventListener("change", updateHighlightClasses);
+
     // Evento para cambiar la tipografía en todo el calendario
     selectFont.addEventListener("change", (e) => {
         const chosenFont = e.target.value;
@@ -147,8 +199,8 @@ export function initCalendar() {
     // ==========================================
     // CONTROL DE TAMAÑO DE TEXTO ESPECÍFICO DEL CALENDARIO
     // ==========================================
-    const LEVELS = [80, 90, 100, 110, 120, 130, 140]; // Porcentajes de escala
-    let currentLevelIndex = 2; // Por defecto 100% (índice 2)
+    const LEVELS = [80, 85, 90, 95, 100, 105, 110, 115, 120, 125, 130, 135, 140]; // Porcentajes de escala
+    let currentLevelIndex = 4; // Por defecto 100% (índice 4)
     const buttonDecrease = document.getElementById("controls-button-font-decrease");
     const buttonIncrease = document.getElementById("controls-button-font-increase");
     const buttonReset = document.getElementById("controls-button-font-reset");
@@ -179,23 +231,45 @@ export function initCalendar() {
     }
     if (buttonReset) {
         buttonReset.addEventListener("click", () => {
-            currentLevelIndex = 2;
+            currentLevelIndex = 4;
             updateCalendarFontSize();
+        });
+    }
+    // ==========================================
+    // BORDE INTERNO DE CELDAS (OUTLINE)
+    // ==========================================
+    const selectCellOutlineWidth = document.getElementById("select-cell-outline-width");
+    const colorCellOutline = document.getElementById("color-cell-outline");
+    function updateCellOutline() {
+        calendarContainer.classList.remove("cell-outline-thin", "cell-outline-thick");
+        const mode = selectCellOutlineWidth?.value || "none";
+        if (mode === "thin") {
+            calendarContainer.classList.add("cell-outline-thin");
+        } else if (mode === "thick") {
+            calendarContainer.classList.add("cell-outline-thick");
+        }
+    }
+    if (selectCellOutlineWidth) {
+        selectCellOutlineWidth.addEventListener("change", updateCellOutline);
+    }
+    if (colorCellOutline) {
+        colorCellOutline.addEventListener("input", (e) => {
+            calendarContainer.style.setProperty("--cell-outline-color", e.target.value);
         });
     }
     // Función de descarga dual (PDF multipágina o Imagen)
     buttonDownload.addEventListener("click", async () => {
         const downloadFormat = document.getElementById("select-format").value;
         const formatoVista = selectView.value; // "12-hojas" o "1-hoja"
-        buttonDownload.textContent = "Generando archivo...";
+        buttonDownload.textContent = "Generando...";
         buttonDownload.disabled = true;
         try {
             if (downloadFormat === "image") {
-                // OPCCIÓN A: DESCARGAR COMO IMAGEN PNG
+                // OPCIÓN A: DESCARGAR COMO IMAGEN PNG
                 const canvas = await html2canvas(calendarContainer, { scale: 2 });
                 const imgData = canvas.toDataURL("image/png");
                 const enlace = document.createElement("a");
-                enlace.download = `Calendario_Anual_${selectYear.value}_CE_IPET_424.png`;
+                enlace.download = `Calendario Anual ${selectYear.value} - CE IPET 424.png`;
                 enlace.href = imgData;
                 enlace.click();
             } else {
@@ -228,7 +302,7 @@ export function initCalendar() {
                         // Dibujamos la imagen del mes centreada
                         pdf.addImage(imgData, "PNG", 10, Math.max(yPosition, 10), imgWidth, imgHeight);
                     }
-                    pdf.save(`Calendario_Mensual_${selectYear.value}_CE_IPET_424.pdf`);
+                    pdf.save(`Calendario Mensual ${selectYear.value} - CE IPET 424.pdf`);
                 } else {
                     // --- MODO 1 HOJA: TODO EL AÑO EN UNA SOLA PÁGINA A4 VERTICAL ---
                     const canvas = await html2canvas(calendarContainer, { scale: 2 });
@@ -241,19 +315,69 @@ export function initCalendar() {
                     const pdfWidth = pdf.internal.pageSize.getWidth();
                     const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
                     pdf.addImage(imgData, "PNG", 0, 10, pdfWidth, pdfHeight);
-                    pdf.save(`Calendario_Anual_${selectYear.value}_IPET_424.pdf`);
+                    pdf.save(`Calendario Anual ${selectYear.value} - CE IPET 424.pdf`);
                 }
             }
         } catch (error) {
             console.error("Error al generar el archivo de descarga:", error);
             alert("Ocurrió un error al generar la descarga.");
         } finally {
-            buttonDownload.textContent = "Descargar Calendario";
+            buttonDownload.textContent = "Descargar";
             buttonDownload.disabled = false;
         }
     });
-    // Renderizado inicial al cargar la página
+    // Renderizado inicial y carga de feriados
     renderCalendar();
+    loadHolidays();
+    // ==========================================
+    // RESTABLECER ESTILOS POR DEFECTO
+    // ==========================================
+    const buttonResetStyles = document.getElementById("button-reset-styles");
+    const defaultCalendarColors = {
+        "color-title": { cssVar: "--title-color", value: "#2b6cb0", buttonId: "button-color-title" },
+        "color-dayheader": { cssVar: "--dayheader-color", value: "#010f8f", buttonId: "button-color-dayheader" },
+        "color-cell": { cssVar: "--cell-bg", value: "#eeeeee", buttonId: "button-color-cell" },
+        "color-monthbg": { cssVar: "--monthbg-color", value: "#ffffff", buttonId: "button-color-monthbg" },
+        "color-calendarbg": { cssVar: "--calendar-bg", value: "transparent", buttonId: "button-color-calendarbg" },
+    };
+    if (buttonResetStyles) {
+        buttonResetStyles.addEventListener("click", () => {
+            // 1. Restaurar los 5 colores a sus valores iniciales
+            Object.entries(defaultCalendarColors).forEach(([inputId, cfg]) => {
+                const input = document.getElementById(inputId);
+                const btn = document.getElementById(cfg.buttonId);
+                calendarContainer.style.setProperty(cfg.cssVar, cfg.value);
+                if (input && cfg.value !== "transparent") {
+                    input.value = cfg.value;
+                }
+                if (btn) {
+                    btn.style.backgroundColor = cfg.value;
+                }
+            });
+            // 2. Restaurar tipografía en el selector, contenedor e hijos
+            if (selectFont) {
+                selectFont.value = "Nunito";
+            }
+            calendarContainer.style.fontFamily = "Nunito";
+            const cards = calendarContainer.querySelectorAll(".month-card, .month-title, .header-day, .cell-day");
+            cards.forEach((el) => {
+                el.style.fontFamily = "Nunito";
+            });
+            // 3. Restaurar tamaño de texto (100% -> índice 4 en LEVELS)
+            currentLevelIndex = 4;
+            updateCalendarFontSize();
+            // 4. Restaurar borde interno y resaltado de días
+            if (selectCellOutlineWidth) selectCellOutlineWidth.value = "none";
+            updateCellOutline();
+            if (colorCellOutline) colorCellOutline.value = "#000745";
+            calendarContainer.style.setProperty("--cell-outline-color", "#000745");
+
+            if (toggleHighlightHolidays) toggleHighlightHolidays.checked = false;
+            if (toggleHighlightSundays) toggleHighlightSundays.checked = false;
+            if (toggleHighlightSaturdays) toggleHighlightSaturdays.checked = false;
+            updateHighlightClasses();
+        });
+    }
 }
 
 // EJECUCIÓN AUTOMÁTICA AL CARGAR LA PÁGINA

@@ -27,8 +27,8 @@ const MODE_PALETTES = {
         palette2: ["#ff6600", "#9933ff", "#ffcc00", "#7e22ce"],
     },
     holidays: {
-        palette1: ["#113524", "#0b2217"],
-        palette2: ["#d92b2b", "#1fb355", "#f2c94c", "#15803d"],
+        palette1: ["#5E0001", "#1D2E19"],
+        palette2: ["#A60B08", "#3B6632", "#76584C"],
     },
     summer: {
         palette1: ["#0077b6", "#8ecae6"],

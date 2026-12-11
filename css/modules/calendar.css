@@ -15,7 +15,45 @@
     --cell-bg: #eee;
     --monthbg-color: #ffffff;
     --calendar-bg: transparent;
+
+    --cell-outline-width: 0px;
+    --cell-outline-color: #000745;
+    --cell-outline-offset: -1.5px;
+
+    --day-filter-strong: brightness(0.8);
+    --day-filter-soft: brightness(0.9);
 }
+
+.calendar-container.cell-outline-thin {
+    --cell-outline-width: 1.5px;
+    --cell-outline-offset: -1.5px;
+}
+
+.calendar-container.cell-outline-thick {
+    --cell-outline-width: 2.5px;
+    --cell-outline-offset: -2.5px;
+}
+
+.cell-day:not(.empty) {
+    outline: var(--cell-outline-width) solid var(--cell-outline-color);
+    outline-offset: var(--cell-outline-offset);
+}
+
+/* Sábados: filtro más suave */
+#calendar-container.highlight-saturdays .cell-day.is-saturday:not(.empty) {
+    filter: var(--day-filter-soft);
+}
+
+/* Domingos: mismo filtro que feriados */
+#calendar-container.highlight-sundays .cell-day.is-sunday:not(.empty) {
+    filter: var(--day-filter-strong);
+}
+
+/* Feriados: mismo filtro que domingos (mayor prioridad que sábado si coincide) */
+#calendar-container.highlight-holidays .cell-day.is-holiday:not(.empty) {
+    filter: var(--day-filter-strong);
+}
+
 #calendar-container.calendar-grid-12-hojas {
     display: grid;
     grid-template-columns: 1fr;
@@ -33,7 +71,7 @@
     gap: 0.8rem;
     border: 1px solid rgba(0, 136, 255, 0.15);
     border-radius: 1.2rem;
-    background: linear-gradient(135deg, var(--monthbg-color) 0%, rgba(235, 243, 255, 0.4) 100%);
+    background-color: var(--monthbg-color);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
 .month-title {

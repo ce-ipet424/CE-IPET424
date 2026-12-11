@@ -29,7 +29,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                         |
 | :-------------------------- | :------------------------------ |
-| Versión actual              | 0.56-alpha (07/11/2026)         |
+| Versión actual              | 0.57-alpha (11/12/2026)         |
 | Inicio del desarrollo       | 7 de agosto de 2026             |
 | Lanzamiento previsto (v1.0) | 23 de marzo de 2027             |
 | Fase                        | Alpha                           |
@@ -43,24 +43,25 @@ La fase alpha significa que el sitio ya funciona, pero algunas secciones todaví
 | Página                       | Contenido                                                                      |
 | :--------------------------- | :----------------------------------------------------------------------------- |
 | `index.html`                 | Portal principal, con accesos a trámites, reglamento, herramientas y el Centro |
-| `nosotros.html`              | Quiénes somos, comisión directiva e integrantes                                |
-| `horarios.html`              | Horarios por año y curso, con personalización descarga en PNG o PDF            |
-| `calendario.html`            | Generador de calendario anual personalizable, con descarga                     |
-| `tramites.html`              | Trámites, formularios y documentos escolares                                   |
-| `recursos.html`              | Descargas, símbolos patrios, mapas, teléfonos de emergencia y guías rápidas    |
-| `contacto.html`              | Formulario de consultas (Google Forms), canales oficiales y ubicación          |
-| `editor-texto.html`          | Herramientas de edición y contador de texto                                    |
-| `escuela.html`               | Información institucional del IPET N° 424 y sus especialidades                 |
-| `generador-qr.html`          | Generador de código QR personalizable, con descarga                            |
-| `transcriptores.html`        | Transcriptores a Morse y Braille                                               |
-| `feriados-y-efemerides.html` | Cultural: feriados próximos y efemérides nacionales/mundiales                  |
-| `herramientas.html`          | Herramientas y utilidades para estudiantes                                     |
-| `proyectos.html`             | Proyectos, talleres, torneos y acción social del Centro                        |
 | `noticias.html`              | Sección de noticias preparada, todavía sin contenido                           |
+| `escuela.html`               | Información institucional del IPET N° 424 y sus especialidades                 |
+| `tramites.html`              | Trámites, formularios y documentos escolares                                   |
+| `examenes-coloquios.html`    | Mesas de exámenes, coloquios y previas: fechas, horarios y profesores          |
+| `horarios.html`              | Horarios por año y curso, con personalización descarga en PNG o PDF            |
+| `nosotros.html`              | Quiénes somos, comisión directiva e integrantes                                |
+| `proyectos.html`             | Proyectos, talleres, torneos y acción social del Centro                        |
+| `contacto.html`              | Formulario de consultas (Google Forms), canales oficiales y ubicación          |
+| `recursos.html`              | Descargas, símbolos patrios, mapas, teléfonos de emergencia y guías rápidas    |
+| `herramientas.html`          | Herramientas y utilidades para estudiantes                                     |
+| `feriados-y-efemerides.html` | Cultural: feriados próximos y efemérides nacionales/mundiales                  |
+| `calendario.html`            | Generador de calendario anual personalizable, con descarga                     |
+| `generador-qr.html`          | Generador de código QR personalizable, con descarga                            |
+| `editor-texto.html`          | Herramientas de edición y contador de texto                                    |
+| `transcriptores.html`        | Transcriptores a Morse y Braille                                               |
 | `proyecto-web.html`          | Información sobre el sitio web                                                 |
+| `creditos.html`              | Créditos del proyecto y del equipo de desarrollo                               |
 | `aviso-legal.html`           | Aviso legal del sitio (Licencia)                                               |
 | `terminos.html`              | Términos, condiciones y políticas de privacidad                                |
-| `creditos.html`              | Créditos del proyecto y del equipo de desarrollo                               |
 | `404.html`                   | Página de error                                                                |
 
 La mayoría de las páginas comparten el mismo encabezado y pie de página. Además tienen dos paneles laterales: uno de configuración (temas, accesibilidad y opciones) y otro de widgets (próximo feriado, efeméride del día, frase, datos curiosos, clima y hora, y vistas del sitio). Los paneles no aparecen en `terminos.html` ni en la página 404, que tiene diseño propio.
@@ -142,7 +143,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
 
-La última versión, 0.56-alpha, ajustó la estética de las subpáginas a la del Inicio añadiendo interactividad, agregó un nuevo modo estacional Patrio, un nuevo botón en el Quick Nav y eliminó el contenido obsoleto del aside de novedades.
+La última versión, 0.57-alpha, rediseñó el panel de personalización de Horarios y Calendario, mejoró la subpágina Nosotros, agregó la nueva Exámenes y Coloquios, hizo nuevas adiciones en los widgets y archivos json, mejoró footer, el Quick Nav y en Admin, y corrigió muchos estilos.
 
 ## Datos personales
 

@@ -82,9 +82,10 @@
     --bg-input: var(--blanco);
     --text-input: var(--azul1);
     --border-input: var(--lila1);
+    --bg-input-hover: var(--claro2);
     --border-input-focus: var(--celeste1);
     /* FOOOTER */
-    --bg-footer: linear-gradient(90deg, var(--celeste4) 0%, var(--celeste1) 100%);
+    --bg-footer: linear-gradient(90deg, var(--celeste3) 0%, var(--celeste1) 100%);
     --text-footer: var(--azul1);
     --text-footer-hover: var(--azul4);
     --text-copy: var(--gris1);
