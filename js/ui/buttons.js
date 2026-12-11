@@ -75,41 +75,7 @@ export function initButtons() {
             const isVisible = customizePanel.style.display === "grid";
             // Si está visible lo ocultamos, si está oculto lo mostramos como "flex"
             customizePanel.style.display = isVisible ? "none" : "grid";
-            buttonToggleCustomize.textContent = isVisible ? "Abrir panel de opciones" : "Cerrar panel";
-        });
-    }
-    // ==========================================
-    // BOTÓN DE RESTAURAR VALORES POR DEFECTO
-    // ==========================================
-    const buttonResetDefaults = document.getElementById("button-reset-defaults");
-    if (buttonResetDefaults) {
-        buttonResetDefaults.addEventListener("click", () => {
-            // 1. Resetear Tipografía
-            if (selectFont) {
-                selectFont.value = "Nunito";
-                container.style.fontFamily = "Nunito";
-            }
-            // 2. Resetear Ocultar Profesores
-            if (toggleTeachers) {
-                toggleTeachers.checked = false;
-                container.classList.remove("no-teachers");
-            }
-            // 3. Resetear Colores a sus valores por defecto
-            const defaultColors = {
-                "color-header": { cssVar: "--header-bg", defaultVal: "#0088ff", buttonId: "button-color-header" },
-                "color-time": { cssVar: "--time-bg", defaultVal: "#e2e8f0", buttonId: "button-color-time" },
-                "color-break": { cssVar: "--break-bg", defaultVal: "#cbd5e1", buttonId: "button-color-break" },
-                "color-subjects": { cssVar: "--subject-bg", defaultVal: "#ffffff", buttonId: "button-color-subjects" },
-                "color-grid": { cssVar: "--grid-bg", defaultVal: "#f1f5f9", buttonId: "button-color-grid" },
-            };
-            Object.keys(defaultColors).forEach((key) => {
-                const config = defaultColors[key];
-                const input = document.getElementById(key);
-                const button = document.getElementById(config.buttonId);
-                if (input) input.value = config.defaultVal;
-                if (button) button.style.backgroundColor = config.defaultVal;
-                container.style.setProperty(config.cssVar, config.defaultVal);
-            });
+            buttonToggleCustomize.textContent = isVisible ? "Abrir opciones" : "Cerrar opciones";
         });
     }
     // Botón de compartir sitio

@@ -5,12 +5,14 @@ let isOpen = false;
 let currentIndex = 0;
 
 export function initQuickNav() {
+    const cols = 4; // Coincide con grid-template-columns: repeat(4, auto) en quick-nav.css
     const overlay = document.getElementById("quick-nav-overlay");
     if (!overlay) return;
 
     const items = Array.from(overlay.querySelectorAll(".quick-nav-item"));
     if (!items.length) return;
 
+    const rows = Math.ceil(items.length / cols);
     const links = items.map((item) => item.querySelector("a"));
 
     // Marcar la página actual como punto de partida si existe en la lista
@@ -73,15 +75,35 @@ export function initQuickNav() {
             return;
         }
 
-        if (e.key === "Tab" || e.key === "ArrowDown" || e.key === "ArrowRight") {
+        if (e.key === "ArrowRight") {
             e.preventDefault();
             highlightItem(currentIndex + (e.shiftKey ? -1 : 1));
             return;
         }
 
-        if (e.key === "ArrowUp" || e.key === "ArrowLeft") {
+        if (e.key === "ArrowLeft") {
             e.preventDefault();
             highlightItem(currentIndex - 1);
+            return;
+        }
+
+        if (e.key === "ArrowDown") {
+            e.preventDefault();
+            const currentRow = Math.floor(currentIndex / cols);
+            const currentCol = currentIndex % cols;
+            const nextRow = (currentRow + 1) % rows;
+            const nextIndex = Math.min(nextRow * cols + currentCol, items.length - 1);
+            highlightItem(nextIndex);
+            return;
+        }
+
+        if (e.key === "ArrowUp") {
+            e.preventDefault();
+            const currentRow = Math.floor(currentIndex / cols);
+            const currentCol = currentIndex % cols;
+            const prevRow = (currentRow - 1 + rows) % rows;
+            const prevIndex = Math.min(prevRow * cols + currentCol, items.length - 1);
+            highlightItem(prevIndex);
             return;
         }
 

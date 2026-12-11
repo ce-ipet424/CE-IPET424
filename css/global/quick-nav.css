@@ -18,7 +18,7 @@
     display: none;
 }
 .quick-nav-card {
-    max-width: 60% !important;
+    max-width: 50% !important;
 }
 .quick-nav-hint {
     margin: 0 0 var(--space-xs) 0;
@@ -28,8 +28,8 @@
 }
 .quick-nav-grid {
     display: grid;
-    grid-template-rows: repeat(2, auto);
-    grid-template-columns: repeat(5, auto);
+    grid-template-rows: repeat(3, auto);
+    grid-template-columns: repeat(4, auto);
     gap: var(--space-sm);
     list-style: none;
 }
@@ -57,6 +57,6 @@
 }
 .quick-nav-item:hover,
 .quick-nav-item.is-active {
-    transform: scale(0.95);
+    transform: scale(0.85);
     background: var(--bg-widget-hover);
 }

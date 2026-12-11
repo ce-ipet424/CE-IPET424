@@ -45,8 +45,25 @@
         "title": "Trámites",
         "type": "Página",
         "url": "tramites.html",
-        "description": "Guías, planillas y gestiones escolares.",
-        "keywords": ["tramites", "gestiones", "planillas", "fichas", "inscripcion"]
+        "description": "Guías, planillas, PDFs y gestiones escolares.",
+        "keywords": ["tramites", "gestiones", "planillas", "fichas", "inscripcion", "pdf", "descargas"]
+    },
+    {
+        "title": "Exámenes y Coloquios",
+        "type": "Página",
+        "url": "examenes-coloquios.html",
+        "description": "Materias, docentes, tribunales, fechas y requisitos para exámenes y coloquios.",
+        "keywords": [
+            "examenes",
+            "coloquios",
+            "mesas",
+            "materias",
+            "profes",
+            "profesores",
+            "docentes",
+            "fechas",
+            "previas"
+        ]
     },
     {
         "title": "Recursos Útiles",
@@ -95,32 +112,32 @@
         "type": "PDF / Institucional",
         "url": "assets/docs/school/aec.pdf",
         "isPdf": true,
-        "description": "Reglas de convivencia institucional.",
-        "keywords": ["aec", "convivencia", "acuerdos", "reglas", "normas", "pdf"]
+        "description": "Reglas de convivencia institucional (disponible en Trámites).",
+        "keywords": ["aec", "convivencia", "acuerdos", "reglas", "normas", "pdf", "tramites"]
     },
     {
         "title": "Anexo AEC",
         "type": "PDF / Institucional",
         "url": "assets/docs/school/aec-anexo.pdf",
         "isPdf": true,
-        "description": "Anexo de los acuerdos escolares de convivencia.",
-        "keywords": ["aec", "anexo", "convivencia", "reglamento", "pdf"]
+        "description": "Anexo de los acuerdos escolares de convivencia (disponible en Trámites).",
+        "keywords": ["aec", "anexo", "convivencia", "reglamento", "pdf", "tramites"]
     },
     {
         "title": "Autorización de Uso de Imagen, Voz y Video",
         "type": "PDF / Trámite",
         "url": "assets/docs/school/autorizacion-imagen-voz.pdf",
         "isPdf": true,
-        "description": "Permiso firmado por tutor/a para salidas y eventos.",
-        "keywords": ["autorizacion", "imagen", "voz", "video", "permiso", "tutor", "pdf"]
+        "description": "Permiso firmado por tutor/a para salidas y eventos (disponible en Trámites).",
+        "keywords": ["autorizacion", "imagen", "voz", "video", "permiso", "tutor", "pdf", "tramites"]
     },
     {
         "title": "Ficha Médica (C.U.S.)",
         "type": "PDF / Trámite",
         "url": "assets/docs/school/cus.pdf",
         "isPdf": true,
-        "description": "Certificado Único de Salud obligatorio para educación física.",
-        "keywords": ["cus", "ficha", "medica", "salud", "certificado", "educacion fisica", "pdf"]
+        "description": "Certificado Único de Salud obligatorio para educación física (disponible en Trámites).",
+        "keywords": ["cus", "ficha", "medica", "salud", "certificado", "educacion fisica", "pdf", "tramites"]
     },
     {
         "title": "Estatuto del Centro de Estudiantes",
@@ -135,8 +152,8 @@
         "type": "PDF / Trámite",
         "url": "assets/docs/school/ficha-datos-familiares.pdf",
         "isPdf": true,
-        "description": "Formulario de datos familiares y de contacto del estudiante.",
-        "keywords": ["ficha", "datos", "familiares", "contacto", "formulario", "pdf"]
+        "description": "Formulario de datos familiares y de contacto del estudiante (disponible en Trámites).",
+        "keywords": ["ficha", "datos", "familiares", "contacto", "formulario", "pdf", "tramites"]
     },
     {
         "title": "Importancia del Uso del Uniforme Escolar",
@@ -147,20 +164,20 @@
         "keywords": ["uniforme", "escolar", "ropa", "normativa", "resolucion", "pdf"]
     },
     {
-        "title": "ISA",
-        "type": "PDF / Institucional",
+        "title": "Informe de Salud Anual (I.S.A.)",
+        "type": "PDF / Trámite",
         "url": "assets/docs/school/isa.pdf",
         "isPdf": true,
-        "description": "Documento institucional ISA.",
-        "keywords": ["isa", "documento", "institucional", "pdf"]
+        "description": "Planilla completada por las familias sobre salud del alumno (disponible en Trámites).",
+        "keywords": ["isa", "salud", "anual", "documento", "institucional", "pdf", "tramites"]
     },
     {
         "title": "Solicitud de Matrícula",
         "type": "PDF / Trámite",
         "url": "assets/docs/school/solicitud-matricula.pdf",
         "isPdf": true,
-        "description": "Formulario de solicitud de matrícula escolar.",
-        "keywords": ["solicitud", "matricula", "inscripcion", "ingreso", "pdf"]
+        "description": "Formulario de solicitud de matrícula escolar (disponible en Trámites).",
+        "keywords": ["solicitud", "matricula", "inscripcion", "ingreso", "pdf", "tramites"]
     },
     {
         "title": "Términos y Condiciones",

@@ -106,6 +106,9 @@ export function initTheme() {
         if (themeKey === "pink") {
             return "-pink";
         }
+        if (themeKey === "holidays") {
+            return "-holidays";
+        }
         if (themeKey === "arg") {
             // Elige aleatoriamente entre arg1 y arg2 cada vez que se aplica el tema
             return Math.random() < 0.5 ? "-arg1" : "-arg2";

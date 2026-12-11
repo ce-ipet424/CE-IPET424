@@ -140,10 +140,12 @@ export async function initDailyQuoteWidget() {
 ========================================== */
 let factsList = [];
 let lastIndex = -1;
+let copyTimeoutId = null;
 /* Carga el archivo JSON con los datos curiosos */
 export async function initFactsWidget() {
     const factText = document.getElementById("fact-text");
     const rerollButton = document.getElementById("button-reroll-fact");
+    const copyButton = document.getElementById("button-copy-fact");
     if (!factText || !rerollButton) return;
     try {
         const response = await fetch("data/facts.json");
@@ -162,12 +164,44 @@ export async function initFactsWidget() {
         console.error("Error al inicializar el widget de datos:", error);
         factText.textContent = "No se pudieron cargar los datos curiosos.";
     }
+    // Evento para copiar el dato actual
+    if (copyButton) {
+        copyButton.addEventListener("click", async () => {
+            const textToCopy = (factText.textContent || "").trim();
+            if (!textToCopy || textToCopy === "Cargando dato curioso...") return;
+            try {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    await navigator.clipboard.writeText(textToCopy);
+                } else {
+                    const tempArea = document.createElement("textarea");
+                    tempArea.value = textToCopy;
+                    tempArea.setAttribute("readonly", "");
+                    tempArea.style.position = "fixed";
+                    tempArea.style.opacity = "0";
+                    document.body.appendChild(tempArea);
+                    tempArea.select();
+                    document.execCommand("copy");
+                    document.body.removeChild(tempArea);
+                }
+                const originalText = copyButton.dataset.originalText || copyButton.textContent.trim();
+                copyButton.dataset.originalText = originalText;
+                copyButton.textContent = "¡Copiado!";
+                if (copyTimeoutId) clearTimeout(copyTimeoutId);
+                copyTimeoutId = setTimeout(() => {
+                    copyButton.textContent = originalText;
+                }, 1800);
+            } catch (error) {
+                console.warn("No se pudo copiar el dato:", error);
+            }
+        });
+    }
 }
 
 /* Selecciona y muestra un dato aleatorio garantizando que no sea el mismo que el anterior */
 function displayRandomFact() {
     const factText = document.getElementById("fact-text");
     if (!factText || factsList.length === 0) return;
+
     let newIndex;
     // Si hay más de 1 dato, evitamos repetir el dato actual de forma consecutiva
     if (factsList.length > 1) {
@@ -178,10 +212,18 @@ function displayRandomFact() {
         newIndex = 0;
     }
     lastIndex = newIndex;
+    const currentFact = factsList[newIndex];
+    const categoryLabel =
+        typeof currentFact === "string" ? "Dato" : currentFact.categoria || currentFact.category || "Dato";
+    const factContent = typeof currentFact === "string" ? currentFact : currentFact.dato || currentFact.fact || "";
+    const factBadge = document.getElementById("fact-badge");
+    if (factBadge) {
+        factBadge.textContent = categoryLabel;
+    }
     // Pequeña animación de transición al cambiar el texto
     factText.classList.add("fade-out");
     setTimeout(() => {
-        factText.textContent = factsList[newIndex];
+        factText.textContent = factContent;
         factText.classList.remove("fade-out");
     }, 150);
 }

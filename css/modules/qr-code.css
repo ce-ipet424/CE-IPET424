@@ -52,8 +52,3 @@
     width: 100%;
     gap: var(--space-md);
 }
-.two-inputs {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    gap: var(--space-xs);
-}

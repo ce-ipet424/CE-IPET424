@@ -10,6 +10,7 @@
     color: var(--text-input);
     caret-color: var(--text-input);
     cursor: var(--text);
+    transition: var(--transition-button);
 }
 .input:focus {
     border-color: var(--border-input-focus);
@@ -26,6 +27,7 @@
     caret-color: var(--text-input);
     cursor: var(--text);
     resize: vertical;
+    transition: var(--transition-button);
 }
 .textarea:focus {
     border-color: var(--border-input-focus);
@@ -42,6 +44,10 @@
     color: var(--text-input);
     font-family: inherit;
     cursor: var(--pointer);
+    transition: var(--transition-button);
+}
+.select:hover {
+    background-color: var(--bg-input-hover);
 }
 /* .select,
 .select::picker(select) {

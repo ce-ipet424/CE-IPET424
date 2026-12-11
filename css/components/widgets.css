@@ -10,7 +10,6 @@
     background-color: var(--bg-widget);
     color: var(--text-widget);
     text-align: center;
-    text-transform: capitalize;
     transition: var(--transition-fast);
     user-select: none;
 }
@@ -75,6 +74,25 @@
     flex-direction: column;
     align-items: center;
     gap: var(--space-xs);
+}
+
+/* ==========================================
+    WIDGET DE DATO CURIOSO
+========================================== */
+
+.fact-actions {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+.fact-badge {
+    align-self: center;
+    padding: 0.2rem 0.6rem;
+    border-radius: var(--radius-xs);
+    background-color: var(--celeste2);
+    color: var(--blanco);
+    font-weight: bold;
+    font-size: var(--fs-2xs);
+    text-transform: uppercase;
 }
 
 /* ==========================================

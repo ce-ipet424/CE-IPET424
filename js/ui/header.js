@@ -3,6 +3,8 @@
 ========================================== */
 // Variable global en el archivo para guardar el índice una vez descargado
 let searchIndexCache = null;
+const ADMIN_PASSKEY = "CE2027";
+const ADMIN_URL = "admin/index.html";
 
 export function initHeader() {
     const modal = document.getElementById("header-modal");
@@ -18,6 +20,7 @@ export function initHeader() {
         "header-button-info": { title: "Información", contentId: "content-info" },
         "header-button-settings": { title: "Opciones de Interfaz", contentId: "content-settings" },
         "header-button-share": { title: "Compartir Sitio", contentId: "content-share" },
+        "header-button-admin": { title: "Acceso a Administración", contentId: "content-admin" },
     };
     let activeContentNode = null;
     let activeSourceContainer = null;
@@ -47,6 +50,10 @@ export function initHeader() {
         if (key === "header-button-share") {
             initSiteShareQr();
         }
+        // Si abrió "Admin"
+        if (key === "header-button-admin") {
+            initAdminAccessModal();
+        }
     };
     const closeModal = () => {
         if (activeSourceContainer && modalBody.hasChildNodes()) {
@@ -60,7 +67,12 @@ export function initHeader() {
     Object.keys(modalMap).forEach((id) => {
         const button = document.getElementById(id);
         if (button) {
-            button.addEventListener("click", () => openModal(id));
+            button.addEventListener("click", (e) => {
+                if (id === "header-button-admin") {
+                    e.preventDefault();
+                }
+                openModal(id);
+            });
         }
     });
     if (closebutton) closebutton.addEventListener("click", closeModal);
@@ -198,16 +210,16 @@ function initSiteShareQr() {
             data: currentUrl,
             image: CE_LOGO_PATH,
             dotsOptions: {
-                color: "#0088ff",
+                color: "#014cc7",
                 type: "rounded",
             },
             cornersSquareOptions: {
-                color: "#0088ff",
-                type: "extra-rounded",
+                color: "#014cc7",
+                type: "rounded",
             },
             cornersDotOptions: {
-                color: "#0088ff",
-                type: "dot",
+                color: "#014cc7",
+                type: "rounded",
             },
             backgroundOptions: {
                 color: "#ffffff",
@@ -232,4 +244,28 @@ function initSiteShareQr() {
             siteQrInstance.update(presetOptions);
         }
     });
+}
+
+function initAdminAccessModal(onClose) {
+    const form = document.getElementById("form-admin-access");
+    const input = document.getElementById("input-admin-password");
+    const errorMsg = document.getElementById("admin-error-msg");
+    if (!form || !input) return;
+
+    if (errorMsg) errorMsg.hidden = true;
+    input.value = "";
+    setTimeout(() => input.focus(), 100);
+
+    form.onsubmit = (e) => {
+        e.preventDefault();
+        if (input.value.trim() === ADMIN_PASSKEY) {
+            if (typeof onClose === "function") {
+                onClose();
+            }
+            window.location.href = ADMIN_URL;
+        } else {
+            if (errorMsg) errorMsg.hidden = false;
+            input.select();
+        }
+    };
 }

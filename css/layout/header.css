@@ -94,7 +94,7 @@
 
 /* ==========================================
     4. BARRA DE PROGRESO DE LECTURA
-========================================== */
+========================================== 
 .header-progress-bar-container {
     position: absolute;
     bottom: 0;
@@ -111,7 +111,7 @@
     height: 100%;
     background-color: var(--progress-bar);
     transition: var(--transition-ultra-fast);
-}
+}*/
 
 /* ==========================================
     5. DISEÑO ESCRITORIO (>= 1024px)
@@ -259,7 +259,7 @@
 
     /* ==========================================
     ÍCONOS DE ENLACES EN DROPDOWNS DEL HEADER
-========================================== */
+    ========================================== */
     .header-dropdown-content .header-nav-link {
         display: flex;
         align-items: center;
@@ -303,6 +303,14 @@
         mask-image: url("../../assets/img/icons/header/nav-tramites.svg");
     }
 
+    .header-dropdown-content .header-nav-link[href="examenes-coloquios.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-examenes-coloquios.svg");
+    }
+
+    .header-dropdown-content .header-nav-link[href="horarios.html"]::before {
+        mask-image: url("../../assets/img/icons/header/nav-horarios.svg");
+    }
+
     /* --- NOSOTROS --- */
     .header-dropdown-content .header-nav-link[href="nosotros.html"]::before {
         mask-image: url("../../assets/img/icons/header/nav-nosotros.svg");
@@ -335,10 +343,6 @@
     }
 
     /* --- UTILIDADES --- */
-    .header-dropdown-content .header-nav-link[href="horarios.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-horarios.svg");
-    }
-
     .header-dropdown-content .header-nav-link[href="calendario.html"]::before {
         mask-image: url("../../assets/img/icons/header/nav-calendario.svg");
     }
@@ -453,12 +457,12 @@
             transition-duration: 0.1s;
         }
     }
-
+    /*
     .header-progress-bar-container {
         left: 19.2%;
         width: 62.3%;
         margin: 0;
-    }
+    }*/
 }
 
 /* ==========================================
@@ -769,9 +773,9 @@
     width: 100%;
     margin: 0 auto;
     padding: var(--space-sm);
-    border: 2px solid var(--border-input);
+    border: 2px solid var(--border-button);
     border-radius: var(--radius-md);
-    background: var(--bg-input);
+    background: var(--bg-button);
     text-align: center;
 }
 
@@ -789,6 +793,37 @@
     outline: none;
     background: rgba(128, 128, 128, 0.35);
     cursor: pointer;
+}
+
+.font-size-control {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 13rem;
+    margin: 0 auto;
+    padding: var(--space-sm);
+    border: 2px solid var(--border-button);
+    border-radius: var(--radius-md);
+    background: var(--bg-button);
+    text-align: center;
+}
+.font-size-label {
+    display: block;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-weight: bold;
+    text-transform: none;
+}
+.font-size-buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+}
+.font-size-value {
+    min-width: 3rem;
+    font-weight: bold;
+    user-select: none;
 }
 
 /* --- Chrome, Edge, Safari --- 
@@ -855,3 +890,35 @@ body.code-mode .sound-volume-slider::-moz-range-thumb {
     border-radius: 0;
 }
 */
+
+/* ==========================================
+    ACCESO A ADMINISTRACIÓN (MODAL HEADER)
+========================================== */
+.admin-access-form {
+    display: flex;
+    flex-direction: column;
+    margin-top: var(--space-sm);
+    gap: var(--space-sm);
+}
+.admin-access-label {
+    margin-left: var(--space-xs);
+    font-weight: bold;
+}
+
+.admin-access-description {
+    margin: 0;
+    font-size: var(--fs-sm);
+    opacity: 0.9;
+}
+
+.admin-error-msg {
+    margin: 0;
+    color: var(--naranja);
+    font-size: var(--fs-sm);
+}
+
+.button-confirm-admin {
+    align-self: flex-end;
+    margin-top: 0.25rem;
+    cursor: var(--pointer);
+}

@@ -38,6 +38,8 @@
                 <div class="header-dropdown-content" data-random-gradient>
                     <a class="header-nav-link" href="escuela.html">Nuestra Escuela</a>
                     <a class="header-nav-link" href="tramites.html">Trámites y Descargas</a>
+                    <a class="header-nav-link" href="examenes-coloquios.html">Exámenes y Coloquios</a>
+                    <a class="header-nav-link" href="horarios.html">Horarios Escolares</a>
                 </div>
             </div>
             <div class="header-dropdown">
@@ -59,7 +61,6 @@
             <div class="header-dropdown">
                 <button class="header-nav-button">UTILIDADES <span class="arrow">▾</span></button>
                 <div class="header-dropdown-content" data-random-gradient>
-                    <a class="header-nav-link" href="horarios.html">Horarios Escolares</a>
                     <a class="header-nav-link" href="calendario.html">Calendario Anual</a>
                     <a class="header-nav-link" href="generador-qr.html">Generador de Código QR</a>
                     <a class="header-nav-link" href="editor-texto.html">Herramientas de Texto</a>
@@ -95,14 +96,20 @@
             <button class="header-icon-button" id="header-button-share" title="Compartir">
                 <img src="assets/img/icons/header/button-share.svg" />
             </button>
-            <a class="header-icon-button" id="header-button-admin" href="../admin/index.html" title="Administración">
-                <img src="assets/img/icons/header/button-admin.svg" />
-            </a>
+            <button
+                type="button"
+                class="header-icon-button"
+                id="header-button-admin"
+                title="Administración"
+                aria-label="Administración"
+            >
+                <img src="assets/img/icons/header/button-admin.svg" alt="Administración" />
+            </button>
         </div>
     </div>
-    <div id="header-progress-bar-container" class="header-progress-bar-container">
+    <!-- <div id="header-progress-bar-container" class="header-progress-bar-container">
         <div id="header-progress-bar" class="header-progress-bar"></div>
-    </div>
+    </div> -->
 </header>
 
 <!-- Modal global del header -->
@@ -232,7 +239,7 @@
         Modo daltónico
     </button>
     <button id="button-dyslexic" class="button config-button button-dyslexic">Modo dislexia: sí</button>
-    <div class="font-size-control-container">
+    <div class="font-size-control">
         <h4 class="font-size-label">Tamaño de texto</h4>
         <div class="font-size-buttons-group">
             <button id="button-font-decrease" class="button button-small" aria-label="Achicar tamaño de texto">
@@ -336,4 +343,21 @@
         <div id="site-qr-container" class="site-qr-container"></div>
         <p id="site-qr-url" class="site-qr-url"></p>
     </div>
+</div>
+
+<div id="content-admin" class="modal-source-content" style="display: none">
+    <form id="form-admin-access" class="admin-access-form">
+        <p class="admin-access-description">Ingresá la clave de acceso para continuar al panel de administración.</p>
+        <label for="input-admin-password" class="admin-access-label">Clave</label>
+        <input
+            type="password"
+            id="input-admin-password"
+            class="input admin-password-input"
+            placeholder="Ingresá la clave..."
+            autocomplete="current-password"
+            required
+        />
+        <p id="admin-error-msg" class="admin-error-msg" role="alert" hidden>Clave incorrecta. Intentá de nuevo.</p>
+        <button type="submit" id="button-submit-admin" class="button button-confirm-admin">Ingresar</button>
+    </form>
 </div>

@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="es">
+    <head>
+        <!-- ETIQUETAS META -->
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <meta name="robots" content="noindex, nofollow" />
+        <meta
+            name="description"
+            content="Información sobre exámenes y coloquios del IPET N° 424: materias, docentes, tribunales, fechas, horarios y requisitos."
+        />
+        <meta name="theme-color" id="theme-color" content="#0088FF" />
+        <!-- TITULO DE LA PESTAÑA Y FAVICON -->
+        <title>Exámenes y Coloquios | Centro de Estudiantes IPET N° 424</title>
+        <link rel="icon" id="favicon" type="image/png" href="assets/img/favicons/light.png" sizes="any" />
+        <!-- CSS Y JAVASCRIPT -->
+        <link rel="stylesheet" href="css/styles.css" />
+        <script type="module" src="js/main.js"></script>
+    </head>
+
+    <body>
+        <!-- PANTALLA DE CARGA -->
+        <div id="loader-screen" class="loader-screen">
+            <div id="loader-content" class="loader-content">
+                <div id="loader-spinner" class="loader-spinner"></div>
+                <h2 id="loader-title">Exámenes y Coloquios</h2>
+                <div id="loader-subtext"><p>Cargando...</p></div>
+            </div>
+        </div>
+        <!-- HEADER: TÍTULO, NAVEGACIÓN Y OPCIONES -->
+        <div id="header-container" class="header-container"></div>
+        <!-- BARRA DE NAVEGACIÓN POR SUBPÁGINA -->
+        <nav id="nav-card" class="nav-card" data-random-gradient>
+            <button id="nav-button-menu" class="button nav-button-menu" aria-label="Abrir menú">☰</button>
+            <ul id="nav-menu" class="nav-menu">
+                <li>
+                    <a class="nav-menu-link" href="#cronograma">Cronograma</a>
+                </li>
+                <li>
+                    <a class="nav-menu-link" href="#materias-profes">Materias y Profes</a>
+                </li>
+                <li>
+                    <a class="nav-menu-link" href="#requisitos">Requisitos</a>
+                </li>
+                <li>
+                    <a class="nav-menu-link" href="#consultas">Consultas</a>
+                </li>
+            </ul>
+        </nav>
+        <!-- PANEL LATERAL DE NOVEDADES -->
+        <div id="aside-news-container" class="aside-news-container"></div>
+        <!-- PANEL LATERAL DE WIDGETS -->
+        <div id="aside-widgets-container" class="aside-widgets-container"></div>
+        <!-- CONTENEDOR PRINCIPAL -->
+        <main id="main-content" class="main-content sp-main">
+            <!-- SECCIÓN: INICIO / PORTADA -->
+            <section id="inicio" class="section-card hero-section sp-hero-card">
+                <span class="sp-corner-badge">📝 Mesas y Evaluaciones</span>
+                <div class="sp-hero-split">
+                    <div>
+                        <span class="sp-inline-pill">IPET N° 424 · Villa Dolores</span>
+                        <h2 class="sp-hero-title">Exámenes y Coloquios</h2>
+                        <p class="text paragraph">
+                            Consultá fechas, materias, docentes y comisiones evaluadoras para exámenes complementarios,
+                            previos y coloquios del IPET N° 424.
+                        </p>
+                    </div>
+                    <img
+                        src="assets/img/mascot/normal.svg"
+                        alt="Mascota en Exámenes y Coloquios"
+                        class="sp-mascot-float"
+                    />
+                </div>
+            </section>
+
+            <!-- SECCIÓN: CRONOGRAMA E INSTANCIAS -->
+            <section id="cronograma" class="section-card sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Fechas</span>
+                <h2>Cronograma de Instancias</h2>
+                <p class="text paragraph">
+                    Verificá los períodos vigentes y confirmá siempre en preceptoría o secretaría ante cualquier cambio
+                    de aula o horario.
+                </p>
+                <div class="grid-cards">
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Evaluación Integradora</span>
+                        <h3>Coloquios</h3>
+                        <p class="text paragraph">
+                            Instancia de defensa o integración de contenidos para espacios curriculares definidos por el
+                            equipo docente.
+                        </p>
+                    </article>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Turnos</span>
+                        <h3>Exámenes</h3>
+                        <p class="text paragraph">
+                            Mesas de materias previas, libres o complementarias ante tribunal evaluador.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SECCIÓN: MATERIAS, PROFES Y FECHAS -->
+            <section id="materias-profes" class="section-card sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Listado</span>
+                <h2>Materias, Docentes y Fechas</h2>
+                <p class="text paragraph">
+                    Filtrá por tipo de instancia o especialidad para ubicar rápidamente la materia, el profesor/a a
+                    cargo y el día asignado.
+                </p>
+
+                <!-- Controles de filtro -->
+                <div
+                    id="exam-filters"
+                    style="display: flex; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem; align-items: center"
+                >
+                    <label for="filter-type" class="text">
+                        <strong>Instancia:</strong>
+                        <select id="filter-type" class="input" style="margin-left: 0.35rem">
+                            <option value="todos">Todos</option>
+                            <option value="examen">Examen</option>
+                            <option value="coloquio">Coloquio</option>
+                        </select>
+                    </label>
+                    <label for="filter-specialty" class="text">
+                        <strong>Especialidad / Ciclo:</strong>
+                        <select id="filter-specialty" class="input" style="margin-left: 0.35rem">
+                            <option value="todas">Todas</option>
+                            <option value="Informática">Informática</option>
+                            <option value="Programación">Programación</option>
+                            <option value="Ciclo Básico">Ciclo Básico</option>
+                        </select>
+                    </label>
+                    <input
+                        type="search"
+                        id="filter-search"
+                        class="input"
+                        placeholder="Buscar materia o docente..."
+                        aria-label="Buscar materia o docente"
+                        style="min-width: 14rem; flex: 1"
+                    />
+                </div>
+
+                <!-- Tabla de materias, profes y fechas -->
+                <div style="width: 100%; overflow-x: auto">
+                    <table
+                        id="exams-table"
+                        style="width: 100%; border-collapse: collapse; text-align: left; font-size: 0.95rem"
+                    >
+                        <thead>
+                            <tr>
+                                <th style="padding: 0.65rem; border-bottom: 2px solid currentColor">Fecha y Hora</th>
+                                <th style="padding: 0.65rem; border-bottom: 2px solid currentColor">Materia</th>
+                                <th style="padding: 0.65rem; border-bottom: 2px solid currentColor">
+                                    Especialidad / Curso
+                                </th>
+                                <th style="padding: 0.65rem; border-bottom: 2px solid currentColor">Instancia</th>
+                                <th style="padding: 0.65rem; border-bottom: 2px solid currentColor">
+                                    Docente / Tribunal
+                                </th>
+                                <th style="padding: 0.65rem; border-bottom: 2px solid currentColor">Aula / Espacio</th>
+                            </tr>
+                        </thead>
+                        <tbody id="exams-table-body">
+                            <!-- Completar o cargar desde JSON con las mesas reales -->
+                            <tr data-type="examen" data-specialty="Informática">
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    A confirmar · 08:00 hs
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    <strong>Programación / Bases de Datos</strong>
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Informática
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">Examen</td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Docente a designar
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Laboratorio / Aula
+                                </td>
+                            </tr>
+                            <tr data-type="coloquio" data-specialty="Programación">
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    A confirmar · 10:00 hs
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    <strong>Sistemas y Taller</strong>
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Programación
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">Coloquio</td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Docente a designar
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Taller / Aula
+                                </td>
+                            </tr>
+                            <tr data-type="examen" data-specialty="Ciclo Básico">
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    A confirmar · 13:30 hs
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    <strong>Matemática</strong>
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Ciclo Básico
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">Examen</td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Docente a designar
+                                </td>
+                                <td style="padding: 0.65rem; border-bottom: 1px solid rgba(0, 0, 0, 0.12)">
+                                    Aula a confirmar
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- SECCIÓN: REQUISITOS Y RECOMENDACIONES -->
+            <section id="requisitos" class="section-card sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Guía</span>
+                <h2>Qué llevar y tener en cuenta</h2>
+                <div class="grid-cards">
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Identificación</span>
+                        <h3>Documentación</h3>
+                        <p class="text paragraph">
+                            Presentate con DNI y libreta o constancia correspondiente, llegando al menos 15 minutos
+                            antes del horario fijado.
+                        </p>
+                    </article>
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">Preparación</span>
+                        <h3>Carpetas y Contenidos</h3>
+                        <p class="text paragraph">
+                            Revisá el programa de la materia, trabajos prácticos pendientes y materiales permitidos por
+                            el docente de cada espacio.
+                        </p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SECCIÓN: CONSULTAS -->
+            <section id="consultas" class="section-card sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Ayuda</span>
+                <h2>Consultas y Trámites Relacionados</h2>
+                <p class="text paragraph">
+                    Si tenés dudas sobre inscripciones a mesas, materias adeudadas o fechas, acercate a preceptoría o
+                    revisá los trámites y canales de contacto del Centro de Estudiantes.
+                </p>
+                <div class="sp-action-row" style="display: flex; flex-wrap: wrap; gap: 0.75rem">
+                    <a href="tramites.html" class="button download-button">Ver Trámites y PDFs</a>
+                    <a href="contacto.html" class="button download-button">Ir a Contacto</a>
+                </div>
+            </section>
+        </main>
+        <!-- PIE DE PÁGINA -->
+        <div id="footer-container" class="footer-container"></div>
+        <!-- BOTÓN DE VOLVER ARRIBA -->
+        <button class="button-round button-scroll-top" id="button-scroll-top" aria-label="Volver arriba">↑</button>
+        <!-- VENTANA MODAL DE ACEPTAR TÉRMINOS -->
+        <div id="modal-terms-container" class="modal-terms-container"></div>
+        <!-- VENTANA MODAL "EN DESARROLLO" -->
+        <div id="modal-in-dev-container" class="modal-in-dev-container"></div>
+        <!-- VENTANA MODAL DE NOVEDADES -->
+        <div id="modal-whats-new-container" class="modal-whats-new-container"></div>
+        <!-- PANEL DE NAVEGACIÓN RÁPIDA -->
+        <div id="modal-quick-nav-container" class="modal-quick-nav-container"></div>
+        <!-- MODAL DE LECTOR DE PDF -->
+        <div id="modal-pdf-reader-container" class="modal-pdf-reader-container"></div>
+
+        <!-- FILTRO EN TABLA DE EXÁMENES Y COLOQUIOS -->
+        <script type="module">
+            const typeSelect = document.getElementById("filter-type");
+            const specialtySelect = document.getElementById("filter-specialty");
+            const searchInput = document.getElementById("filter-search");
+            const rows = Array.from(document.querySelectorAll("#exams-table-body tr"));
+
+            function applyFilters() {
+                const selectedType = typeSelect?.value || "todos";
+                const selectedSpecialty = specialtySelect?.value || "todas";
+                const query = (searchInput?.value || "").trim().toLowerCase();
+
+                rows.forEach((row) => {
+                    const rowType = row.dataset.type || "";
+                    const rowSpecialty = row.dataset.specialty || "";
+                    const rowText = row.textContent.toLowerCase();
+
+                    const matchesType = selectedType === "todos" || rowType === selectedType;
+                    const matchesSpecialty = selectedSpecialty === "todas" || rowSpecialty === selectedSpecialty;
+                    const matchesQuery = !query || rowText.includes(query);
+
+                    row.style.display = matchesType && matchesSpecialty && matchesQuery ? "" : "none";
+                });
+            }
+
+            typeSelect?.addEventListener("change", applyFilters);
+            specialtySelect?.addEventListener("change", applyFilters);
+            searchInput?.addEventListener("input", applyFilters);
+        </script>
+    </body>
+</html>

@@ -25,9 +25,9 @@
 }
 .controls-top-row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(4, auto);
     width: 100%;
-    gap: var(--space-md);
+    gap: var(--space-sm);
 }
 .controls-qr {
     display: flex !important;
@@ -35,11 +35,11 @@
 }
 .customize-panel {
     display: none;
-    grid-template-rows: 1fr 1fr;
+    grid-template-rows: repeat (2, auto);
     grid-template-columns: 1fr 2fr 1fr;
     margin-top: var(--space-sm);
     padding-top: var(--space-base);
-    gap: var(--space-md);
+    gap: var(--space-sm);
     border-top: 1px solid rgba(0, 0, 0, 0.1);
 }
 
@@ -49,6 +49,12 @@
 }
 .control-group input[type="number"] {
     text-align: center;
+}
+
+.two-inputs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xs);
 }
 
 /* ==========================================
@@ -121,11 +127,11 @@
     border: 1px solid rgba(0, 0, 0, 0.15);
     border-radius: var(--radius-xs);
     font-size: var(--fs-xs);
-    cursor: var(--pointer);
     transition: transform 0.1s ease;
 }
 .color-swatch:hover {
     transform: scale(1.2);
+    cursor: var(--pointer);
 }
 .custom-swatch {
     background: #f1f5f9;
@@ -139,6 +145,24 @@
     height: 2.5rem;
     margin-right: var(--space-xs);
     accent-color: var(--celeste2);
+    vertical-align: middle;
+    cursor: var(--pointer);
+}
+
+.highlight-checks-group {
+    display: flex;
+    width: 100%;
+    margin: 0 auto;
+    padding: var(--space-sm);
+    gap: var(--space-sm);
+    border: 2px solid var(--border-button);
+    border-radius: var(--radius-md);
+    background: var(--bg-button);
+    text-align: center;
+}
+.highlight-checkbox {
+    width: 1.2rem;
+    height: 1.2rem;
     vertical-align: middle;
     cursor: var(--pointer);
 }

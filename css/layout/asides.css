@@ -116,29 +116,6 @@
     .aside-widgets-button-toggle {
         left: 1%;
     }
-    .font-size-control-container {
-        width: 100%;
-        margin: 1rem 0;
-        text-align: center;
-    }
-    .font-size-label {
-        display: block;
-        margin-top: 0;
-        margin-bottom: var(--space-xs);
-        font-weight: bold;
-        text-transform: none;
-    }
-    .font-size-buttons-group {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: var(--space-xs);
-    }
-    .font-size-value {
-        min-width: 3rem;
-        font-weight: bold;
-        user-select: none;
-    }
 }
 
 .button-reroll-fact {

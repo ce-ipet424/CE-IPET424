@@ -1,9 +1,204 @@
 {
     "items": [
-        "El IPET N° 424 fue fundado originalmente como una escuela técnica enfocada en...?",
-        "El primer lenguaje de programación del mundo fue creado por Ada Lovelace en 1843?",
-        "El sol representa el 99.86% de toda la masa del sistema solar?",
-        "Las abejas pueden reconocer rostros humanos?",
-        "El código QR fue inventado en 1994 por una filial de Toyota para rastrear repuestos de autos?"
+        {
+            "category": "Historia",
+            "fact": "En 1843, Ada Lovelace escribió el primer algoritmo pensado para ser ejecutado por una máquina, mucho antes de que existieran las computadoras modernas."
+        },
+        {
+            "category": "Historia",
+            "fact": "El primer 'bug' informático famoso fue literalmente un insecto: en 1947 encontraron una polilla atrapada en un relé de la computadora Harvard Mark II."
+        },
+        {
+            "category": "Redes",
+            "fact": "El primer mensaje enviado por ARPANET, el abuelo de Internet, ocurrió en 1969 e intentó escribir 'LOGIN', pero el sistema se cayó tras enviar solo 'LO'."
+        },
+        {
+            "category": "Cultura Tech",
+            "fact": "El código QR fue creado en 1994 por una filial de Toyota para rastrear piezas de autos en fábricas, mucho antes de usarse en menús, pagos o entradas."
+        },
+        {
+            "category": "Datos",
+            "fact": "Cada minuto se suben y comparten millones de fotos, videos, mensajes y búsquedas en todo el mundo; la mayor parte de los datos de la historia se generaron en los últimos años."
+        },
+        {
+            "category": "Programación",
+            "fact": "Python no se llama así por la serpiente, sino por el grupo de comedia británico 'Monty Python', ya que su creador buscaba un nombre corto, divertido y poco convencional."
+        },
+        {
+            "category": "Hardware",
+            "fact": "El primer ratón de computadora, creado por Douglas Engelbart en los años 60, tenía una carcasa de madera y usaba dos ruedas metálicas perpendiculares."
+        },
+        {
+            "category": "Redes",
+            "fact": "Más del 95 % del tráfico internacional de Internet no viaja por satélites, sino por cables submarinos tendidos en el fondo del océano."
+        },
+        {
+            "category": "Cultura Tech",
+            "fact": "El símbolo '@' ya existía desde hace siglos en la contabilidad y el comercio antes de que Ray Tomlinson lo eligiera en 1971 para separar el usuario del equipo en los correos."
+        },
+        {
+            "category": "Lenguajes",
+            "fact": "Existen miles de lenguajes de programación y cada uno nació para resolver un problema distinto: desde crear páginas web hasta entrenar inteligencias artificiales o programar robots."
+        },
+        {
+            "category": "Historia",
+            "fact": "ENIAC, una de las primeras computadoras electrónicas de propósito general en los años 40, ocupaba una habitación entera y usaba miles de tubos de vacío."
+        },
+        {
+            "category": "Curiosidades",
+            "fact": "La tecla 'Enter' o 'Return' heredó su idea de las máquinas de escribir mecánicas, donde había que devolver el carro al inicio de la línea y bajar al siguiente renglón."
+        },
+        {
+            "category": "Redes",
+            "fact": "Una dirección IP no identifica a una persona concreta, sino cómo se ubica y enruta un dispositivo dentro de una red para que los datos sepan dónde llegar."
+        },
+        {
+            "category": "Datos",
+            "fact": "En computación, un 'bit' es la unidad más pequeña de información (un 0 o un 1), y al juntar 8 bits formás un 'byte', suficiente para representar un carácter básico."
+        },
+        {
+            "category": "Cultura Tech",
+            "fact": "El primer emoji nació en Japón a fines de los años 90 como un conjunto de pequeños íconos de 12x12 píxeles pensados para comunicar emociones en pantallas chicas."
+        },
+        {
+            "category": "Programación",
+            "fact": "Programar no consiste en memorizar código de memoria, sino en dividir un problema grande en pasos claros y lógicos que una máquina pueda seguir."
+        },
+        {
+            "category": "Hardware",
+            "fact": "Las pantallas táctiles capacitivas funcionan detectando la pequeña carga eléctrica de tu dedo, motivo por el cual muchos guantes comunes no las activan."
+        },
+        {
+            "category": "Redes",
+            "fact": "Cuando escribís el nombre de una web, el sistema DNS actúa como una guía telefónica gigante que traduce ese nombre legible a una dirección numérica de red."
+        },
+        {
+            "category": "Historia",
+            "fact": "Grace Hopper fue una pionera de la informática que ayudó a desarrollar los primeros compiladores, permitiendo escribir programas con palabras más cercanas al lenguaje humano."
+        },
+        {
+            "category": "Curiosidades",
+            "fact": "Las contraseñas largas y fáciles de recordar (como una frase con varias palabras) suelen ser más seguras que una clave corta llena de símbolos difíciles de recordar."
+        },
+        {
+            "category": "Datos",
+            "fact": "Cuando borrás un archivo en tu computadora, muchas veces el sistema no lo destruye al instante, sino que marca ese espacio como disponible para reutilizarlo después."
+        },
+        {
+            "category": "Lenguajes",
+            "fact": "HTML no es un lenguaje de programación, sino un lenguaje de marcado que estructura lo que ves en una página (títulos, párrafos, imágenes, enlaces)."
+        },
+        {
+            "category": "Cultura Tech",
+            "fact": "El teclado QWERTY se diseñó en el siglo XIX para evitar que los tipos metálicos de las máquinas de escribir se chocaran y trabaran al teclear rápido."
+        },
+        {
+            "category": "Hardware",
+            "fact": "Las unidades SSD no tienen partes móviles como los discos rígidos tradicionales, por lo que son más rápidas, silenciosas y resistentes a golpes."
+        },
+        {
+            "category": "Redes",
+            "fact": "El protocolo HTTPS cifra la comunicación entre tu navegador y el sitio web para que terceros no puedan leer o alterar lo que se envía por la red."
+        },
+        {
+            "category": "Programación",
+            "fact": "Un 'algoritmo' es simplemente una receta ordenada de pasos para resolver una tarea; ya usás algoritmos cuando seguís instrucciones para armar algo o ordenar datos."
+        },
+        {
+            "category": "Historia",
+            "fact": "En 1989, Tim Berners-Lee propuso la World Wide Web como un sistema para enlazar documentos fácilmente en Internet, sentando las bases de la web moderna."
+        },
+        {
+            "category": "Datos",
+            "fact": "Comprimir un archivo busca reducir su tamaño eliminando redundancias o empaquetando información para que ocupe menos espacio o viaje más rápido."
+        },
+        {
+            "category": "Curiosidades",
+            "fact": "Muchos videojuegos clásicos usaban trucos ingeniosos de memoria y color porque las consolas tenían recursos muy limitados en comparación con un celular actual."
+        },
+        {
+            "category": "Lenguajes",
+            "fact": "JavaScript nació en pocos días en 1995 para dar interactividad a las páginas web y hoy permite crear desde sitios dinámicos hasta aplicaciones completas."
+        },
+        {
+            "category": "Cultura Tech",
+            "fact": "El software libre y de código abierto permite que cualquiera pueda estudiar, modificar y mejorar un programa, impulsando gran parte de la tecnología actual."
+        },
+        {
+            "category": "Hardware",
+            "fact": "El procesador (CPU) ejecuta millones o miles de millones de operaciones por segundo coordinando cálculos, datos y señales de control."
+        },
+        {
+            "category": "Redes",
+            "fact": "El Wi-Fi transmite datos mediante ondas de radio en frecuencias específicas, mientras que un cable de red directo suele ofrecer mayor estabilidad y menor latencia."
+        },
+        {
+            "category": "Programación",
+            "fact": "Comentar bien el código y darle nombres claros a las variables es clave: los programas no solo los lee la máquina, también los leen otras personas (y tu 'yo' del futuro)."
+        },
+        {
+            "category": "Historia",
+            "fact": "Alan Turing formalizó en 1936 el concepto de máquina universal de cómputo, una idea teórica fundamental para entender qué puede calcularse."
+        },
+        {
+            "category": "Datos",
+            "fact": "Una copia de seguridad (backup) sigue la regla básica de tener al menos un respaldo separado del equipo principal: si se rompe o se pierde uno, tenés un plan B."
+        },
+        {
+            "category": "Curiosidades",
+            "fact": "El 'modo oscuro' en pantallas OLED ahorra energía al apagar literalmente los píxeles negros, mientras que en pantallas LCD el ahorro depende más del brillo de la retroiluminación."
+        },
+        {
+            "category": "Lenguajes",
+            "fact": "CSS define cómo se ve una página (colores, tipografías, márgenes y animaciones), separando el diseño visual de la estructura del contenido."
+        },
+        {
+            "category": "Cultura Tech",
+            "fact": "La accesibilidad web busca que cualquier persona —incluyendo quienes usan lector de pantalla, teclado o tienen baja visión— pueda navegar y entender un sitio sin barreras."
+        },
+        {
+            "category": "Hardware",
+            "fact": "La memoria RAM guarda temporalmente los datos y programas que estás usando ahora mismo para acceder a ellos rapidísimo, y se vacía al apagar el equipo."
+        },
+        {
+            "category": "Redes",
+            "fact": "Cuando un video o página tarda en cargar, la 'latencia' mide el tiempo que tarda un paquete de datos en ir y volver entre tu dispositivo y el servidor."
+        },
+        {
+            "category": "Programación",
+            "fact": "Equivocarse al programar es parte normal del proceso: gran parte del trabajo consiste en probar, leer errores, entender qué pasó y corregir."
+        },
+        {
+            "category": "Historia",
+            "fact": "El primer dominio '.com' registrado de la historia fue 'symbolics.com' en marzo de 1985."
+        },
+        {
+            "category": "Datos",
+            "fact": "Una 'base de datos' organiza información de forma estructurada para que buscar, filtrar, actualizar o relacionar registros sea rápido y confiable."
+        },
+        {
+            "category": "Curiosidades",
+            "fact": "El ícono del disquete sigue apareciendo en muchos programas para 'Guardar' como un homenaje visual a un medio de almacenamiento que marcó época."
+        },
+        {
+            "category": "Lenguajes",
+            "fact": "SQL es el lenguaje clásico para consultar y administrar datos en bases de datos relacionales, permitiendo hacer preguntas precisas sobre grandes volúmenes de información."
+        },
+        {
+            "category": "Cultura Tech",
+            "fact": "La 'nube' no es un lugar mágico en el cielo, sino centros de datos llenos de servidores reales conectados a red donde se alojan archivos y servicios."
+        },
+        {
+            "category": "Hardware",
+            "fact": "Los sensores de un smartphone —acelerómetro, giroscopio, GPS o luz ambiental— combinan física y software para detectar movimiento, orientación y ubicación."
+        },
+        {
+            "category": "Redes",
+            "fact": "Internet funciona como una red de redes descentralizada: si una ruta tiene congestión o falla, los paquetes de datos pueden buscar caminos alternativos."
+        },
+        {
+            "category": "Programación",
+            "fact": "Automatizar tareas repetitivas con un pequeño script puede ahorrar horas de trabajo manual y reducir errores humanos."
+        }
     ]
 }
