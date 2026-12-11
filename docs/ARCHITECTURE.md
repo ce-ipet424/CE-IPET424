@@ -179,12 +179,13 @@ CE-IPET424/
 ├── creditos.html                           # Créditos del equipo de desarrollo
 ├── editor-texto.html                       # Herramientas de editor y contador de texto
 ├── escuela.html                            # Información institucional de la escuela
+├── examenes-coloquios.html                 # Mesas de examen, coloquios y previas
 ├── feriados-y-efemerides.html              # Cultura: feriados y efemérides mundiales/nacionales
 ├── generador-qr.html                       # Código QR personalizable
 ├── herramientas.html                       # Herramientas útiles para estudiantes
 ├── horarios.html                           # Horarios con personalización y descarga
 ├── humans.txt                              # Créditos del equipo y datos técnicos del sitio
-├── index.html                              # Portal principal
+├── index.html                              # Página principal
 ├── LICENSE                                 # Licencia MIT
 ├── nosotros.html                           # Quiénes somos e integrantes del Centro
 ├── noticias.html                           # Noticias (sección preparada, sin contenido todavía)

@@ -20,6 +20,7 @@ export function initQr() {
     const downloadButton = document.getElementById("button-download-qr");
     const qrContainer = document.getElementById("qr-container");
     const placeholder = document.getElementById("qr-placeholder");
+    const filenamePreview = document.getElementById("qr-filename-preview");
     if (!qrContainer || typeof window.QRCodeStyling === "undefined") {
         return;
     }
@@ -78,7 +79,16 @@ export function initQr() {
         } else {
             qrCode.update(options);
         }
+        updateFilenamePreview();
     }
+    function updateFilenamePreview() {
+        if (!filenamePreview) return;
+        const selectedFormat = formatSelect?.value || "png";
+        const extension = selectedFormat === "jpg" ? "jpeg" : selectedFormat;
+        const fileName = buildQrFileName(inputData?.value);
+        filenamePreview.textContent = `${fileName}.${extension}`;
+    }
+
     // Subir imagen de logo desde el dispositivo
     imageInput?.addEventListener("change", (e) => {
         const file = e.target.files?.[0];
@@ -121,16 +131,21 @@ export function initQr() {
         control?.addEventListener("input", renderQr);
         control?.addEventListener("change", renderQr);
     });
-    // Descargar QR en PNG, JPEG o SVG
-    downloadButton?.addEventListener("click", () => {
-        if (!qrCode) return;
-        const selectedFormat = formatSelect?.value || "png";
-        const extension = selectedFormat === "jpg" ? "jpeg" : selectedFormat;
-        qrCode.download({
-            name: "Codigo QR",
-            extension,
+    // ==========================================
+    // DESCARGAR QR (PNG, JPEG O SVG)
+    // ==========================================
+    if (downloadButton) {
+        downloadButton.addEventListener("click", () => {
+            if (!qrCode) return;
+            const selectedFormat = formatSelect?.value || "png";
+            const extension = selectedFormat === "jpg" ? "jpeg" : selectedFormat;
+            const fileName = buildQrFileName(inputData?.value);
+            qrCode.download({
+                name: fileName,
+                extension,
+            });
         });
-    });
+    }
     renderQr();
     // ==========================================
     // RESTABLECER ESTILOS POR DEFECTO
@@ -160,3 +175,29 @@ export function initQr() {
 document.addEventListener("DOMContentLoaded", () => {
     initQr();
 });
+
+function buildQrFileName(rawValue) {
+    const trimmed = (rawValue || "").trim();
+    if (!trimmed) return "Codigo QR";
+    // Intentar extraer el dominio si parece una URL
+    const candidateUrl = /^https?:\/\//i.test(trimmed) ? trimmed : `https://${trimmed}`;
+    try {
+        const parsed = new URL(candidateUrl);
+        if (parsed.hostname && parsed.hostname.includes(".")) {
+            const cleanHost = parsed.hostname.replace(/^www\./i, "");
+            const safeHost = cleanHost.replace(/[\\/:*?"<>|]+/g, "-").trim();
+            if (safeHost) {
+                return `Codigo QR - ${safeHost}`;
+            }
+        }
+    } catch {
+        // Si no es URL válida, continuamos como texto plano
+    }
+    // Limpiar caracteres no válidos para nombres de archivo y acortar
+    const safeText = trimmed
+        .replace(/[\\/:*?"<>|]+/g, " ")
+        .replace(/\s+/g, " ")
+        .trim()
+        .slice(0, 35);
+    return safeText ? `Codigo QR - ${safeText}` : "Codigo QR";
+}
