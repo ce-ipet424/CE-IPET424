@@ -29,7 +29,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                         |
 | :-------------------------- | :------------------------------ |
-| Versión actual              | 0.57-alpha (11/12/2026)         |
+| Versión actual              | 0.58-alpha (11/12/2026)         |
 | Inicio del desarrollo       | 7 de agosto de 2026             |
 | Lanzamiento previsto (v1.0) | 23 de marzo de 2027             |
 | Fase                        | Alpha                           |
@@ -143,7 +143,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
 
-La última versión, 0.57-alpha, rediseñó el panel de personalización de Horarios y Calendario, mejoró la subpágina Nosotros, agregó la nueva Exámenes y Coloquios, hizo nuevas adiciones en los widgets y archivos json, mejoró footer, el Quick Nav y en Admin, y corrigió muchos estilos.
+La última versión, 0.58-alpha, agregó etiquetas Open Graph y Twitter Cards en el head de todas las páginas, y creó `sitemap.xml` para indexar la estructura pública de páginas.
 
 ## Datos personales
 

@@ -6,4 +6,7 @@
 # ====================================================
 
 User-agent: *
-Disallow: /
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://ceipet424.pages.dev/sitemap.xml
