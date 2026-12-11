@@ -24,6 +24,7 @@
     flex-direction: column;
     width: 100%;
     max-width: 45%;
+    max-height: 90%;
     padding: var(--space-lg);
     border-radius: var(--radius-lg);
     background: var(--bg-base);

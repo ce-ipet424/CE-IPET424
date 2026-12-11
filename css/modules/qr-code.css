@@ -52,3 +52,10 @@
     width: 100%;
     gap: var(--space-md);
 }
+
+.qr-filename-preview {
+    font-size: var(--fs-xs);
+    text-align: center;
+    word-break: break-word;
+    opacity: 0.8;
+}

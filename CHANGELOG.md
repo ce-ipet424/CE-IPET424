@@ -83,6 +83,13 @@ OTROS
 - Se renombraron algunas clases
 - Se reordenaron las subpáginas del readme y se actualizó humans
 
+### v0.57.1-alpha (11/12/26)
+
+- El qr descargado ahora incluye la dirección web abreviada en el nombre, en lugar de solo "Código QR"
+- El panel principal de opciones del QR ahora muestra la vista previa del nombre del archivo
+- Los modales ahora tienen altura máxima
+- Se actualizó el árbol de carpetas
+
 ---
 
 ## v0.56.0-alpha - Versión Principal (07/12/26)
