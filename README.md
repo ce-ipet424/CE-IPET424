@@ -141,7 +141,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
 
-La última versión, 0.59-alpha, añadió muchos atributos de accesibilidad y reordenó mucho código css, renombrando clases, ajustando y reorganziando estilos.
+La última versión, 0.59-alpha, añadió muchos atributos de accesibilidad y reordenó mucho código css, renombrando clases, ajustando y reorganziando estilos. Las subversiones posteriores prepararon los archivos css y html para la v0.60
 
 ## Datos personales
 

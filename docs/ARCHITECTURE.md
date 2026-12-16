@@ -53,9 +53,11 @@ CE-IPET424/
 ├── components/                             # Fragmentos HTML que se insertan en todas las páginas
 │   ├── _aside-news.html                        # Panel de configuración: temas, accesibilidad y opciones
 │   ├── _aside-widgets.html                     # Panel de widgets: feriados, efemérides, frase, clima y vistas
+│   └── _floating-nav.html                      # Barra flotante de navegación (mobile)
 │   ├── _footer.html                            # Pie de página
 │   ├── _header.html                            # Encabezado, navegación y botones de herramientas
 │   ├── _modal-in-dev.html                      # Aviso de sitio en fase alpha
+│   └── _modal-media-viewer.html                # Visor de multimedia integrado
 │   ├── _modal-pdf-reader.html                  # Visor de pdf integrado
 │   ├── _modal-quick-nav.html                   # Modal de navegación rápida entre subpáginas
 │   ├── _modal-terms.html                       # Términos y condiciones con aceptación obligatoria
@@ -82,12 +84,14 @@ CE-IPET424/
 │   │   └── widgets.css                             # Widgets del panel lateral
 │   ├── global/                                 # Estilos de componentes únicos
 │   │   ├── loader.css                              # Pantalla de carga
+│   │   ├── media-viewer.css                        # Visor de multimedia
 │   │   ├── pdf-reader.css                          # Lector de pdf
 │   │   ├── quick-nav.css                           # Navegación rápida
 │   │   └── scrollbar.css                           # Barra de desplazamiento
 │   ├── layout/                                 # Estructura general de la página
 │   │   ├── asides.css                              # Paneles laterales
 │   │   ├── content.css                             # Contenedor principal
+│   │   └── floating-nav.css                        # Navegación flotante
 │   │   ├── footer.css                              # Pie de página
 │   │   ├── header.css                              # Encabezado
 │   │   └── nav.css                                 # Navegación
