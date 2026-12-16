@@ -1,6 +1,5 @@
 # Centro de Estudiantes IPET N° 424: sitio web
 
-[![Estado del despliegue](https://github.com/ce-ipet424/CE-IPET424/actions/workflows/static.yml/badge.svg)](https://github.com/ce-ipet424/CE-IPET424/actions/workflows/static.yml)
 ![Versión](https://img.shields.io/badge/dynamic/json?url=https://raw.githubusercontent.com/ce-ipet424/CE-IPET424/main/data/version.json&query=$.label&label=versi%C3%B3n&color=blue)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-green)
 
@@ -27,14 +26,14 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 ## Estado del proyecto
 
-| Dato                        | Detalle                         |
-| :-------------------------- | :------------------------------ |
-| Versión actual              | 0.59-alpha (15/12/2026)         |
-| Inicio del desarrollo       | 7 de agosto de 2026             |
-| Lanzamiento previsto (v1.0) | 23 de marzo de 2027             |
-| Fase                        | Alpha                           |
-| Publicación                 | GitHub Pages y Cloudflare Pages |
-| Licencia                    | MIT                             |
+| Dato                        | Detalle                 |
+| :-------------------------- | :---------------------- |
+| Versión actual              | 0.59-alpha (15/12/2026) |
+| Inicio del desarrollo       | 7 de agosto de 2026     |
+| Lanzamiento previsto (v1.0) | 23 de marzo de 2027     |
+| Fase                        | Alpha                   |
+| Publicación                 | Cloudflare Pages        |
+| Licencia                    | MIT                     |
 
 La fase alpha significa que el sitio ya funciona, pero algunas secciones todavía están vacías o incompletas, y la estructura puede cambiar de una versión a otra. El plan de cada versión está en [docs/ROADMAP.md](./docs/ROADMAP.md).
 
@@ -104,7 +103,7 @@ Algunos servicios externos forman parte del funcionamiento:
 
 | Servicio         | Para qué                                                  | Dónde se configura                                                  |
 | :--------------- | :-------------------------------------------------------- | :------------------------------------------------------------------ |
-| Open-Meteo       | Temperatura actual de Villa Dolores en el widget de clima | `js/ui/buttons.js` (no requiere clave)                              |
+| Open-Meteo       | Temperatura actual de Villa Dolores en el widget de clima | `js/ui/widgets.js` (no requiere clave)                              |
 | Google Forms     | Formulario de consultas en `contacto.html`                | Dentro de `contacto.html`                                           |
 | Decap CMS 3.18.0 | Panel de edición de contenido, cargado desde unpkg        | `admin/index.html`                                                  |
 | GitHub (OAuth)   | Inicio de sesión del panel                                | Variables `GITHUB_CLIENT_ID` y `GITHUB_CLIENT_SECRET` en Cloudflare |
@@ -126,9 +125,8 @@ El panel de administración y el inicio de sesión con GitHub no funcionan en lo
 
 ## Despliegue
 
-El sitio se publica en dos lugares:
+El sitio se publica en:
 
-- **GitHub Pages.** El workflow `.github/workflows/static.yml` se ejecuta con cada push a `main` y publica todo el repositorio. Hoy el workflow no tiene paso de validación: solo copia los archivos y los despliega.
 - **Cloudflare Pages.** La URL configurada en `admin/config.yml` es `https://ceipet424.pages.dev`. La configuración de este despliegue no está en el repositorio.
 
 Como cada push a `main` llega a producción, conviene trabajar en ramas aparte y revisar los cambios antes de integrarlos.
