@@ -5,51 +5,61 @@ const THEMES = {
     light: {
         class: "",
         favicon: "/assets/img/favicons/light.png",
+        themeColor: "#0088FF",
         buttonText: "Modo Oscuro",
     },
     dark: {
         class: "dark-mode",
         favicon: "/assets/img/favicons/dark.png",
+        themeColor: "#000423",
         buttonText: "Modo Claro",
     },
     "high-contrast": {
         class: "high-contrast-mode",
         favicon: "/assets/img/favicons/dark.png",
+        themeColor: "#000000",
         buttonText: "Modo Alto Contraste",
     },
     code: {
         class: "code-mode",
         favicon: "/assets/img/favicons/dark.png",
+        themeColor: "#0a0a0a",
         buttonText: "Modo Código",
     },
     colorblind: {
         class: "colorblind-mode",
         favicon: "/assets/img/favicons/light.png",
+        themeColor: "#0b131e",
         buttonText: "Modo Daltónico",
     },
     mistery: {
         class: "mistery-mode",
         favicon: "/assets/img/favicons/dark.png",
+        themeColor: "#120d1a",
         buttonText: "Modo Misterio",
     },
     holidays: {
         class: "holidays-mode",
         favicon: "/assets/img/favicons/light.png",
+        themeColor: "#120606",
         buttonText: "Modo Navidad",
     },
     summer: {
         class: "summer-mode",
         favicon: "/assets/img/favicons/light.png",
+        themeColor: "#004e7c",
         buttonText: "Modo Verano",
     },
     pink: {
         class: "pink-mode",
         favicon: "/assets/img/favicons/light.png",
+        themeColor: "#0088FF",
         buttonText: "Modo Rosa",
     },
     arg: {
         class: "arg-mode",
         favicon: "/assets/img/favicons/light.png",
+        themeColor: "#0088FF",
         buttonText: "Modo Argentina",
     },
 };
@@ -61,13 +71,12 @@ export function initTheme() {
             favicon.href = THEMES[themeKey].favicon;
         }
     }
-    function updateMetaThemeColor() {
+    function updateMetaThemeColor(themeKey) {
         const metaTheme = document.getElementById("theme-color");
-        if (metaTheme) {
-            const bgColor = getComputedStyle(document.documentElement).getPropertyValue("--bg-header").trim();
-            if (bgColor) {
-                metaTheme.setAttribute("content", bgColor);
-            }
+        if (!metaTheme) return;
+        const themeColor = THEMES[themeKey]?.themeColor;
+        if (themeColor) {
+            metaTheme.setAttribute("content", themeColor);
         }
     }
     const DARK_VARIANT_THEMES = new Set(["dark", "high-contrast", "code"]);
@@ -166,7 +175,7 @@ export function initTheme() {
         updateFavicon(themeKey);
         updateLogos(themeKey);
         updateMascots(themeKey);
-        setTimeout(updateMetaThemeColor, 50);
+        updateMetaThemeColor(themeKey);
         syncUIButtons();
     }
     function setRestMode(enabled) {
@@ -179,7 +188,7 @@ export function initTheme() {
         }
         const pdfButtonRest = document.getElementById("pdf-reader-button-rest");
         if (pdfButtonRest) {
-            pdfButtonRest.textContent = enabled ? "Modo Normal" : "Modo Descanso";
+            pdfButtonRest.textContent = enabled ? "Modo descanso: sí" : "Modo descanso: no";
         }
     }
     function setGrayscaleMode(enabled) {
@@ -188,14 +197,22 @@ export function initTheme() {
         localStorage.setItem("grayscaleMode", enabled ? "activado" : "desactivado");
         const buttonGrayscale = document.getElementById("button-theme-grayscale");
         if (buttonGrayscale) {
-            buttonGrayscale.textContent = enabled ? "Modo Normal" : "Escala de grises";
+            buttonGrayscale.textContent = enabled ? "Escala de grises: sí" : "Escala de grises: no";
         }
     }
     function syncUIButtons() {
         const currentTheme = getActiveThemeFromDOM();
         const buttonDark = document.getElementById("button-theme-dark");
         if (buttonDark) {
-            buttonDark.textContent = currentTheme === "light" ? "Modo Oscuro" : "Modo Claro";
+            buttonDark.textContent = currentTheme === "light" ? "Modo oscuro" : "Modo claro";
+        }
+        const buttonHighContrast = document.getElementById("button-theme-high-contrast");
+        if (buttonHighContrast) {
+            buttonHighContrast.textContent = currentTheme === "light" ? "Alto contraste" : "Modo claro";
+        }
+        const buttonCode = document.getElementById("button-theme-code");
+        if (buttonCode) {
+            buttonCode.textContent = currentTheme === "light" ? "Modo código" : "Modo claro";
         }
         const buttonRest = document.getElementById("button-rest");
         if (buttonRest) {
@@ -205,7 +222,7 @@ export function initTheme() {
         const pdfButtonRest = document.getElementById("pdf-reader-button-rest");
         if (pdfButtonRest) {
             const isRestActive = document.documentElement.classList.contains("rest-mode");
-            pdfButtonRest.textContent = isRestActive ? "Modo Normal" : "Modo Descanso";
+            pdfButtonRest.textContent = isRestActive ? "Modo descanso: sí" : "Modo descanso: no";
         }
     }
     function getCurrentTheme() {

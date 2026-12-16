@@ -55,7 +55,7 @@
 .modal-whats-new-title {
     margin: 1.2rem 0 0.5rem;
     font-weight: bold;
-    font-size: var(--lh-tight);
+    line-height: var(--lh-tight);
 }
 .modal-whats-new-list {
     margin: 0 0 1rem 0;
