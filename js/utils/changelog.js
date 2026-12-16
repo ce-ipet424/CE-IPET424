@@ -46,7 +46,7 @@ export function extractLatestVersionChanges(markdown, currentVersion) {
     const openList = (tag) => {
         if (listTag !== tag) {
             closeList();
-            html.push(`<${tag} class="whats-new-list">`);
+            html.push(`<${tag} class="modal-whats-new-list">`);
             listTag = tag;
         }
     };
@@ -62,7 +62,7 @@ export function extractLatestVersionChanges(markdown, currentVersion) {
 
         if (line.startsWith("#")) {
             closeList();
-            html.push(`<h3 class="whats-new-title">${formatInline(line.replace(/^#+\s*/, ""))}</h3>`);
+            html.push(`<h3 class="modal-whats-new-title">${formatInline(line.replace(/^#+\s*/, ""))}</h3>`);
         } else if (/^[-*]\s+/.test(line)) {
             openList("ul");
             html.push(`<li>${formatInline(line.replace(/^[-*]\s+/, ""))}</li>`);
@@ -71,7 +71,7 @@ export function extractLatestVersionChanges(markdown, currentVersion) {
             html.push(`<li>${formatInline(line.replace(/^\d+\.\s+/, ""))}</li>`);
         } else {
             closeList();
-            html.push(`<p class="whats-new-text">${formatInline(line)}</p>`);
+            html.push(`<p class="modal-whats-new-text">${formatInline(line)}</p>`);
         }
     }
 

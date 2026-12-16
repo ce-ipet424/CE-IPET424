@@ -58,12 +58,23 @@ OTROS
 - La carpeta `widget/` ahora es `widgets/`
 - El botón de "Volver Arriba" ahora se encuentra en el footer en lugar de en cada página
 
-## v0.59.1-alpha (15/12/26)
+### v0.59.1-alpha (15/12/26)
 
 - Se cambió el funcionamiento del toast de Actualizar Página para que funcione correctamente
     - Anteriormente, el toast no aparecía hasta que la página ya estaba actualizada, lo cual no tenía sentido
 - También hubo cambios en la función de `getVersion` en `version.js`
 - Se corrigió el nombre de algunas clases en `modals.js`, ya que no se renderizaban correctamente los modales
+
+### v0.59.2-alpha (15/12/26)
+
+- Se actualizó la función de `updateMetaThemeColor` dentro de `themes.js` para que el color de la pestaña cambie dependiendo el modo de color
+- Se agregó un color específico a cada tema en el diccionario de temas
+- Ahora los botones de Alto Contraste y Modo Código muestran "Modo Claro" al estar activos
+- El botón de Escala de grises y el de Modo descanso del lector de pdf, muestran un Sí/No alternable al final
+- Se corrigieron unas clases de modales en `changelog.js`
+- Se corrigió una línea en `modals.css` que hacía que cambiara el tamaño de fuente en lugar del espaciado de línea
+- Se corrigieron unas rutas en el desusado `manifest.json`
+- Se actualizó humans
 
 ---
 
