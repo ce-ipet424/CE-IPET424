@@ -13,8 +13,8 @@
 }
 .header-card {
     position: relative;
-    width: 95%;
-    max-width: 95%;
+    width: 100%;
+    max-width: 97%;
     height: auto;
     margin: var(--space-xs) auto;
     padding: var(--space-xs) var(--space-base);
@@ -24,20 +24,12 @@
     box-shadow: var(--shadow-base);
     transition: var(--transition-fade);
 }
-
-/* ==========================================
-    2. LOGOS Y TÍTULOS INSTITUCIONALES
-========================================== */
-.header-logo-container {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    gap: var(--space-2xs);
+.header-pc-content {
+    display: none;
 }
 
 /* ==========================================
-    ANIMACIÓN MEJORADA PARA LOGOS DEL HEADER
+    2. LOGOS Y TÍTULOS INSTITUCIONALES
 ========================================== */
 .header-logo {
     width: auto;
@@ -85,6 +77,16 @@
     4. DISEÑO ESCRITORIO (>= 1024px)
 ========================================== */
 @media (min-width: 1024px) {
+    .header-mobile-content {
+        display: none;
+    }
+    .header-pc-content {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 100%;
+        gap: var(--space-2xs);
+    }
     .header-container {
         width: 100%;
     }
@@ -92,7 +94,7 @@
         width: 100%;
         max-width: 98%;
     }
-    .header-logo-container {
+    .header-pc-content {
         display: grid !important;
         grid-template-columns: 4rem 4rem repeat(3, auto);
         align-items: center;
@@ -104,7 +106,6 @@
     .header-escudo-ipet {
         display: block;
     }
-
     .header-titles-content {
         text-align: left;
     }
@@ -406,7 +407,8 @@
     z-index: 1000;
     position: relative;
     width: 100%;
-    max-width: 38%;
+    max-width: 85%;
+    max-height: 80%;
     padding: var(--space-lg);
     transform: translateY(-10px) scale(0.95);
     border-radius: var(--radius-lg);
@@ -422,7 +424,6 @@
 .header-modal.is-active .header-modal-card {
     transform: translateY(0) scale(1);
 }
-
 .button-close-header-modal {
     position: absolute;
     top: 0.8rem;
@@ -444,7 +445,6 @@
     transform: scale(1.06);
     background-color: var(--bg-button-close);
 }
-
 .modal-title {
     margin-top: 0;
     margin-bottom: var(--space-sm);
@@ -470,6 +470,13 @@
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-sm);
+}
+
+@media (min-width: 1024px) {
+    .header-modal-card {
+        max-width: 40%;
+        max-height: 90%;
+    }
 }
 
 /* ==========================================

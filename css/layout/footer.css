@@ -2,8 +2,8 @@
     PIE DE PÁGINA (FOOTER)
 ========================================== */
 .footer-card {
-    width: 95%;
-    max-width: 95%;
+    width: 100%;
+    max-width: 97%;
     height: auto;
     margin: var(--space-xs) auto;
     padding: var(--space-lg);
@@ -33,20 +33,22 @@
     margin: var(--space-xs) 0;
     text-align: left;
 }
+
 .footer-ce-text {
     margin: var(--space-xs) 0;
+    font-size: var(--fs-xs);
 }
 .footer-ce-sub {
-    color: var(--text-footer);
     font-size: var(--fs-xs);
-    opacity: 0.85;
+    opacity: 0.8;
 }
 .footer-ce-sub span {
     font-weight: bold;
 }
 .footer-links {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-sm);
 }
 .footer-column-title {
     display: flex;
@@ -144,9 +146,14 @@
         max-height: none !important;
         overflow: visible;
     }
+    .footer-ce-text {
+        font-size: var(--fs-base);
+    }
+    .footer-ce-sub {
+        font-size: var(--fs-xs);
+    }
     .footer-links {
         grid-template-columns: repeat(4, 1fr);
-        gap: var(--space-md);
     }
     .footer-link::before {
         width: 20px;

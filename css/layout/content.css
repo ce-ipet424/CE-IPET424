@@ -4,7 +4,7 @@
 .main-content {
     display: flex;
     flex-direction: column;
-    width: 95%;
+    width: 100%;
     max-width: 95%;
     margin: var(--space-xs) auto;
     gap: var(--space-base);

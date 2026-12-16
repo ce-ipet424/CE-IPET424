@@ -76,6 +76,14 @@
 }
 
 /* ==========================================
+    WIDGET DE EFEMÉRIDE
+========================================== */
+.widget-day-title {
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* ==========================================
     WIDGET DE DATO CURIOSO
 ========================================== */
 .widget-fact-actions {
