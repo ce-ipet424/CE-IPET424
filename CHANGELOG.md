@@ -58,6 +58,13 @@ OTROS
 - La carpeta `widget/` ahora es `widgets/`
 - El botón de "Volver Arriba" ahora se encuentra en el footer en lugar de en cada página
 
+## v0.59.1-alpha (15/12/26)
+
+- Se cambió el funcionamiento del toast de Actualizar Página para que funcione correctamente
+    - Anteriormente, el toast no aparecía hasta que la página ya estaba actualizada, lo cual no tenía sentido
+- También hubo cambios en la función de `getVersion` en `version.js`
+- Se corrigió el nombre de algunas clases en `modals.js`, ya que no se renderizaban correctamente los modales
+
 ---
 
 ## v0.58.0-alpha - Versión Principal (11/12/26)

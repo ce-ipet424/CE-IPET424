@@ -7,51 +7,74 @@
 ========================================== */
 import { getVersion } from "./version.js";
 
+const SESSION_VERSION_KEY = "tabInitialVersion";
+const CHECK_INTERVAL_MS = 5 * 60 * 1000; // cada 5 minutos
+
 export async function initUpdateToast() {
     const toast = document.getElementById("toast-update");
     const reloadButton = document.getElementById("button-reload-page");
-    const closeButton = document.getElementById("button-close-update");
+    const closeButton = document.getElementById("button-close-toast");
     if (!toast) return;
-    let CURRENT_VERSION;
-    try {
-        // Obtenemos la versión dinámica igual que en los modales
-        const versionData = await getVersion();
-        CURRENT_VERSION = versionData.label;
-    } catch (error) {
-        console.warn("No se pudo obtener la versión para el toast.", error);
-        return;
+
+    let initialVersion = sessionStorage.getItem(SESSION_VERSION_KEY);
+
+    if (!initialVersion) {
+        try {
+            const initialData = await getVersion({ forceRefresh: true });
+            initialVersion = initialData.label;
+            sessionStorage.setItem(SESSION_VERSION_KEY, initialVersion);
+        } catch (error) {
+            console.warn("No se pudo obtener la versión inicial de la pestaña.", error);
+            return;
+        }
     }
-    // Comparamos con la versión que el usuario tiene guardada
-    const savedVersion = localStorage.getItem("clientActiveVersion");
-    if (!savedVersion) {
-        // Primera vez: guardamos la versión actual silenciosamente
-        localStorage.setItem("clientActiveVersion", CURRENT_VERSION);
-        return;
+
+    async function checkForNewVersion() {
+        try {
+            const latestData = await getVersion({ forceRefresh: true });
+            const latestVersion = latestData.label;
+
+            if (latestVersion && latestVersion !== initialVersion) {
+                toast.classList.add("visible");
+            }
+        } catch (error) {
+            console.warn("No se pudo comprobar si hay versión nueva.", error);
+        }
     }
-    // Si la versión actual del sistema difiere de la guardada, mostramos el toast
-    if (CURRENT_VERSION !== savedVersion) {
-        toast.classList.add("visible");
-    }
-    // Botón de Reiniciar
+
+    // Chequeo inicial y luego cada 5 minutos
+    checkForNewVersion();
+    const intervalId = setInterval(checkForNewVersion, CHECK_INTERVAL_MS);
+
+    // También chequea cuando el usuario vuelve a mirar la pestaña
+    document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "visible") {
+            checkForNewVersion();
+        }
+    });
+
     if (reloadButton) {
         reloadButton.addEventListener(
             "click",
             () => {
-                localStorage.setItem("clientActiveVersion", CURRENT_VERSION);
-                window.location.reload(true);
+                clearInterval(intervalId);
+                sessionStorage.removeItem(SESSION_VERSION_KEY);
+                window.location.reload();
             },
             { once: true },
         );
     }
-    // Botón de Cerrar (Cruz)
+
     if (closeButton) {
-        closeButton.addEventListener(
-            "click",
-            () => {
-                toast.classList.remove("visible");
-                localStorage.setItem("clientActiveVersion", CURRENT_VERSION);
-            },
-            { once: true },
-        );
+        closeButton.addEventListener("click", async () => {
+            toast.classList.remove("visible");
+            try {
+                const latestData = await getVersion({ forceRefresh: true });
+                initialVersion = latestData.label;
+                sessionStorage.setItem(SESSION_VERSION_KEY, initialVersion);
+            } catch {
+                // Si falla, queda como estaba
+            }
+        });
     }
 }

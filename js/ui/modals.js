@@ -68,7 +68,7 @@ export async function initModals() {
     // MODAL: NOVEDADES (WHATS NEW)
     async function checkAndShowWhatsNew() {
         const modal = document.getElementById("modal-whats-new");
-        const contentBox = document.getElementById("whats-new-body");
+        const contentBox = document.getElementById("modal-whats-new-body");
         const closeButton = document.getElementById("button-close-whats-new");
         if (!modal || !contentBox) return;
         try {

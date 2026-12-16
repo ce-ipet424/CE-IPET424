@@ -3,12 +3,16 @@
 ========================================== */
 let cachedVersion = null;
 
-export async function getVersion() {
-    if (cachedVersion) return cachedVersion;
-    const response = await fetch("data/version.json");
+export async function getVersion({ forceRefresh = false } = {}) {
+    if (cachedVersion && !forceRefresh) return cachedVersion;
+    const url = forceRefresh ? `data/version.json?t=${Date.now()}` : "data/version.json";
+    const response = await fetch(url, {
+        cache: forceRefresh ? "no-store" : "default",
+    });
     if (!response.ok) throw new Error("No se pudo cargar version.json");
-    cachedVersion = await response.json();
-    return cachedVersion;
+    const data = await response.json();
+    if (!forceRefresh) cachedVersion = data;
+    return data;
 }
 
 export async function initVersion() {
