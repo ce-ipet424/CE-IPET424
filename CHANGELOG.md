@@ -93,6 +93,12 @@ OTROS
 - Se movieron algunas reglas responsive
 - Se corrigió el id el botón de cerrar toast
 
+### v0.59.4-alpha (16/12/26)
+
+- Se eliminó la carpeta `.github/workflows/` y el archivo de despliegue
+- Se eliminó el despliegue en GitHub Pages y la información relacionada en el Readme, debido a que no se utilizaba
+- Se corrigió la ubicación de la función del clima en el Readme
+
 ---
 
 ## v0.58.0-alpha - Versión Principal (11/12/26)
