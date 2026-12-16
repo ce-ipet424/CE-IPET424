@@ -29,13 +29,10 @@ a:hover {
 .button:active,
 a.button:active {
     transform: scale(0.96) translateY(3px);
-    background-color: var(--bg-button-hover);
-    transition: var(--transition-active);
-}
-.button-active {
     background-color: var(--bg-button-hover) !important;
     color: var(--text-button-hover) !important;
     cursor: var(--pointer);
+    transition: var(--transition-active);
 }
 .button:visited,
 a.button:visited {
@@ -44,6 +41,21 @@ a.button:visited {
 .button:focus,
 a.button:focus {
     outline: 2px solid var(--outline-button-focus);
+}
+
+@media (min-width: 1024px) {
+    .button-small {
+        width: auto !important;
+        min-width: 2.4rem !important;
+        margin: 0 !important;
+        padding: var(--space-xs) !important;
+        font-size: 90% !important;
+    }
+    .button-small:disabled {
+        transform: none !important;
+        cursor: not-allowed !important;
+        opacity: 0.4;
+    }
 }
 
 /* ========================================
@@ -78,21 +90,6 @@ a.button:focus {
     cursor: var(--pointer);
 }
 
-@media (min-width: 1024px) {
-    .button-small {
-        width: auto !important;
-        min-width: 2.4rem !important;
-        margin: 0 !important;
-        padding: var(--space-xs) !important;
-        font-size: 90% !important;
-    }
-    .button-small:disabled {
-        transform: none !important;
-        cursor: not-allowed !important;
-        opacity: 0.4;
-    }
-}
-
 /* ========================================
     BOTÓN DE DESCARGA
 ======================================== */
@@ -105,19 +102,23 @@ a.button:focus {
 /* ========================================
     BOTONES DEL LECTOR DE PDF
 ======================================== */
-.pdf-buttons {
+.pdf-reader-buttons {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-xs);
 }
-.button-pdf {
-    border: 2px solid var(--bg-pdf-button-hover);
+.button-pdf-reader {
+    border: 2px solid var(--bg-pdf-button);
     background-color: var(--bg-pdf-button);
 }
-.button-pdf:hover {
+.button-pdf-reader:hover {
+    border: 2px solid var(--bg-pdf-button-hover);
     background-color: var(--bg-pdf-button-hover);
 }
 
+/* ========================================
+    BOTONES DE LOS MODALES DEL HEADER
+======================================== */
 .config-button {
     width: 12rem;
     margin: var(--space-xs) auto;

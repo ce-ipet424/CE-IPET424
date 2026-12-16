@@ -6,11 +6,10 @@
     WIDGET DE PROXIMO FERIADO
 ========================================== */
 export async function initHolidaysWidget() {
-    const container = document.getElementById("holidays-content");
+    const container = document.getElementById("widget-holidays-content");
     try {
         // Cargar el JSON de feriados
         const response = await fetch("data/holidays.json");
-
         if (!response.ok) throw new Error("No se pudo cargar holidays.json");
         const holidays = (await response.json()).items;
         const today = new Date();
@@ -50,11 +49,11 @@ export async function initHolidaysWidget() {
         formattedDate = formattedDate.charAt(0).toUpperCase() + formattedDate.slice(1);
         // Renderizar el contenido final
         container.innerHTML = `
-            <div class="holiday-info">
-                <span class="holiday-badge ${nextHoliday.tipo}">${nextHoliday.tipo.toUpperCase()}</span>
-                <h4 class="holiday-title">${nextHoliday.nombre}</h4>
-                <p class="holiday-date">${formattedDate}</p>
-                <span class="holiday-countdown">${remainingText}</span>
+            <div class="widget-holiday-info">
+                <span class="widget-holiday-badge ${nextHoliday.tipo}">${nextHoliday.tipo.toUpperCase()}</span>
+                <h4 class="widget-holiday-title">${nextHoliday.nombre}</h4>
+                <p class="widget-holiday-date">${formattedDate}</p>
+                <span class="widget-holiday-countdown">${remainingText}</span>
             </div>
         `;
     } catch (error) {
@@ -67,8 +66,8 @@ export async function initHolidaysWidget() {
     WIDGET DE EFEMÉRIDES (DÍA DE...)
 ========================================== */
 export async function initDaysWidget() {
-    const dayTitleContainer = document.getElementById("day-title");
-    const dayTextContainer = document.getElementById("day-text");
+    const dayTitleContainer = document.getElementById("widget-day-title");
+    const dayTextContainer = document.getElementById("widget-day-text");
     if (!dayTextContainer) return;
     try {
         const response = await fetch("data/days.json");
@@ -90,8 +89,8 @@ export async function initDaysWidget() {
             if (dayTitleContainer) dayTitleContainer.textContent = todayEvent.titulo;
             dayTextContainer.textContent = todayEvent.descripcion;
         } else {
-            if (dayTitleContainer) dayTitleContainer.textContent = "Jornada escolar";
-            dayTextContainer.textContent = "Actividades habituales en el IPET 424.";
+            if (dayTitleContainer) dayTitleContainer.textContent = "Jornada habitual";
+            dayTextContainer.textContent = "Sin efemérides destacadas.";
         }
     } catch (error) {
         console.error("Error al cargar el widget de efemérides:", error);
@@ -104,8 +103,8 @@ export async function initDaysWidget() {
     WIDGET DE FRASE DIARIA
 ========================================== */
 export async function initDailyQuoteWidget() {
-    const quoteTextContainer = document.getElementById("quote-text");
-    const quoteAuthorContainer = document.getElementById("quote-author");
+    const quoteTextContainer = document.getElementById("widget-quote-text");
+    const quoteAuthorContainer = document.getElementById("widget-quote-author");
     if (!quoteTextContainer) return;
     try {
         const response = await fetch("data/quotes.json");
@@ -143,7 +142,7 @@ let lastIndex = -1;
 let copyTimeoutId = null;
 /* Carga el archivo JSON con los datos curiosos */
 export async function initFactsWidget() {
-    const factText = document.getElementById("fact-text");
+    const factText = document.getElementById("widget-fact-text");
     const rerollButton = document.getElementById("button-reroll-fact");
     const copyButton = document.getElementById("button-copy-fact");
     if (!factText || !rerollButton) return;
@@ -199,7 +198,7 @@ export async function initFactsWidget() {
 
 /* Selecciona y muestra un dato aleatorio garantizando que no sea el mismo que el anterior */
 function displayRandomFact() {
-    const factText = document.getElementById("fact-text");
+    const factText = document.getElementById("widget-fact-text");
     if (!factText || factsList.length === 0) return;
 
     let newIndex;
@@ -216,7 +215,7 @@ function displayRandomFact() {
     const categoryLabel =
         typeof currentFact === "string" ? "Dato" : currentFact.categoria || currentFact.category || "Dato";
     const factContent = typeof currentFact === "string" ? currentFact : currentFact.dato || currentFact.fact || "";
-    const factBadge = document.getElementById("fact-badge");
+    const factBadge = document.getElementById("widget-fact-badge");
     if (factBadge) {
         factBadge.textContent = categoryLabel;
     }
@@ -232,8 +231,8 @@ function displayRandomFact() {
     WIDGET DE HORA, FECHA Y CLIMA
 ========================================== */
 export function initWeatherDateTimeWidget() {
-    const timeElement = document.getElementById("weather-time");
-    const dateElement = document.getElementById("weather-date");
+    const timeElement = document.getElementById("widget-weather-time");
+    const dateElement = document.getElementById("widget-weather-date");
     if (!timeElement || !dateElement) return;
     function updateDateTime() {
         const now = new Date();
@@ -258,10 +257,10 @@ export function initWeatherDateTimeWidget() {
     WIDGET DE VISTAS (DIARIAS, MENSUALES, ANUALES)
 ========================================== */
 export function initViewsWidget() {
-    const dailyEl = document.getElementById("views-daily");
-    const monthlyEl = document.getElementById("views-monthly");
-    const annualEl = document.getElementById("views-annual");
-    const totalEl = document.getElementById("views-total");
+    const dailyEl = document.getElementById("widget-views-daily");
+    const monthlyEl = document.getElementById("widget-views-monthly");
+    const annualEl = document.getElementById("widget-views-annual");
+    const totalEl = document.getElementById("widget-views-total");
     if (!totalEl) return;
     const storageKey = "ce_ipet424_advanced_views";
     const now = new Date();
@@ -307,4 +306,29 @@ export function initViewsWidget() {
     if (monthlyEl) monthlyEl.textContent = stats.monthly.count.toLocaleString("es-AR");
     if (annualEl) annualEl.textContent = stats.annual.count.toLocaleString("es-AR");
     if (totalEl) totalEl.textContent = stats.total.toLocaleString("es-AR");
+}
+
+export async function getVillaDoloresWeather() {
+    const lat = -31.9458;
+    const lon = -65.1883;
+    const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`;
+    try {
+        const res = await fetch(url);
+        const data = await res.json();
+        const temp = Math.round(data.current_weather.temperature);
+        const code = data.current_weather.weathercode;
+        const tempEl = document.getElementById("widget-weather-temp");
+        const iconEl = document.getElementById("widget-weather-icon");
+        if (tempEl) tempEl.textContent = `${temp}°C`;
+        if (iconEl) iconEl.textContent = getWeatherIcon(code);
+    } catch (error) {
+        console.warn("No se pudo cargar el clima", error);
+    }
+    function getWeatherIcon(code) {
+        if (code === 0) return "☀️";
+        if (code >= 1 && code <= 3) return "⛅";
+        if (code >= 51 && code <= 67) return "🌧️";
+        if (code >= 95) return "⛈️";
+        return "☁️";
+    }
 }

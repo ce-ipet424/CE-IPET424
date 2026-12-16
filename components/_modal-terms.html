@@ -1,17 +1,29 @@
 <div id="modal-terms" class="modal-terms modal hidden">
-    <div id="terms-card" class="modal-card terms-card" data-random-gradient>
-        <div id="terms-header" class="modal-header terms-header">
-            <h3>Actualización de Términos</h3>
+    <div id="modal-terms-card" class="modal-card modal-terms-card" data-random-gradient>
+        <div id="modal-terms-header" class="modal-header modal-terms-header">
+            <h2>Actualización de Términos</h2>
         </div>
-        <div id="terms-body" class="modal-body terms-body">
+        <div id="modal-terms-body" class="modal-body modal-terms-body">
             <p>
                 Para continuar utilizando el portal oficial del Centro de Estudiantes del IPET N° 424, por favor leé y
                 aceptá nuestros
-                <a href="terminos.html" class="link-underline" target="_blank">Términos y Condiciones</a>
+                <a
+                    href="terminos.html"
+                    rel="noopener"
+                    title="Abrir en una pestaña nueva"
+                    class="link-underline"
+                    target="_blank"
+                    >Términos y Condiciones</a
+                >
                 y Políticas de Privacidad en fase Alpha.
             </p>
         </div>
-        <button id="button-accept-terms" class="button button-close-modal button-accept-terms">
+        <button
+            type="button"
+            id="button-accept-terms"
+            aria-label="Aceptar términos y continuar"
+            class="button button-close-modal button-accept-terms"
+        >
             Aceptar y Continuar
         </button>
     </div>

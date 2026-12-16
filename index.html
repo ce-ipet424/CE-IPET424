@@ -43,17 +43,19 @@
     <body>
         <!-- PANTALLA DE CARGA -->
         <div id="loader-screen" class="loader-screen">
-            <div id="loader-content" class="loader-content">
-                <div id="loader-spinner" class="loader-spinner"></div>
-                <h2 id="loader-title">Inicio</h2>
-                <div id="loader-subtext"><p>Centro de Estudiantes IPET N° 424</p></div>
+            <div id="loader-screen-content" class="loader-screen-content">
+                <div id="loader-screen-spinner" class="loader-screen-spinner"></div>
+                <h2 id="loader-screen-title">Inicio</h2>
+                <div id="loader-screen-subtext"><p>Centro de Estudiantes IPET N° 424</p></div>
             </div>
         </div>
         <!-- HEADER: TÍTULO, NAVEGACIÓN Y OPCIONES -->
         <div id="header-container" class="header-container"></div>
         <!-- BARRA DE NAVEGACIÓN POR SUBPÁGINA -->
         <nav id="nav-card" class="nav-card" data-random-gradient>
-            <button id="nav-button-menu" class="button nav-button-menu" aria-label="Abrir menú">☰</button>
+            <button type="button" id="nav-button-menu" class="button nav-button-menu" aria-label="Abrir menú">
+                ☰
+            </button>
             <ul id="nav-menu" class="nav-menu">
                 <li><a class="nav-menu-link" href="#novedades-banda">Novedades</a></li>
                 <li><a class="nav-menu-link" href="#herramientas-destacadas">Generadores</a></li>
@@ -271,8 +273,6 @@
         </main>
         <!-- PIE DE PÁGINA -->
         <div id="footer-container" class="footer-container"></div>
-        <!-- BOTÓN DE VOLVER ARRIBA -->
-        <button class="button-round button-scroll-top" id="button-scroll-top" aria-label="Volver arriba">↑</button>
         <!-- VENTANA MODAL DE ACEPTAR TÉRMINOS -->
         <div id="modal-terms-container" class="modal-terms-container"></div>
         <!-- VENTANA MODAL "EN DESARROLLO" -->

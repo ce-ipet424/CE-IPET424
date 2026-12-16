@@ -23,7 +23,7 @@ html.reduce-motion *::after {
         transition-duration: 0.01ms !important;
     }
 }
-html.reduce-motion .loader-spinner {
+html.reduce-motion .loader-screen-spinner {
     animation: none !important;
 }
 
@@ -35,13 +35,6 @@ html.dyslexic-mode * {
     line-height: var(--lh-normal) !important;
     font-family: "Atkinson Hyperlegible", sans-serif !important;
     letter-spacing: 0.03em !important;
-}
-
-/* ==========================================
-    MODO ESCALA DE GRISES
-========================================== */
-html.grayscale-mode {
-    filter: grayscale(100%) !important;
 }
 
 /* ==========================================
@@ -129,4 +122,26 @@ body.colorblind-mode {
 
 body.colorblind-mode #inicio {
     background-image: url("../../assets/img/bg/bg_3.jpg");
+}
+
+/* ==========================================
+    MODO DESCANSO
+========================================== */
+html.rest-mode::after {
+    z-index: 600;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background-color: rgba(255, 162, 0, 0.233);
+    content: "";
+    pointer-events: none;
+    transition:
+        background-color 0.7s ease,
+        opacity 0.7s ease;
+}
+html.rest-mode {
+    filter: sepia(20%) brightness(95%);
+    transition: filter 0.7s ease;
 }

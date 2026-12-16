@@ -43,8 +43,8 @@ body.dark-mode {
     --outline-button-focus: var(--blanco);
     --bg-header-icon-hover: var(--azul4);
     --bg-button-close: rgba(129, 129, 129, 0.3);
-    --bg-aside-button-hover: rgba(0, 0, 0, 0.1);
-    --aside-button-icon: var(--celeste2);
+    --bg-aside-button-hover: rgba(0, 0, 0, 0.15);
+    --aside-button-icon: rgba(0, 0, 0, 0.3);
     --bg-scroll-button: var(--azul4);
     --bg-scroll-button-hover: var(--azul3);
     --arrow-button-scroll: var(--celeste6);
@@ -367,23 +367,8 @@ body.code-mode iframe {
 }
 
 /* ==========================================
-    MODO DESCANSO
+    MODO ESCALA DE GRISES
 ========================================== */
-html.rest-mode::after {
-    z-index: 600;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100vw;
-    height: 100vh;
-    background-color: rgba(255, 162, 0, 0.233);
-    content: "";
-    pointer-events: none;
-    transition:
-        background-color 0.7s ease,
-        opacity 0.7s ease;
-}
-html.rest-mode {
-    filter: sepia(20%) brightness(95%);
-    transition: filter 0.7s ease;
+html.grayscale-mode {
+    filter: grayscale(100%) !important;
 }

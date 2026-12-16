@@ -94,7 +94,6 @@ CE-IPET424/
 │   ├── misc/                                   # Estilos sueltos
 │   │   ├── error.css                               # Página 404 y errores
 │   │   ├── extras.css                              # Easter eggs
-│   │   ├── specific.css                            # Estilos de casos particulares
 │   │   └── subpages.css                            # Subpáginas
 │   ├── modules/                                # Estilos de subpáginas con lógica propia
 │   │   ├── calendar.css                            # Calendario

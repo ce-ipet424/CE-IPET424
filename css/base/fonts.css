@@ -1,6 +1,7 @@
 /* ==========================================
     TIPOGRAFIAS LOCALES
 ========================================== */
+
 /* Nunito (regular) */
 @font-face {
     font-style: normal;
@@ -33,6 +34,7 @@
     font-family: "Nunito";
     font-display: swap;
 }
+
 /* Nunito Sans (regular) */
 @font-face {
     font-style: normal;
@@ -65,6 +67,7 @@
     font-family: "Nunito Sans";
     font-display: swap;
 }
+
 /* Lora (regular) */
 @font-face {
     font-style: normal;
@@ -97,6 +100,7 @@
     font-family: "Lora";
     font-display: swap;
 }
+
 /* Atkinson Hyperlegible (regular) */
 @font-face {
     font-style: normal;
@@ -129,6 +133,7 @@
     font-family: "Atkinson Hyperlegible";
     font-display: swap;
 }
+
 /* JetBrains Mono (regular) */
 @font-face {
     font-style: normal;

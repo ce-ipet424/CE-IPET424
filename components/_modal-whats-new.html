@@ -1,14 +1,18 @@
 <div id="modal-whats-new" class="modal-whats-new modal hidden">
-    <div id="whats-new-card" class="modal-card whats-new-card" data-random-gradient>
-        <div id="whats-new-header" class="modal-header whats-new-header">
+    <div id="modal-whats-new-card" class="modal-card modal-whats-new-card" data-random-gradient>
+        <div id="modal-whats-new-header" class="modal-header modal-whats-new-header">
             <h2>✨ ¡Novedades en el sitio!</h2>
-            <span id="whats-new-version" class="whats-new-version" data-version="version">alpha</span>
+            <span id="modal-whats-new-version" class="modal-whats-new-version" data-version="version">alpha</span>
         </div>
-        <div id="whats-new-body" class="modal-body whats-new-body">
-            <!-- Acá se inyectan dinámicamente las novedades del changelog -->
+        <div id="modal-whats-new-body" class="modal-body modal-whats-new-body">
             <p class="loading-text">Cargando novedades...</p>
         </div>
-        <button id="button-close-whats-new" class="button-close-whats-new button-close-modal button">
+        <button
+            type="button"
+            id="button-close-whats-new"
+            aria-label="Cerrar ventana de novedades"
+            class="button-close-whats-new button-close-modal button"
+        >
             ¡Entendido!
         </button>
     </div>

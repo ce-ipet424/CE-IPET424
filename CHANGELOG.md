@@ -4,6 +4,62 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.59.0-alpha - Versión Principal (15/12/26)
+
+Actualización de Accesibilidad, Clases y Reordenamiento
+
+ACCESIBILIDAD
+
+- Se agregó TITLE, ALT, ARIA-LABEL y ARIA-HIDDEN a casi todos los elementos interactivos que antes no tenían (botones, imágenes, logos, etc), con el objetivo de mejorar la accesibilidad web. Se quitaron algunos TITLE o ALT redundantes/innecesarios.
+
+TIPOGRAFÍA Y FUENTES
+
+- El elemento html ahora tiene tamaño de fuente dinámico con la función Clamp, variando desde 12 hasta 15px dependiendo el tamaño de la pantalla
+- Se modificó el funcionamiento de `font-size.js` para modificar la escala de fuente en lugar del valor de la fuente (y que de esa forma sea adaptable a esta nueva función de Clamp)
+
+CAMBIOS VISUALES
+
+- Los logos del header ahora son más pequeños y ya no tienen `loading="lazy"`
+- Menor separación entre los elementos del header, y se modificó el ancho de las columnas
+- El título de la web ahora tiene menos espaciado entre letras
+- Se invirtió el triángulo del botón de Abrir Panel de Widgets
+- Se modificó el texto de placeholder del widget de Día cuando no hay ninguna efeméride
+- La animación de aparición de tarjetas ahora dura 0.3s en vez de 0.4s
+- Ahora el color de hover del botón del aside es oscuro transparente en lugar de con un color definido (igual que el ícono)
+- Se modificaron las propiedades de las barras de scroll para adaptarse a navegadores modernos
+- La barra de scroll es más angosta
+- Los iconos del Quick Nav son un poco más pequeños
+- Nuevo fondo del hero para el tema navideño
+- El banner de sin conexión ahora tiene un nuevo icono se advertencia (insertado como un elemento ::before)
+    - El icono se encuentra en la nueva carpeta `assets/img/icons/banners/`
+- Nuevo estilo para el input de "Subir Archivo", similar a `button-small`
+
+CLASES E IDS (HTML - CSS)
+
+- Se renombraron casi todas las clases e ids de los componentes (footer, header, asides, modales, quick-nav y pdf-reader)
+  incluyendo sus elementos internos. También se renombraron las clases e ids del loader, página 404 y las herramientas. - Los cambios principalmente se enfocan en que todas las clases inlcuyan el elemento principal al inicio, para mayor claridad y evitar tanta diversidad de clases. Asimismo, mayor coherencia en los archivos css
+
+LIMPIEZA Y REORDENAMIENTO DE CÓDIGO
+
+- La función de obtener el tiempo atmosférico de VD fue movida de `buttons.js` a `widgets.js` para mayor coherencia
+- Las propiedades de ::selection ahora se encuentran en `typography.css`
+- Los estilos del modo descanso ahora se encuentran en `accessibility.css`
+- Los estilos del modo escala de grises ahora se encuentran en `themes.css`
+- Se eliminó el código restante de la barra de progreso de lectura
+- Se eliminaron propiedades redundantes o innecesarias de css
+- Se eliminaron muchísimos espacios en todos los archivos css y js
+- Se reordenaron muchas propiedades y selectores css, y se agregaron muchos comentarios de separación
+- Se eliminó la función para estilizar o remplazar las imágenes de enlaces rotos (`main.js`) y los estilos correspondientes en `errors.css`
+- Se eliminó `specific.css` y el contenido se movió a otros archivos
+- Se actualizó humans, el readme y el árbol de carpetas
+
+OTROS
+
+- La carpeta `widget/` ahora es `widgets/`
+- El botón de "Volver Arriba" ahora se encuentra en el footer en lugar de en cada página
+
+---
+
 ## v0.58.0-alpha - Versión Principal (11/12/26)
 
 Actualización de SEO y Metadatos

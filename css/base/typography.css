@@ -38,6 +38,10 @@ h6 {
 .text:hover {
     cursor: var(--text);
 }
+::selection {
+    background-color: var(--bg-selection);
+    color: var(--text-selection);
+}
 
 @media (min-width: 1024px) {
     .text {

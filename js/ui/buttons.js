@@ -3,6 +3,35 @@
 ========================================== */
 import { playSound } from "../utils/sound.js";
 
+function getAsideLabels(aside, isOpen) {
+    const id = aside?.id || "";
+    if (id === "aside-news") {
+        return {
+            ariaLabel: isOpen ? "Cerrar panel de novedades" : "Abrir panel de novedades",
+            title: isOpen ? "Cerrar panel" : "Abrir panel",
+        };
+    }
+    if (id === "aside-widgets") {
+        return {
+            ariaLabel: isOpen ? "Cerrar panel de widgets" : "Abrir panel de widgets",
+            title: isOpen ? "Cerrar panel" : "Abrir panel",
+        };
+    }
+    return {
+        ariaLabel: isOpen ? "Cerrar panel lateral" : "Abrir panel lateral",
+        title: isOpen ? "Cerrar panel" : "Abrir panel",
+    };
+}
+
+function syncAsideToggle(aside, buttonToggle, isOpen) {
+    if (!buttonToggle) return;
+    const { ariaLabel, title } = getAsideLabels(aside, isOpen);
+    buttonToggle.classList.toggle("open", isOpen);
+    buttonToggle.setAttribute("aria-expanded", String(isOpen));
+    buttonToggle.setAttribute("aria-label", ariaLabel);
+    buttonToggle.setAttribute("title", title);
+}
+
 export function initButtons() {
     // Botón de copiar enlace con feedback toast
     document.addEventListener("click", (e) => {
@@ -11,7 +40,7 @@ export function initButtons() {
                 const toastCopied = document.getElementById("toast-copied-link");
                 if (toastCopied) {
                     toastCopied.classList.add("visible");
-                    // Reprodúcí el sonido del Toast justo al mostrar el cartel
+                    // Reproducí el sonido del Toast justo al mostrar el cartel
                     playSound("toast.mp3", 0.3);
                     setTimeout(() => toastCopied.classList.remove("visible"), 3500);
                 }
@@ -24,14 +53,11 @@ export function initButtons() {
         // Obtenemos una clave única basada en el ID (o una clase si no tiene ID)
         const asideKey = `asideState_${aside.id || aside.classList[1]}`;
         const savedState = localStorage.getItem(asideKey);
-        // Si estaba guardado como 'open', restauramos la clase .open en el aside y su botón
-        if (savedState === "open") {
-            aside.classList.add("open");
-            const buttonToggle = aside.querySelector(".aside-button-toggle");
-            if (buttonToggle) {
-                buttonToggle.classList.add("open");
-            }
-        }
+        const isOpen = savedState === "open";
+        const buttonToggle = aside.querySelector(".aside-button-toggle");
+        // Restauramos estado visual y atributos de accesibilidad iniciales
+        aside.classList.toggle("open", isOpen);
+        syncAsideToggle(aside, buttonToggle, isOpen);
     });
     document.addEventListener("click", (e) => {
         const buttonToggle = e.target.closest(".aside-button-toggle");
@@ -39,12 +65,10 @@ export function initButtons() {
             const currentAside = buttonToggle.closest(".aside-drawer");
             if (currentAside) {
                 // Alternamos la clase .open
-                currentAside.classList.toggle("open");
-                buttonToggle.classList.toggle("open");
+                const isOpen = currentAside.classList.toggle("open");
+                syncAsideToggle(currentAside, buttonToggle, isOpen);
                 // Clave única para localStorage
                 const asideKey = `asideState_${currentAside.id || currentAside.classList[1]}`;
-                const isOpen = currentAside.classList.contains("open");
-                // Guardamos el estado 'open' o 'closed'
                 localStorage.setItem(asideKey, isOpen ? "open" : "closed");
             }
         }
@@ -70,12 +94,15 @@ export function initButtons() {
     const buttonToggleCustomize = document.getElementById("button-toggle-customize");
     const customizePanel = document.getElementById("customize-panel");
     if (buttonToggleCustomize && customizePanel) {
+        const initiallyOpen = customizePanel.style.display === "grid";
+        buttonToggleCustomize.setAttribute("aria-expanded", String(initiallyOpen));
+        buttonToggleCustomize.setAttribute("aria-controls", "customize-panel");
         buttonToggleCustomize.addEventListener("click", () => {
-            // Verificamos si actualmente está visible
             const isVisible = customizePanel.style.display === "grid";
-            // Si está visible lo ocultamos, si está oculto lo mostramos como "flex"
             customizePanel.style.display = isVisible ? "none" : "grid";
-            buttonToggleCustomize.textContent = isVisible ? "Abrir opciones" : "Cerrar opciones";
+            const nextState = !isVisible;
+            buttonToggleCustomize.textContent = nextState ? "Cerrar opciones" : "Abrir opciones";
+            buttonToggleCustomize.setAttribute("aria-expanded", String(nextState));
         });
     }
     // Botón de compartir sitio
@@ -86,7 +113,6 @@ export function initButtons() {
             title: "Centro de Estudiantes IPET N° 424",
             text: "¡Entrá a la web oficial del Centro de Estudiantes del IPET 424 para ver las novedades, proyectos y trámites!",
             url: window.location.href,
-            s,
         };
         // Si el navegador soporta el menú nativo de compartir
         if (navigator.share) {
@@ -98,36 +124,11 @@ export function initButtons() {
         } else {
             // FALLBACK PARA COMPUS VIEJAS: Copia el enlace y muestra el Toast
             navigator.clipboard.writeText(shareData.url);
-            const toast = document.getElementById("toast-copied");
+            const toast = document.getElementById("toast-copied-link");
             if (toast) {
                 toast.classList.add("visible");
                 setTimeout(() => toast.classList.remove("visible"), 2500);
             }
         }
     });
-}
-
-export async function getVillaDoloresWeather() {
-    const lat = -31.9458;
-    const lon = -65.1883;
-    const url = `https://api.open-meteo.com/v1/forecast?latitude=${lat}&longitude=${lon}&current_weather=true`;
-    try {
-        const res = await fetch(url);
-        const data = await res.json();
-        const temp = Math.round(data.current_weather.temperature);
-        const code = data.current_weather.weathercode;
-        const tempEl = document.getElementById("weather-temp");
-        const iconEl = document.getElementById("weather-icon");
-        if (tempEl) tempEl.textContent = `${temp}°C`;
-        if (iconEl) iconEl.textContent = getWeatherIcon(code);
-    } catch (error) {
-        console.warn("No se pudo cargar el clima", error);
-    }
-    function getWeatherIcon(code) {
-        if (code === 0) return "☀️";
-        if (code >= 1 && code <= 3) return "⛅";
-        if (code >= 51 && code <= 67) return "🌧️";
-        if (code >= 95) return "⛈️";
-        return "☁️";
-    }
 }

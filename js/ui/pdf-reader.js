@@ -2,41 +2,63 @@
     MODO LECTURA DE PDFS INTEGRADO
 ========================================== */
 export function initPdfReader() {
-    const overlay = document.getElementById("pdf-modal-overlay");
+    const overlay = document.getElementById("pdf-reader-overlay");
+    const modalCard = overlay ? overlay.querySelector(".pdf-reader-card") : null;
     const iframe = document.getElementById("pdf-iframe");
-    const titleSpan = document.getElementById("pdf-modal-title");
-    const closeButton = document.getElementById("pdf-modal-close");
-    const copyButton = document.getElementById("pdf-button-copy");
-    const expandButton = document.getElementById("pdf-button-expand");
-    const modalContainer = document.querySelector(".pdf-modal-container");
+    const titleSpan = document.getElementById("pdf-reader-title");
+    const closeButton = document.getElementById("pdf-reader-button-close");
+    const copyButton = document.getElementById("pdf-reader-button-copy");
+    const expandButton = document.getElementById("pdf-reader-button-expand");
     if (!overlay || !iframe) {
         return;
+    }
+    let lastTrigger = null;
+    // Estado inicial coherente de accesibilidad
+    overlay.setAttribute("aria-hidden", overlay.classList.contains("hidden") ? "true" : "false");
+    function openPdfModal(pdfUrl, pdfTitle, triggerEl) {
+        lastTrigger = triggerEl || null;
+        iframe.src = pdfUrl;
+        if (titleSpan) {
+            titleSpan.textContent = pdfTitle;
+        }
+        overlay.classList.remove("hidden");
+        overlay.setAttribute("aria-hidden", "false");
+        if (closeButton) {
+            closeButton.focus();
+        }
+    }
+    function closePdfModal() {
+        overlay.classList.add("hidden");
+        overlay.setAttribute("aria-hidden", "true");
+        iframe.src = ""; // Limpiamos el iframe para liberar memoria
+        if (modalCard) {
+            modalCard.classList.remove("expanded");
+        }
+        if (expandButton) {
+            expandButton.textContent = "⤢ Expandir";
+            expandButton.setAttribute("aria-label", "Expandir visor");
+        }
+        if (lastTrigger && typeof lastTrigger.focus === "function") {
+            lastTrigger.focus();
+            lastTrigger = null;
+        }
     }
     // Escuchamos clics globales en la página para ambos atributos posibles
     document.addEventListener("click", (e) => {
         const trigger = e.target.closest("[data-pdf-url], [data-pdf-reader]");
         if (!trigger) return;
-        // FRENAMOS por completo la navegación por defecto del navegador
+        // Frenamos por completo la navegación por defecto del navegador
         e.preventDefault();
-        // Obtenemos la URL ya sea desde href (si es un <a>) o desde data-pdf-url (si es un <button>)
-        const pdfUrl = trigger.href || trigger.dataset.pdfUrl;
+        const pdfUrl = trigger.getAttribute("href") || trigger.dataset.pdfUrl;
         const pdfTitle = trigger.dataset.pdfTitle || "Documento PDF";
         if (!pdfUrl) return;
-        console.log("📄 Abriendo PDF en modo lectura:", pdfUrl);
-        // Inyectamos la URL en el iframe y mostramos el modal flotante
-        iframe.src = pdfUrl;
-        titleSpan.textContent = pdfTitle;
-        overlay.classList.remove("hidden");
+        console.log("Abriendo PDF en modo lectura:", pdfUrl);
+        openPdfModal(pdfUrl, pdfTitle, trigger);
     });
-    // Función para cerrar el visor modal
-    function closePdfModal() {
-        overlay.classList.add("hidden");
-        iframe.src = ""; // Limpiamos el iframe para liberar memoria
-    }
     if (closeButton) {
         closeButton.addEventListener("click", closePdfModal);
     }
-    // Cerrar haciendo clic en el fondo oscuro
+    // Cerrar haciendo clic en el fondo oscuro (fuera de .pdf-reader-card)
     overlay.addEventListener("click", (e) => {
         if (e.target === overlay) {
             closePdfModal();
@@ -52,7 +74,7 @@ export function initPdfReader() {
         copyButton.addEventListener("click", () => {
             const pdfUrl = iframe.src;
             if (!pdfUrl) return;
-            // Copia la URL absoluta al portapapeles
+            // Copiamos la URL al portapapeles
             navigator.clipboard
                 .writeText(pdfUrl)
                 .then(() => {
@@ -66,11 +88,12 @@ export function initPdfReader() {
                 });
         });
     }
-    if (expandButton && modalContainer) {
+    if (expandButton && modalCard) {
         expandButton.addEventListener("click", () => {
-            modalContainer.classList.toggle("expanded");
-            const isExpanded = modalContainer.classList.contains("expanded");
+            modalCard.classList.toggle("expanded");
+            const isExpanded = modalCard.classList.contains("expanded");
             expandButton.textContent = isExpanded ? "🗗 Restaurar" : "⤢ Expandir";
+            expandButton.setAttribute("aria-label", isExpanded ? "Restaurar tamaño del visor" : "Expandir visor");
         });
     }
 }

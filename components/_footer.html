@@ -6,7 +6,6 @@
                     src="assets/img/logos/full/light.png"
                     id="footer-logo"
                     class="footer-logo"
-                    title="Logo completo del Centro de Estudiantes"
                     alt="Logo completo del Centro de Estudiantes"
                     loading="lazy"
                 />
@@ -16,36 +15,43 @@
                 Sitio desarrollado por y para estudiantes.<br /><span data-version="label">alpha</span>
             </p>
         </div>
-
         <div id="footer-links-social" class="footer-links-social">
             <span class="footer-column-title">Contacto</span>
             <a
                 href="https://www.instagram.com/ceipet424/"
                 target="_blank"
                 rel="noopener"
+                title="Abrir en una pestaña nueva"
                 class="footer-link footer-link-instagram"
             >
                 @ce.ipet424
             </a>
-            <a href="mailto:ceipet424@gmail.com" target="_blank" rel="noopener" class="footer-link footer-link-email">
+            <a
+                href="mailto:ceipet424@gmail.com"
+                target="_blank"
+                title="Abrir en una pestaña nueva"
+                rel="noopener"
+                class="footer-link footer-link-email"
+            >
                 ceipet424@gmail.com
             </a>
             <a
                 href="https://maps.app.goo.gl/sc45qfdvuMjJbHG78"
                 target="_blank"
                 rel="noopener"
+                title="Abrir en una pestaña nueva"
                 class="footer-link footer-link-location"
             >
                 20 de Junio 201, B° Porvenir
             </a>
         </div>
-
         <div id="footer-links-project" class="footer-links-project">
             <span class="footer-column-title">Proyecto</span>
             <a
                 href="https://github.com/ce-ipet424/CE-IPET424"
                 target="_blank"
                 rel="noopener"
+                title="Abrir en una pestaña nueva"
                 class="footer-link footer-link-source"
             >
                 Repositorio GitHub
@@ -54,23 +60,36 @@
                 href="https://github.com/ce-ipet424/CE-IPET424/blob/main/CHANGELOG.md"
                 target="_blank"
                 rel="noopener"
+                title="Abrir en una pestaña nueva"
                 class="footer-link footer-link-changelog"
             >
                 Novedades y Cambios
             </a>
-            <a href="creditos.html" target="_blank" rel="noopener" class="footer-link footer-link-credits">
+            <a
+                href="creditos.html"
+                target="_blank"
+                rel="noopener"
+                title="Abrir en una pestaña nueva"
+                class="footer-link footer-link-credits"
+            >
                 Créditos
             </a>
         </div>
-
         <div id="footer-links-legal" class="footer-links-legal">
             <span class="footer-column-title">Legal</span>
-            <a href="terminos.html" target="_blank" rel="noopener" class="footer-link footer-link-terms">
+            <a
+                href="terminos.html"
+                target="_blank"
+                title="Abrir en una pestaña nueva"
+                rel="noopener"
+                class="footer-link footer-link-terms"
+            >
                 Términos y Condiciones
             </a>
             <a
                 href="https://github.com/ce-ipet424/CE-IPET424/blob/main/.github/CODE_OF_CONDUCT.md"
                 target="_blank"
+                title="Abrir en una pestaña nueva"
                 rel="noopener"
                 class="footer-link footer-link-conduct"
             >
@@ -80,18 +99,44 @@
                 href="https://github.com/ce-ipet424/CE-IPET424/blob/main/LICENSE"
                 target="_blank"
                 rel="noopener"
+                title="Abrir en una pestaña nueva"
                 class="footer-link footer-link-license"
             >
                 Licencia MIT
             </a>
         </div>
     </div>
-
-    <div id="toast-copied-link" class="toast toast-copied-link">¡Enlace copiado al portapapeles!</div>
-    <div id="toast-update" class="toast toast-update">
+    <button
+        type="button"
+        class="button-round button-scroll-top"
+        id="button-scroll-top"
+        title="Volver arriba"
+        aria-label="Volver arriba"
+    >
+        ↑
+    </button>
+    <div id="toast-copied-link" class="toast toast-copied-link" role="status" aria-live="polite">
+        ¡Enlace copiado al portapapeles!
+    </div>
+    <div id="toast-update" class="toast toast-update" role="status" aria-live="polite">
         <span class="toast-update-text">¡Nueva versión disponible!</span>
-        <button id="button-reload-page" class="button button-small button-reload-page">Reiniciar</button>
-        <button id="button-close-update" class="toast-close-button" aria-label="Cerrar notificación">✕</button>
+        <button
+            type="button"
+            id="button-reload-page"
+            class="button button-small button-reload-page"
+            aria-label="Reiniciar página"
+        >
+            Reiniciar
+        </button>
+        <button
+            type="button"
+            id="button-close-update"
+            class=".button-close-toast"
+            title="Cerrar"
+            aria-label="Cerrar notificación"
+        >
+            ✕
+        </button>
     </div>
     <p id="footer-copyright" class="text footer-copyright">
         &copy; <span id="footer-copyright-year">2026</span> Centro de Estudiantes IPET N° 424 Villa Dolores. Todos los

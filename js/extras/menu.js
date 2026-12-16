@@ -30,7 +30,7 @@ export function initMenu() {
             emptyClicks = 0;
             rightClicks = 0;
         }, 1500);
-        if (emptyClicks >= 10 || rightClicks >= 6) {
+        if (emptyClicks >= 15 || rightClicks >= 12) {
             emptyClicks = 0;
             rightClicks = 0;
             clearTimeout(clickResetTimer);
@@ -51,7 +51,7 @@ export function initMenu() {
             position: "fixed",
             bottom: "20px",
             right: "20px",
-            backgroundColor: "#0088ff",
+            backgroundColor: "#012eab",
             color: "#d4f2fd",
             padding: "1rem 1.5rem",
             borderRadius: "1.5rem",
