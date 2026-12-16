@@ -76,6 +76,23 @@ OTROS
 - Se corrigieron unas rutas en el desusado `manifest.json`
 - Se actualizó humans
 
+### v0.59.3-alpha (15/12/26)
+
+- Las tarjetas de Modal del header ahora miden 40% de ancho en pc
+- Las tarjetas de Modal ahora miden 85% de ancho y 60% de alto en celular
+- Las tarjetas de Header y Footer ahora miden 97% en celular
+- Las tarjetas de Nav y Content ahora miden 95% en celular
+- Estas tarjetas ahora tienen `width: 100%`
+- `_header.html` ahora tiene dos contenedores: uno para el contenido de pc (actual) y otro para el contenido de celular (mobile, futuro)
+    - El contenedor de celular de momento incluye un título abreviado, el logo del C.E. y tres botones: búsqueda, ajustes y menú
+- El footer ahora tiene 2 columnas en celular (logo junto a Contacto, y Proyecto junto a Legal)
+- La versión ya no tiene salto de línea: se encuentra junto al texto
+- Se renombró `header-logo-container` a `header-pc-content`
+- Nuevo icono `assets/img/icons/header/button-menu.svg`
+- Se movió un estilo inline en el widget de efeméride, al archivo css correspondiente
+- Se movieron algunas reglas responsive
+- Se corrigió el id el botón de cerrar toast
+
 ---
 
 ## v0.58.0-alpha - Versión Principal (11/12/26)
