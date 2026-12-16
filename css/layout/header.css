@@ -1,10 +1,8 @@
 /* ==========================================================================
-    HEADER: LOGOS, TÍTULO, MENÚES DESPLEGABLES, BOTONES Y MODALES
+    HEADER — BASE (ESTILOS GENERALES, VISUALES Y DE MODALES)
 ========================================================================== */
 
-/* ==========================================
-    1. CONTENEDOR Y TARJETA PRINCIPAL
-========================================== */
+/* --- 1. Contenedor y tarjeta principal --- */
 .header-container {
     z-index: 200;
     position: sticky;
@@ -28,9 +26,7 @@
     display: none;
 }
 
-/* ==========================================
-    2. LOGOS Y TÍTULOS INSTITUCIONALES
-========================================== */
+/* --- 2. Logos y títulos institucionales --- */
 .header-logo {
     width: auto;
     height: 3rem;
@@ -65,319 +61,225 @@
     text-transform: uppercase;
 }
 
-/* ==========================================
-    3. NAVEGACIÓN PRINCIPAL, DROPDOWNS E ICONOS (BASE MÓVIL)
-========================================== */
+/* --- 3. Navegación, desplegables, botones de iconos y animaciones --- */
 .header-nav-grid,
 .header-icons-grid {
     display: none;
 }
-
-/* ==========================================
-    4. DISEÑO ESCRITORIO (>= 1024px)
-========================================== */
-@media (min-width: 1024px) {
-    .header-mobile-content {
-        display: none;
-    }
-    .header-pc-content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        width: 100%;
-        gap: var(--space-2xs);
-    }
-    .header-container {
-        width: 100%;
-    }
-    .header-card {
-        width: 100%;
-        max-width: 98%;
-    }
-    .header-pc-content {
-        display: grid !important;
-        grid-template-columns: 4rem 4rem repeat(3, auto);
-        align-items: center;
-        gap: var(--space-base);
-    }
-    .header-logo {
-        height: 4.2rem;
-    }
-    .header-escudo-ipet {
-        display: block;
-    }
-    .header-titles-content {
-        text-align: left;
-    }
-    .header-title {
-        text-transform: uppercase;
-    }
-    .header-subtitle {
-        display: block;
-    }
-    /* --- Menú de navegación --- */
-    .header-nav-grid {
-        display: grid;
-        grid-template-columns: repeat(3, auto);
-        justify-content: center;
-        gap: var(--space-2xs);
-    }
-    .header-nav-button {
-        display: flex;
-        align-items: center;
-        gap: 0.25rem;
-        border: none;
-        background: transparent;
-        color: var(--link);
-        font-weight: bold;
-        font-size: var(--fs-base);
-        cursor: var(--pointer);
-        transition: var(--transition-fast);
-    }
-    .header-nav-button:hover {
-        color: var(--link-hover);
-    }
-    .header-nav-button-arrow {
-        display: inline-block;
-        font-size: var(--fs-base);
-        opacity: 0.7;
-        transition:
-            transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
-            opacity 0.22s ease;
-    }
-    /* --- Desplegables con animación suave --- */
-    .header-dropdown {
-        position: relative;
-        padding: var(--space-xs);
-        border-radius: var(--radius-sm);
-        background-color: var(--bg-widget);
-        transition: var(--transition-button);
-    }
-    .header-dropdown:hover,
-    .header-dropdown:focus-within {
-        background-color: var(--bg-widget-hover);
-    }
-    .header-dropdown:hover .header-nav-button-arrow,
-    .header-dropdown:focus-within .header-nav-button-arrow {
-        transform: rotate(180deg);
-        opacity: 1;
-    }
-    .header-dropdown-content {
-        display: block;
-        visibility: hidden;
-        z-index: 300;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        min-width: 11rem;
-        padding: 6px 0;
-        transform: translateY(-6px) scale(0.98);
-        transform-origin: top left;
-        border-radius: var(--radius-sm);
-        background: var(--bg-base);
-        box-shadow: var(--shadow-section-card-hover);
-        opacity: 0;
-        pointer-events: none;
-        transition:
-            opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1),
-            transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
-            visibility 0s linear 0.22s;
-    }
-    .header-dropdown:hover .header-dropdown-content,
-    .header-dropdown:focus-within .header-dropdown-content {
-        visibility: visible;
-        transform: translateY(0) scale(1);
-        opacity: 1;
-        pointer-events: auto;
-        transition:
-            opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1),
-            transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
-            visibility 0s linear 0s;
-    }
-    .header-nav-link {
-        display: block;
-        padding: 6px 12px;
-        font-size: var(--fs-base);
-        text-decoration: none;
-        white-space: nowrap;
-        transition:
-            background-color 0.18s ease,
-            transform 0.18s ease;
-    }
-    .header-nav-link:hover {
-        transform: translateX(3px);
-        background: var(--bg-widget);
-    }
-
-    /* ==========================================
-    ÍCONOS DE ENLACES EN DROPDOWNS DEL HEADER
-    ========================================== */
-    .header-dropdown-content .header-nav-link {
-        display: flex;
-        align-items: center;
-        gap: 0.55rem;
-    }
-    .header-dropdown-content .header-nav-link::before {
-        flex-shrink: 0;
-        width: 1.3rem;
-        height: 1.3rem;
-        background-color: currentColor;
-        content: "";
-        mask-position: center;
-        mask-repeat: no-repeat;
-        mask-size: contain;
-        transition:
-            transform 0.18s ease,
-            opacity 0.18s ease;
-    }
-    .header-dropdown-content .header-nav-link:hover::before {
-        transform: scale(1.1);
-        opacity: 1;
-    }
-
-    /* --- INICIO --- */
-    .header-dropdown-content .header-nav-link[href="index.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-inicio.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="noticias.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-noticias.svg");
-    }
-    /* --- ESCUELA --- */
-    .header-dropdown-content .header-nav-link[href="escuela.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-escuela.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="tramites.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-tramites.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="examenes-coloquios.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-examenes-coloquios.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="horarios.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-horarios.svg");
-    }
-    /* --- NOSOTROS --- */
-    .header-dropdown-content .header-nav-link[href="nosotros.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-nosotros.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="proyectos.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-proyectos.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="contacto.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-contacto.svg");
-    }
-    /* --- RECURSOS --- */
-    .header-dropdown-content .header-nav-link[href="recursos.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-recursos.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="herramientas.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-herramientas.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="feriados-y-efemerides.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-feriados-y-efemerides.svg");
-    }
-    /* --- UTILIDADES --- */
-    .header-dropdown-content .header-nav-link[href="calendario.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-calendario.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="generador-qr.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-generador-qr.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="editor-texto.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-editor-texto.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="transcriptores.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-transcriptores.svg");
-    }
-    /* --- PROYECTO --- */
-    .header-dropdown-content .header-nav-link[href="proyecto-web.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-proyecto-web.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="creditos.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-creditos.svg");
-    }
-    .header-dropdown-content .header-nav-link[href="aviso-legal.html"]::before {
-        mask-image: url("../../assets/img/icons/header/nav-aviso-legal.svg");
-    }
-
-    /* --- Cuadrícula de iconos rápidos --- */
-    .header-icons-grid {
-        display: grid !important;
-        grid-template-rows: repeat(2, 2.2rem);
-        grid-template-columns: auto 2.2rem 2.2rem 2.2rem;
-        align-items: center;
-        justify-content: start;
-    }
-    .header-icon-button {
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        width: 2.4rem;
-        height: 2.4rem;
-        border-radius: var(--radius-full);
-        background-color: transparent;
-        cursor: var(--pointer);
-        transition: var(--transition-button);
-    }
-    #header-button-search {
-        grid-row: span 2;
-        align-self: center;
-        justify-self: center;
-        width: 3.4rem;
-        height: 3.4rem;
-    }
-    .header-icon-button:hover {
-        transform: scale(1.08);
-        background-color: var(--bg-header-icon-hover);
-    }
-    .header-icon-button:active {
-        transform: scale(1.06);
-        background-color: var(--bg-header-icon-hover);
-    }
-
-    /* ==========================================
-    ANIMACIÓN MEJORADA PARA ICONOS DEL HEADER
-    ========================================== */
-    @media (min-width: 1024px) {
-        .header-icon-button img {
-            transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
-        }
-        /* Base sutil al pasar por cualquier icono */
-        .header-icon-button:hover img,
-        .header-icon-button:focus-visible img {
-            transform: scale(1.12) translateY(-1px);
-        }
-        /* Toques específicos por botón para que no hagan todos lo mismo */
-        #header-button-search:hover img,
-        #header-button-search:focus-visible img {
-            transform: scale(1.14) rotate(-8deg);
-        }
-        #header-button-settings:hover img,
-        #header-button-settings:focus-visible img {
-            transform: scale(1.1) rotate(45deg);
-        }
-        #header-button-info:hover img,
-        #header-button-info:focus-visible img {
-            transform: scale(1.14) translateY(-2px);
-        }
-        #header-button-themes:hover img,
-        #header-button-themes:focus-visible img {
-            transform: scale(1.14) rotate(12deg);
-        }
-        #header-button-share:hover img,
-        #header-button-share:focus-visible img {
-            transform: scale(1.12) translate(1.5px, -1.5px);
-        }
-        /* Al presionar, un clic firme y natural */
-        .header-icon-button:active img {
-            transform: scale(0.94);
-            transition-duration: 0.1s;
-        }
-    }
+.header-nav-button {
+    display: flex;
+    align-items: center;
+    gap: 0.25rem;
+    border: none;
+    background: transparent;
+    color: var(--link);
+    font-weight: bold;
+    font-size: var(--fs-base);
+    cursor: var(--pointer);
+    transition: var(--transition-fast);
+}
+.header-nav-button:hover {
+    color: var(--link-hover);
+}
+.header-nav-button-arrow {
+    display: inline-block;
+    font-size: var(--fs-base);
+    opacity: 0.7;
+    transition:
+        transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        opacity 0.22s ease;
+}
+.header-dropdown {
+    position: relative;
+    padding: var(--space-xs);
+    border-radius: var(--radius-sm);
+    background-color: var(--bg-widget);
+    transition: var(--transition-button);
+}
+.header-dropdown:hover,
+.header-dropdown:focus-within {
+    background-color: var(--bg-widget-hover);
+}
+.header-dropdown:hover .header-nav-button-arrow,
+.header-dropdown:focus-within .header-nav-button-arrow {
+    transform: rotate(180deg);
+    opacity: 1;
+}
+.header-dropdown-content {
+    display: block;
+    visibility: hidden;
+    z-index: 300;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 6px 0;
+    transform: translateY(-6px) scale(0.98);
+    transform-origin: top left;
+    border-radius: var(--radius-sm);
+    background: var(--bg-base);
+    box-shadow: var(--shadow-section-card-hover);
+    opacity: 0;
+    pointer-events: none;
+    transition:
+        opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 0.22s;
+}
+.header-dropdown:hover .header-dropdown-content,
+.header-dropdown:focus-within .header-dropdown-content {
+    visibility: visible;
+    transform: translateY(0) scale(1);
+    opacity: 1;
+    pointer-events: auto;
+    transition:
+        opacity 0.2s cubic-bezier(0.22, 1, 0.36, 1),
+        transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
+        visibility 0s linear 0s;
+}
+.header-nav-link {
+    display: block;
+    padding: 6px 12px;
+    font-size: var(--fs-base);
+    text-decoration: none;
+    white-space: nowrap;
+    transition:
+        background-color 0.18s ease,
+        transform 0.18s ease;
+}
+.header-nav-link:hover {
+    transform: translateX(3px);
+    background: var(--bg-widget);
+}
+.header-dropdown-content .header-nav-link {
+    display: flex;
+    align-items: center;
+    gap: 0.55rem;
+}
+.header-dropdown-content .header-nav-link::before {
+    flex-shrink: 0;
+    background-color: currentColor;
+    content: "";
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    transition:
+        transform 0.18s ease,
+        opacity 0.18s ease;
+}
+.header-dropdown-content .header-nav-link:hover::before {
+    transform: scale(1.1);
+    opacity: 1;
 }
 
-/* ==========================================
-    5. MODAL GLOBAL Y CONTENEDORES DE OPCIONES
-========================================== */
+/* --- Íconos con mask-image en dropdowns --- */
+.header-dropdown-content .header-nav-link[href="index.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-inicio.svg");
+}
+.header-dropdown-content .header-nav-link[href="noticias.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-noticias.svg");
+}
+.header-dropdown-content .header-nav-link[href="escuela.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-escuela.svg");
+}
+.header-dropdown-content .header-nav-link[href="tramites.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-tramites.svg");
+}
+.header-dropdown-content .header-nav-link[href="examenes-coloquios.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-examenes-coloquios.svg");
+}
+.header-dropdown-content .header-nav-link[href="horarios.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-horarios.svg");
+}
+.header-dropdown-content .header-nav-link[href="nosotros.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-nosotros.svg");
+}
+.header-dropdown-content .header-nav-link[href="proyectos.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-proyectos.svg");
+}
+.header-dropdown-content .header-nav-link[href="contacto.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-contacto.svg");
+}
+.header-dropdown-content .header-nav-link[href="recursos.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-recursos.svg");
+}
+.header-dropdown-content .header-nav-link[href="herramientas.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-herramientas.svg");
+}
+.header-dropdown-content .header-nav-link[href="feriados-y-efemerides.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-feriados-y-efemerides.svg");
+}
+.header-dropdown-content .header-nav-link[href="calendario.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-calendario.svg");
+}
+.header-dropdown-content .header-nav-link[href="generador-qr.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-generador-qr.svg");
+}
+.header-dropdown-content .header-nav-link[href="editor-texto.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-editor-texto.svg");
+}
+.header-dropdown-content .header-nav-link[href="transcriptores.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-transcriptores.svg");
+}
+.header-dropdown-content .header-nav-link[href="proyecto-web.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-proyecto-web.svg");
+}
+.header-dropdown-content .header-nav-link[href="creditos.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-creditos.svg");
+}
+.header-dropdown-content .header-nav-link[href="aviso-legal.html"]::before {
+    mask-image: url("../../assets/img/icons/header/nav-aviso-legal.svg");
+}
+
+.header-icon-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--radius-full);
+    background-color: transparent;
+    cursor: var(--pointer);
+    transition: var(--transition-button);
+}
+.header-icon-button:hover {
+    transform: scale(1.08);
+    background-color: var(--bg-header-icon-hover);
+}
+.header-icon-button:active {
+    transform: scale(1.06);
+    background-color: var(--bg-header-icon-hover);
+}
+.header-icon-button img {
+    transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+.header-icon-button:hover img,
+.header-icon-button:focus-visible img {
+    transform: scale(1.12) translateY(-1px);
+}
+#header-button-search:hover img,
+#header-button-search:focus-visible img {
+    transform: scale(1.14) rotate(-8deg);
+}
+#header-button-settings:hover img,
+#header-button-settings:focus-visible img {
+    transform: scale(1.1) rotate(45deg);
+}
+#header-button-info:hover img,
+#header-button-info:focus-visible img {
+    transform: scale(1.14) translateY(-2px);
+}
+#header-button-themes:hover img,
+#header-button-themes:focus-visible img {
+    transform: scale(1.14) rotate(12deg);
+}
+#header-button-share:hover img,
+#header-button-share:focus-visible img {
+    transform: scale(1.12) translate(1.5px, -1.5px);
+}
+.header-icon-button:active img {
+    transform: scale(0.94);
+    transition-duration: 0.1s;
+}
+
+/* --- 4. Modal global y contenedores de opciones --- */
 .header-modal {
     display: flex;
     position: fixed;
@@ -472,16 +374,7 @@
     gap: var(--space-sm);
 }
 
-@media (min-width: 1024px) {
-    .header-modal-card {
-        max-width: 40%;
-        max-height: 90%;
-    }
-}
-
-/* ==========================================
-    6. MODAL DE BÚSQUEDA
-========================================== */
+/* --- 5. Modal de búsqueda --- */
 .modal-search-content {
     display: flex;
     flex-direction: column;
@@ -558,9 +451,7 @@
     opacity: 0.85;
 }
 
-/* ==========================================
-    7. MODAL DE INFORMACIÓN Y ATAJOS
-========================================== */
+/* --- 6. Modal de información y atajos --- */
 .modal-info-content {
     display: flex;
     flex-direction: column;
@@ -616,9 +507,7 @@
     font-family: inherit;
 }
 
-/* ==========================================
-    8. MODAL DE COMPARTIR Y CÓDIGO QR
-========================================== */
+/* --- 7. Modal de compartir y código QR --- */
 .modal-share-site-qr-wrapper {
     display: flex;
     flex-direction: column;
@@ -647,9 +536,7 @@
     word-break: break-all;
 }
 
-/* ==========================================
-    9. ACCESO A ADMINISTRACIÓN (MODAL HEADER)
-========================================== */
+/* --- 8. Acceso a administración (Modal header) --- */
 .modal-admin-access-form {
     display: flex;
     flex-direction: column;
@@ -674,4 +561,77 @@
     align-self: flex-end;
     margin-top: 0.25rem;
     cursor: var(--pointer);
+}
+
+/* ==========================================================================
+    HEADER — PC (>= 1024px)
+========================================================================== */
+@media (min-width: 1024px) {
+    .header-mobile-content {
+        display: none;
+    }
+    .header-pc-content {
+        display: grid !important;
+        grid-template-columns: 4rem 4rem repeat(3, auto);
+        align-items: center;
+        width: 100%;
+        gap: var(--space-base);
+    }
+    .header-container {
+        width: 100%;
+    }
+    .header-card {
+        width: 100%;
+        max-width: 98%;
+    }
+    .header-logo {
+        height: 4.2rem;
+    }
+    .header-escudo-ipet {
+        display: block;
+    }
+    .header-titles-content {
+        text-align: left;
+    }
+    .header-title {
+        text-transform: uppercase;
+    }
+    .header-subtitle {
+        display: block;
+    }
+    .header-nav-grid {
+        display: grid;
+        grid-template-columns: repeat(3, auto);
+        justify-content: center;
+        gap: var(--space-2xs);
+    }
+    .header-dropdown-content {
+        min-width: 11rem;
+    }
+    .header-dropdown-content .header-nav-link::before {
+        width: 1.3rem;
+        height: 1.3rem;
+    }
+    .header-icons-grid {
+        display: grid !important;
+        grid-template-rows: repeat(2, 2.2rem);
+        grid-template-columns: auto 2.2rem 2.2rem 2.2rem;
+        align-items: center;
+        justify-content: start;
+    }
+    .header-icon-button {
+        width: 2.4rem;
+        height: 2.4rem;
+    }
+    #header-button-search {
+        grid-row: span 2;
+        align-self: center;
+        justify-self: center;
+        width: 3.4rem;
+        height: 3.4rem;
+    }
+    .header-modal-card {
+        max-width: 40%;
+        max-height: 90%;
+    }
 }

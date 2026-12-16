@@ -1,8 +1,8 @@
 /* ==========================================
-    ESTILOS DE EASTER EGG
+    ESTILOS DE EASTER EGG — BASE
 ========================================== */
 
-/* CONFETI ANIMADO */
+/* --- Confeti animado (Base) --- */
 .confetti-piece {
     z-index: 99999;
     position: fixed;
@@ -25,11 +25,17 @@
     }
 }
 
-/* EFECTO DE GIRO (Barrel Roll) */
+/* --- Efecto de giro / Barrel Roll (Base) --- */
 html.barrel-roll,
 body.barrel-roll {
     overflow-x: hidden;
     transform: rotate(360deg) !important;
     transform-origin: center center !important;
     transition: transform 2.5s cubic-bezier(0.4, 0, 0.2, 1) !important;
+}
+
+/* ==========================================
+    ESTILOS DE EASTER EGG — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }

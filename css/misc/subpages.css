@@ -1,5 +1,5 @@
 /* ==========================================================================
-    SUBPÁGINAS MODERNAS COMPARTIDAS (css/modules/subpages.css)
+    SUBPÁGINAS COMPARTIDAS — BASE
 ========================================================================== */
 
 :root {
@@ -17,7 +17,7 @@
     gap: var(--space-md);
 }
 
-/* Pill en la esquina de tarjetas o encabezados */
+/* --- Pills y encabezados (Base) --- */
 .sp-corner-badge {
     display: inline-flex;
     position: absolute;
@@ -71,7 +71,7 @@
     line-height: var(--lh-tight);
 }
 
-/* Mascota reutilizable en distintas posiciones */
+/* --- Mascota flotante e inline (Base) --- */
 .sp-mascot-float {
     display: block;
     width: clamp(88px, 12vw, 130px);
@@ -96,7 +96,17 @@
     }
 }
 
-/* Tarjetas base con esquina para pill y hover vivo */
+.sp-mascot-inline {
+    display: inline-flex;
+    align-items: center;
+    padding: var(--space-xs) var(--space-sm);
+    gap: var(--space-sm);
+    border: 1px solid var(--border-widget);
+    border-radius: var(--radius-sp-card);
+    background: var(--bg-widget);
+}
+
+/* --- Tarjeta base de subpáginas (Base) --- */
 .sp-card {
     display: flex;
     position: relative;
@@ -121,88 +131,43 @@
     }
 }
 
-/* ==========================================================================
-    1. NOTICIAS: Editorial asimétrico (1 nota grande + 2 notas chicas)
-========================================================================== */
-.sp-news-grid {
-    display: grid;
-    grid-template-columns: 1.4fr 1fr;
-    margin-top: var(--space-sm);
-    gap: var(--space-sm);
-}
-
-.sp-news-featured {
-    grid-row: span 2;
-    justify-content: flex-start;
-    gap: var(--space-sm);
-}
-
-.sp-news-hero-row {
+/* --- Filas, contenedores y utilidades (Base) --- */
+.sp-hero-split,
+.sp-news-hero-row,
+.sp-dates-hero,
+.sp-legal-top-row {
     display: flex;
-    align-items: center;
+    flex-direction: column;
+    align-items: flex-start;
     justify-content: space-between;
     gap: var(--space-md);
 }
 
-/* ==========================================================================
-    2. FERIADOS Y EFEMÉRIDES: Banda de fechas destacadas + grilla escalonada
-========================================================================== */
-.sp-dates-hero {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--space-md);
+.sp-frame-box {
+    margin-top: var(--space-sm);
+    overflow: hidden;
+    border: 1px solid var(--border-widget);
+    border-radius: var(--radius-sp-card);
+    background: var(--bg-widget);
 }
 
-.sp-dates-strip {
-    display: grid;
-    grid-template-columns: 1.2fr 0.9fr 0.9fr;
-    margin-top: var(--space-sm);
-    gap: var(--space-sm);
+.sp-action-row,
+.sp-stack-tags {
+    display: flex;
+    flex-wrap: wrap;
+    margin-top: var(--space-xs);
+    gap: var(--space-xs);
+}
+
+.sp-wide-card,
+.sp-legal-wide {
+    grid-column: 1 / -1;
 }
 
 .sp-date-pill-big {
     font-weight: 800;
     font-size: var(--fs-lg);
     line-height: var(--lh-tight);
-}
-
-/* ==========================================================================
-    3. AVISO LEGAL: Bloque superior ancho + columnas de distinto peso
-========================================================================== */
-.sp-legal-top-row {
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-    gap: var(--space-md);
-}
-
-.sp-legal-grid {
-    display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
-    margin-top: var(--space-sm);
-    gap: var(--space-sm);
-}
-
-.sp-legal-wide {
-    grid-column: 1 / -1;
-}
-
-/* ==========================================================================
-    4. PROYECTO WEB: Layout tipo lab con mascota al pie y pills de stack
-========================================================================== */
-.sp-lab-grid {
-    display: grid;
-    grid-template-columns: 1fr 1.2fr;
-    margin-top: var(--space-sm);
-    gap: var(--space-sm);
-}
-
-.sp-stack-tags {
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: var(--space-xs);
-    gap: var(--space-xs);
 }
 
 .sp-lab-mascot-bar {
@@ -218,88 +183,25 @@
     background: var(--bg-widget);
 }
 
-@media (max-width: 820px) {
-    .sp-news-grid,
-    .sp-dates-strip,
-    .sp-legal-grid,
-    .sp-lab-grid {
-        grid-template-columns: 1fr;
-    }
-
-    .sp-news-featured {
-        grid-row: auto;
-    }
-
-    .sp-news-hero-row,
-    .sp-dates-hero,
-    .sp-legal-top-row {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .sp-mascot-float,
-    .sp-card {
-        animation: none !important;
-        transition: none !important;
-    }
-}
-
-/* ==========================================================================
-    COMPONENTES EXTRA PARA SUBPÁGINAS REWORKED (css/modules/subpages.css)
-========================================================================== */
-
-.sp-hero-split {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--space-md);
-}
-
-.sp-frame-box {
-    margin-top: var(--space-sm);
-    overflow: hidden;
-    border: 1px solid var(--border-widget);
-    border-radius: var(--radius-sp-card);
-    background: var(--bg-widget);
-}
-
-.sp-action-row {
-    display: flex;
-    flex-wrap: wrap;
-    margin-top: var(--space-xs);
-    gap: var(--space-xs);
-}
-
+/* --- Grillas de secciones (Base en 1 columna para móvil/base) --- */
+.sp-news-grid,
+.sp-dates-strip,
+.sp-legal-grid,
+.sp-lab-grid,
 .sp-compact-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    grid-template-columns: 1fr;
     margin-top: var(--space-sm);
     gap: var(--space-sm);
 }
 
-.sp-wide-card {
-    grid-column: 1 / -1;
-}
-
-.sp-mascot-inline {
-    display: inline-flex;
-    align-items: center;
-    padding: var(--space-xs) var(--space-sm);
+.sp-news-featured {
+    grid-row: auto;
+    justify-content: flex-start;
     gap: var(--space-sm);
-    border: 1px solid var(--border-widget);
-    border-radius: var(--radius-sp-card);
-    background: var(--bg-widget);
 }
 
-@media (max-width: 820px) {
-    .sp-hero-split {
-        flex-direction: column;
-        align-items: flex-start;
-    }
-}
-
+/* --- Estilos específicos de secciones y elementos (Base) --- */
 .hero-section {
     background-image: url("../../assets/img/bg/bg_6.jpg");
     background-position: center;
@@ -319,4 +221,46 @@
 .iframe-container {
     display: flex;
     justify-content: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .sp-mascot-float,
+    .sp-card {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+/* ==========================================================================
+    SUBPÁGINAS MODERNAS COMPARTIDAS — PC (>= 1024px)
+========================================================================== */
+@media (min-width: 1024px) {
+    .sp-hero-split,
+    .sp-news-hero-row,
+    .sp-dates-hero {
+        flex-direction: row;
+        align-items: center;
+    }
+    .sp-legal-top-row {
+        flex-direction: row;
+        align-items: flex-start;
+    }
+    .sp-news-grid {
+        grid-template-columns: 1.4fr 1fr;
+    }
+    .sp-news-featured {
+        grid-row: span 2;
+    }
+    .sp-dates-strip {
+        grid-template-columns: 1.2fr 0.9fr 0.9fr;
+    }
+    .sp-legal-grid {
+        grid-template-columns: 0.9fr 1.1fr;
+    }
+    .sp-lab-grid {
+        grid-template-columns: 1fr 1.2fr;
+    }
+    .sp-compact-grid {
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    }
 }

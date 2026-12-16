@@ -99,6 +99,15 @@ OTROS
 - Se eliminó el despliegue en GitHub Pages y la información relacionada en el Readme, debido a que no se utilizaba
 - Se corrigió la ubicación de la función del clima en el Readme
 
+### v0.59.5-alpha (16/12/26)
+
+- Se agregó un media query para pc a la mayoria de archivos css que no tenían (todos los de `global/`, `components/`, `misc/`, y algunos de `base/`). Los no afectados son los de `modules/`
+- Se separaron algunos estilos exclusivos de pc en estos media querys, y se quitaron de media querys estilos genéricos (sobre todo en los archivos de `layout/`)
+- El tamaño mínimo de fuente en el clamp() es de 13px en lugar de 12px
+- La tarjeta del Quick Nav ahora mide 85% en celular
+- Las tarjetas de Content y Nav ahora miden 97% en celular, igual que el Header y Footer
+- Se modificaron todos los comentarios de los archivos previamente mencionados, para mayor claridad y separación de secciones
+
 ---
 
 ## v0.58.0-alpha - Versión Principal (11/12/26)

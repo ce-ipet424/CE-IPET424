@@ -1,5 +1,5 @@
 /* ==========================================
-    MODO LECTURA DE PDFS (OVERLAY MODAL)
+    MODO LECTURA DE PDFS (OVERLAY MODAL) — BASE
 ========================================== */
 .pdf-reader-overlay {
     display: flex;
@@ -12,7 +12,7 @@
     width: 100vw;
     height: 100vh;
     padding: var(--space-md);
-    backdrop-filter: blur(4px); /*Efecto blur moderno por detrás */
+    backdrop-filter: blur(4px); /* Efecto blur moderno por detrás */
     background-color: var(--blur-modal-color);
     transition: opacity 0.3s ease;
 }
@@ -22,8 +22,8 @@
 .pdf-reader-card {
     display: flex;
     flex-direction: column;
-    width: 85%;
-    height: 95vh;
+    width: 100%;
+    height: 92vh;
     overflow: hidden;
     border-radius: var(--radius-xl);
     background-color: var(--bg-subsection-card);
@@ -50,13 +50,22 @@
     height: 100%;
     border: none;
 }
-/* ==========================================
-    MODO EXPANDIDO DEL VISOR DE PDF
-========================================== */
+
+/* --- Modo expandido del visor de PDF (Base) --- */
 .pdf-reader-card.expanded {
     width: 100vw !important;
     max-width: 100vw !important;
     height: 100vh !important;
     max-height: 100vh !important;
     border-radius: 0 !important;
+}
+
+/* ==========================================
+    MODO LECTURA DE PDFS (OVERLAY MODAL) — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
+    .pdf-reader-card {
+        width: 85%;
+        height: 95vh;
+    }
 }

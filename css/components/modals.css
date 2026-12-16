@@ -1,5 +1,5 @@
 /* ==========================================
-    VENTANAS MODALES
+    VENTANAS MODALES — BASE
 ========================================== */
 .modal {
     display: flex;
@@ -45,16 +45,7 @@
     margin: 0 auto;
 }
 
-@media (min-width: 1024px) {
-    .modal-card {
-        max-width: 45%;
-        max-height: 90%;
-    }
-}
-
-/* ==========================================
-    MODAL DE NOVEDADES
-========================================== */
+/* --- Modal de novedades (Base) --- */
 .modal-whats-new {
     z-index: 399;
 }
@@ -90,16 +81,22 @@
     font-weight: bold;
 }
 
-/* ==========================================
-    MODAL DE "EN DESARROLLO"
-========================================== */
+/* --- Modal de "En desarrollo" (Base) --- */
 .modal-in-dev {
     z-index: 400;
 }
 
-/* ==========================================
-    MODAL DE TÉRMINOS
-========================================== */
+/* --- Modal de términos (Base) --- */
 .modal-terms {
     z-index: 401;
+}
+
+/* ==========================================
+    VENTANAS MODALES — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
+    .modal-card {
+        max-width: 45%;
+        max-height: 90%;
+    }
 }

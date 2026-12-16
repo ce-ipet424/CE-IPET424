@@ -1,5 +1,5 @@
 /* ==========================================
-    AJUSTES DE TEXTO
+    AJUSTES DE TEXTO — BASE
 ========================================== */
 h1,
 h2,
@@ -43,6 +43,9 @@ h6 {
     color: var(--text-selection);
 }
 
+/* ==========================================
+    AJUSTES DE TEXTO — PC (>= 1024px)
+========================================== */
 @media (min-width: 1024px) {
     .text {
         line-height: var(--lh-normal);

@@ -1,5 +1,5 @@
 /* ==========================================
-    BOTONES
+    BOTONES — BASE
 ========================================== */
 .button,
 a.button {
@@ -43,24 +43,21 @@ a.button:focus {
     outline: 2px solid var(--outline-button-focus);
 }
 
-@media (min-width: 1024px) {
-    .button-small {
-        width: auto !important;
-        min-width: 2.4rem !important;
-        margin: 0 !important;
-        padding: var(--space-xs) !important;
-        font-size: 90% !important;
-    }
-    .button-small:disabled {
-        transform: none !important;
-        cursor: not-allowed !important;
-        opacity: 0.4;
-    }
+/* --- Botón pequeño (Base) --- */
+.button-small {
+    width: auto !important;
+    min-width: 2.4rem !important;
+    margin: 0 !important;
+    padding: var(--space-xs) !important;
+    font-size: 90% !important;
+}
+.button-small:disabled {
+    transform: none !important;
+    cursor: not-allowed !important;
+    opacity: 0.4;
 }
 
-/* ========================================
-    BOTÓN VOLVER ARRIBA
-======================================== */
+/* --- Botón volver arriba (Base) --- */
 .button-scroll-top {
     visibility: hidden;
     z-index: 200;
@@ -90,18 +87,14 @@ a.button:focus {
     cursor: var(--pointer);
 }
 
-/* ========================================
-    BOTÓN DE DESCARGA
-======================================== */
+/* --- Botón de descarga (Base) --- */
 .download-button {
     display: inline-block;
     width: 100%;
     margin-top: var(--space-base);
 }
 
-/* ========================================
-    BOTONES DEL LECTOR DE PDF
-======================================== */
+/* --- Botones del lector de PDF (Base) --- */
 .pdf-reader-buttons {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -116,9 +109,7 @@ a.button:focus {
     background-color: var(--bg-pdf-button-hover);
 }
 
-/* ========================================
-    BOTONES DE LOS MODALES DEL HEADER
-======================================== */
+/* --- Botones de los modales del header (Base) --- */
 .config-button {
     width: 12rem;
     margin: var(--space-xs) auto;
@@ -130,4 +121,10 @@ a.button:focus {
 .config-column-input {
     width: 100%;
     margin: var(--space-xs) auto;
+}
+
+/* ==========================================
+    BOTONES — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }

@@ -1,5 +1,5 @@
 /* ==========================================
-    ACORDEONES DESPLEGABLES
+    ACORDEONES DESPLEGABLES — BASE
 ========================================== */
 details {
     overflow: hidden;
@@ -34,4 +34,10 @@ details summary::after {
 }
 details[open] summary::after {
     transform: rotate(180deg);
+}
+
+/* ==========================================
+    ACORDEONES DESPLEGABLES — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }

@@ -1,5 +1,5 @@
 /* ==========================================
-    RESETEO DE ESTILOS Y ESTILOS BASE
+    RESETEO DE ESTILOS Y ESTILOS BASE — BASE
 ========================================== */
 * {
     padding: 0;
@@ -27,7 +27,7 @@ img {
 html {
     --font-scale: 1;
     overflow-x: clip;
-    font-size: calc(clamp(12px, 0.5rem + 0.78125vw, 15.5px) * var(--font-scale));
+    font-size: calc(clamp(13px, 0.5rem + 0.78125vw, 15.5px) * var(--font-scale));
     scroll-behavior: smooth;
 }
 body {
@@ -46,16 +46,8 @@ body {
     transition: var(--transition-fast);
 }
 
-/*
-@media (min-width: 768px) {
-    html {
-        font-size: 14px;
-    }
-}
-
+/* ==========================================
+    RESETEO DE ESTILOS Y ESTILOS BASE — PC (>= 1024px)
+========================================== */
 @media (min-width: 1024px) {
-    html {
-        font-size: 16px;
-    }
 }
-*/

@@ -1,5 +1,5 @@
 /* ==========================================
-    BANNERS / CARTELES SUPERIORES
+    BANNERS / CARTELES SUPERIORES — BASE
 ========================================== */
 .offline-banner {
     display: none;
@@ -29,4 +29,10 @@
     mask-position: center;
     mask-repeat: no-repeat;
     mask-size: contain;
+}
+
+/* ==========================================
+    BANNERS / CARTELES SUPERIORES — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }

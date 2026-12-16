@@ -1,5 +1,5 @@
 /* ==========================================
-    WIDGETS
+    WIDGETS — BASE
 ========================================== */
 .widget {
     width: 100%;
@@ -20,9 +20,7 @@
     margin: 0 0 var(--space-sm) 0;
 }
 
-/* ==========================================
-    WIDGET DE PRÓXIMO FERIADO
-========================================== */
+/* --- Widget de próximo feriado (Base) --- */
 .widget-holiday-badge {
     align-self: center;
     padding: 0.2rem 0.6rem;
@@ -75,17 +73,13 @@
     gap: var(--space-xs);
 }
 
-/* ==========================================
-    WIDGET DE EFEMÉRIDE
-========================================== */
+/* --- Widget de efeméride (Base) --- */
 .widget-day-title {
     margin-bottom: 5px;
     font-weight: bold;
 }
 
-/* ==========================================
-    WIDGET DE DATO CURIOSO
-========================================== */
+/* --- Widget de dato curioso (Base) --- */
 .widget-fact-actions {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
@@ -101,9 +95,7 @@
     text-transform: uppercase;
 }
 
-/* ==========================================
-    WIDGET DE TIEMPO ATMOSFÉRICO
-========================================== */
+/* --- Widget de tiempo atmosférico (Base) --- */
 .widget-weather-icon {
     width: 16px;
     height: 16px;
@@ -117,4 +109,10 @@
 .widget-weather-date {
     margin-bottom: var(--space-xs);
     font-size: var(--fs-xs);
+}
+
+/* ==========================================
+    WIDGETS — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }
