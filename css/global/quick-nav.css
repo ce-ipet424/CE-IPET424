@@ -53,7 +53,7 @@
 }
 .quick-nav-item img {
     width: auto;
-    height: 80px;
+    height: 5rem;
 }
 .quick-nav-item:hover,
 .quick-nav-item.is-active {

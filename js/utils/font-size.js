@@ -8,7 +8,7 @@ let currentLevelIndex =
     localStorage.getItem("fontSizeIndex") !== null ? parseInt(localStorage.getItem("fontSizeIndex"), 10) : 3;
 function applyFontSize() {
     const level = LEVELS[currentLevelIndex];
-    document.documentElement.style.fontSize = `${level}%`;
+    document.documentElement.style.setProperty("--font-scale", level / 100);
     localStorage.setItem("fontSizeIndex", currentLevelIndex);
     updateUI();
 }

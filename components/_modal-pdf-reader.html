@@ -1,12 +1,12 @@
-<div id="pdf-modal-overlay" class="pdf-modal-overlay hidden">
-    <div class="pdf-modal-card">
-        <div class="pdf-modal-header">
-            <span id="pdf-modal-title" class="pdf-modal-title">Leyendo documento</span>
+<div id="pdf-reader-overlay" class="pdf-reader-overlay hidden">
+    <div class="pdf-reader-card">
+        <div class="pdf-reader-header">
+            <span id="pdf-reader-title" class="pdf-reader-title">Leyendo documento</span>
             <div id="pdf-reader-options">
                 <button
                     type="button"
-                    id="pdf-button-rest"
-                    class="button button-pdf button-small"
+                    id="pdf-reader-button-rest"
+                    class="button button-pdf-reader button-small"
                     data-set-theme="rest"
                     aria-label="Modo descanso de vista"
                 >
@@ -14,31 +14,31 @@
                 </button>
                 <button
                     type="button"
-                    id="pdf-button-copy"
-                    class="button button-pdf button-small"
+                    id="pdf-reader-button-copy"
+                    class="button button-pdf-reader button-small"
                     aria-label="Copiar enlace del PDF"
                 >
                     Copiar enlace
                 </button>
                 <button
                     type="button"
-                    id="pdf-button-expand"
-                    class="button button-pdf button-small"
+                    id="pdf-reader-button-expand"
+                    class="button button-pdf-reader button-small"
                     aria-label="Expandir visor"
                 >
                     ⤢ Expandir
                 </button>
                 <button
                     type="button"
-                    id="pdf-modal-close"
-                    class="button button-pdf button-small"
+                    id="pdf-reader-button-close"
+                    class="button button-pdf-reader button-small"
                     aria-label="Cerrar visor"
                 >
                     ✕ Cerrar
                 </button>
             </div>
         </div>
-        <div class="pdf-modal-body">
+        <div class="pdf-reader-body">
             <iframe id="pdf-iframe" src="" title="Visor de PDF"></iframe>
         </div>
     </div>

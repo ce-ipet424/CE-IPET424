@@ -1,7 +1,6 @@
 /* ==========================================
     ASIDES DESPLEGABLES
 ========================================== */
-.options,
 .aside-drawer,
 .aside-button-toggle {
     display: none;
@@ -45,7 +44,7 @@
         background-color: var(--bg-aside-button-hover);
         cursor: var(--pointer);
     }
-    .aside-icon-toggle {
+    .aside-button-toggle-icon {
         transform: scaleY(4);
         color: var(--aside-button-icon);
         font-weight: bold;
@@ -53,7 +52,7 @@
         transition: var(--transition-button);
         user-select: none;
     }
-    .aside-options {
+    .aside-content {
         display: flex;
         visibility: hidden;
         flex-direction: column;
@@ -67,25 +66,33 @@
         opacity: 0;
         transition: var(--transition-drawer-content);
     }
+    @supports not selector(::-webkit-scrollbar) {
+        .aside-content {
+            scrollbar-color: var(--scrollbar-thumb) transparent;
+            scrollbar-width: thin;
+        }
+    }
+    .aside-content::-webkit-scrollbar {
+        width: 0.3rem;
+    }
+    .aside-content::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    .aside-content::-webkit-scrollbar-thumb {
+        border-radius: var(--radius-xs);
+        background-color: var(--scrollbar-thumb);
+    }
+    .aside-content::-webkit-scrollbar-thumb:hover {
+        background-color: var(--scrollbar-thumb-hover);
+    }
     .aside-title {
         margin-top: var(--space-md);
         margin-bottom: var(--space-sm);
     }
-    .aside-options::-webkit-scrollbar {
-        width: 0.3rem;
-    }
-    .aside-options::-webkit-scrollbar-thumb {
-        border-radius: var(--radius-xs);
-        background-color: var(--scrollbar-thumb);
-    }
-    .aside-options::-webkit-scrollbar-thumb:hover {
-        background-color: var(--scrollbar-thumb-hover);
-    }
     .aside-drawer.open {
         width: 18%;
     }
-    .aside-drawer.open .aside-content,
-    .aside-drawer.open .aside-options {
+    .aside-drawer.open .aside-content {
         visibility: visible;
         opacity: 1;
         transition: var(--transition-drawer-content);
@@ -93,31 +100,27 @@
     .aside-button-toggle:hover {
         filter: brightness(1.1);
     }
-    .aside-drawer.open .aside-icon-toggle {
+    .aside-drawer.open .aside-button-toggle-icon {
         transition: var(--transition-drawer-content);
     }
-    .aside-news.open .aside-icon-toggle {
+    .aside-drawer-news.open .aside-button-toggle-icon {
         transform: rotate(180deg) scaleY(4);
     }
-    .aside-widgets.open .aside-icon-toggle {
+    .aside-drawer-widgets.open .aside-button-toggle-icon {
         transform: rotate(180deg) scaleY(4);
     }
-    .aside-news {
+    .aside-drawer-news {
         left: 1%;
         background: var(--bg-base);
     }
-    .aside-news-button-toggle {
+    .aside-drawer-news-button-toggle {
         right: 1%;
     }
-    .aside-widgets {
+    .aside-drawer-widgets {
         right: 1%;
         background: var(--bg-base-inverted);
     }
-    .aside-widgets-button-toggle {
+    .aside-drawer-widgets-button-toggle {
         left: 1%;
     }
-}
-
-.button-reroll-fact {
-    width: 100%;
 }

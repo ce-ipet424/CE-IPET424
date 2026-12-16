@@ -1,7 +1,7 @@
 /* ==========================================
     CARGAR COMPONENTES HTML
 ========================================== */
-import { getVillaDoloresWeather } from "./buttons.js";
+import { getVillaDoloresWeather } from "./widgets.js";
 
 export async function initComponents() {
     function loadComponent(containerId, htmlFile) {

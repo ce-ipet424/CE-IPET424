@@ -1,14 +1,22 @@
 /* ==========================================
     BARRA DE SCROLL
 ========================================== */
+/* Solo para navegadores que NO soportan ::-webkit-scrollbar (ej. Firefox) */
+@supports not selector(::-webkit-scrollbar) {
+    * {
+        scrollbar-color: var(--scrollbar-thumb) transparent;
+        scrollbar-width: thin;
+    }
+}
 ::-webkit-scrollbar {
-    width: 0.6rem;
+    width: 0.5rem;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-    height: 8rem;
     border-radius: var(--radius-sm);
     background-color: var(--scrollbar-thumb);
-    cursor: var(--pointer);
 }
 ::-webkit-scrollbar-thumb:hover {
     background-color: var(--scrollbar-thumb-hover);

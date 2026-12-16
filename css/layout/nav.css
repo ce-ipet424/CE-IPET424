@@ -1,5 +1,5 @@
 /* ==========================================
-    BARRA DE NAVEGACIÓN
+    BARRA DE NAVEGACIÓN POR SUBPÁGINAS (NAV)
 ========================================== */
 .nav-card {
     z-index: 150;
@@ -61,23 +61,17 @@
     content: "";
     transition: transform 0.4s ease;
 }
-
 .nav-menu-link:hover::after,
 .nav-menu-link:focus-visible::after {
     transform: scaleX(1);
 }
-
 .nav-menu-link:hover,
 .nav-menu-link:focus-visible,
 .nav-menu-link.is-active {
     color: var(--link-hover) !important;
 }
-
 .nav-menu-link:hover::after,
 .nav-menu-link:focus-visible::after,
 .nav-menu-link.is-active::after {
     transform: scaleX(1);
 }
-
-/* Si preferís que crezca desde el centro hacia ambos lados, cambiá transform-origin a: */
-/* transform-origin: center; */

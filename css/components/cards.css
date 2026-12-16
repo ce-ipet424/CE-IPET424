@@ -40,24 +40,21 @@ h6 {
 /* ========================================
     ANIMACIONES DE APARICIÓN AL HACER SCROLL
 ======================================== */
-
 .section-card,
 .subsection-card {
     transform: translateY(30px);
     opacity: 0;
     transition:
-        opacity 0.4s ease,
-        transform 0.4s ease;
+        opacity 0.3s ease,
+        transform 0.3s ease;
     will-change: opacity, transform;
 }
-
 /* Estado final cuando entra en pantalla */
 .section-card.animated,
 .subsection-card.animated {
     transform: translateY(0);
     opacity: 1;
 }
-
 .grid-cards {
     display: grid;
     grid-template-columns: repeat(2, 1fr);

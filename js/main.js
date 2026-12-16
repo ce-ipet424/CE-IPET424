@@ -56,14 +56,14 @@ document.addEventListener("DOMContentLoaded", async () => {
     initExtras();
 });
 
-// Ocultar pantalla de bienvenida 1 segundo después de que todo cargue
+// Ocultar pantalla de bienvenida 0.4 segundos después de que todo cargue
 window.addEventListener("load", () => {
     setTimeout(() => {
         const loader = document.getElementById("loader-screen");
         if (loader) {
             loader.classList.add("fade-out");
         }
-    }, 1000); // 1000 ms de espera
+    }, 400); // 400 ms de espera
     playSound("toast.mp3", 0.5);
 });
 
@@ -92,29 +92,5 @@ window.addEventListener("scroll", () => {
         ticking = true;
     }
 });
-
-// Manejador global para captura de imágenes rotas (404 / Fallback)
-// Captura errores en fase de propagación (true) antes de que se descarten en el DOM.
-document.addEventListener(
-    "error",
-    (e) => {
-        const img = e.target;
-        // Verificamos que el elemento que falló sea una etiqueta <img>
-        if (img.tagName.toLowerCase() !== "img") return;
-        // IMPORTANTE: Evitamos bucles infinitos en caso de que la imagen de repuesto tampoco exista
-        img.onerror = null;
-        // Evaluamos el contexto: si está en Header, Footer o zonas de navegación, se trata de un Logo/Isotipo
-        const esLogo = img.closest("header, footer, nav, .header-container, .footer-card, .aside-container");
-        if (esLogo) {
-            // CASO A: Es un Logo o Isotipo -> Reemplazamos la ruta por un favicon o imagen de reserva segura
-            img.src = "assets/img/favicons/light.png";
-            img.alt = "Logotipo institucional";
-        } else {
-            // CASO B: Es una imagen de Contenido / Hero / Galería -> Aplicamos la clase para el estilo de tarjeta rota
-            img.classList.add("img-broken");
-        }
-    },
-    true,
-); // El 'true' es vital: permite interceptar el evento 'error' durante la fase de captura
 
 console.log("C.E. IPET 424 - Sitio inicializado correctamente");

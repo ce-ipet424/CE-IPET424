@@ -36,56 +36,64 @@
     align-items: center;
     justify-content: space-between;
 }
-.whats-new-version {
+.modal-body {
+    max-height: 250px;
+    overflow-y: auto;
+    line-height: var(--lh-normal);
+}
+.button-close-modal {
+    display: block;
+    margin: 0 auto;
+}
+
+/* ==========================================
+    MODAL DE NOVEDADES
+========================================== */
+.modal-whats-new {
+    z-index: 399;
+}
+.modal-whats-new-title {
+    margin: 1.2rem 0 0.5rem;
+    font-weight: bold;
+    font-size: var(--lh-tight);
+}
+.modal-whats-new-list {
+    margin: 0 0 1rem 0;
+    padding-left: var(--lh-tight);
+}
+.modal-whats-new-list li {
+    margin-bottom: 0.4rem;
+    line-height: var(--lh-normal);
+}
+.modal-whats-new-text {
+    margin: 0.4rem 0;
+    line-height: var(--lh-normal);
+}
+.modal-whats-new-body code {
+    padding: 0.1em 0.3em;
+    border-radius: 4px;
+    background: var(--gris-claro, rgba(0, 0, 0, 0.06));
+    font-size: 0.9em;
+    font-family: "JetBrains Mono", monospace;
+}
+.modal-whats-new-version {
     padding: var(--space-xs) var(--space-base);
     border-radius: var(--radius-sm);
     background-color: var(--bg-whats-new-version);
     color: var(--text-whats-new-version);
     font-weight: bold;
 }
-.modal-body {
-    max-height: 250px;
-    overflow-y: auto;
-    line-height: var(--lh-normal);
-}
-.modal-body li {
-    list-style-type: disc;
-}
-.button-close-modal {
-    display: block;
-    margin: 0 auto;
-}
-.modal-whats-new {
-    z-index: 399;
-}
+
+/* ==========================================
+    MODAL DE "EN DESARROLLO"
+========================================== */
 .modal-in-dev {
     z-index: 400;
 }
-.modal-whats-new {
-    z-index: 401;
-}
 
-.whats-new-body .whats-new-title {
-    margin: 1.2rem 0 0.5rem;
-    font-weight: bold;
-    font-size: var(--lh-tight);
-}
-.whats-new-body .whats-new-list {
-    margin: 0 0 1rem 0;
-    padding-left: var(--lh-tight);
-}
-.whats-new-body .whats-new-list li {
-    margin-bottom: 0.4rem;
-    line-height: var(--lh-normal);
-}
-.whats-new-body .whats-new-text {
-    margin: 0.4rem 0;
-    line-height: var(--lh-normal);
-}
-.whats-new-body code {
-    padding: 0.1em 0.3em;
-    border-radius: 4px;
-    background: var(--gris-claro, rgba(0, 0, 0, 0.06));
-    font-size: 0.9em;
-    font-family: "JetBrains Mono", monospace;
+/* ==========================================
+    MODAL DE TÉRMINOS
+========================================== */
+.modal-terms {
+    z-index: 401;
 }

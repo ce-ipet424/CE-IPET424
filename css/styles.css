@@ -38,6 +38,5 @@
 
 /* ESTILOS ESPECÍFICOS */
 @import "misc/subpages.css";
-@import "misc/specific.css";
 @import "misc/error.css";
 @import "misc/extras.css";

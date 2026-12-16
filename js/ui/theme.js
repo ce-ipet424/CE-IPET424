@@ -177,7 +177,7 @@ export function initTheme() {
         if (buttonRestMode) {
             buttonRestMode.textContent = enabled ? "Modo descanso: sí" : "Modo descanso: no";
         }
-        const pdfButtonRest = document.getElementById("pdf-button-rest");
+        const pdfButtonRest = document.getElementById("pdf-reader-button-rest");
         if (pdfButtonRest) {
             pdfButtonRest.textContent = enabled ? "Modo Normal" : "Modo Descanso";
         }
@@ -202,7 +202,7 @@ export function initTheme() {
             const isRestActive = document.documentElement.classList.contains("rest-mode");
             buttonRest.textContent = isRestActive ? "Modo descanso: sí" : "Modo descanso: no";
         }
-        const pdfButtonRest = document.getElementById("pdf-button-rest");
+        const pdfButtonRest = document.getElementById("pdf-reader-button-rest");
         if (pdfButtonRest) {
             const isRestActive = document.documentElement.classList.contains("rest-mode");
             pdfButtonRest.textContent = isRestActive ? "Modo Normal" : "Modo Descanso";
@@ -275,7 +275,7 @@ export function initTheme() {
             const currentTheme = getActiveThemeFromDOM();
             const nextTheme = currentTheme === "light" ? "dark" : "light";
             applyTheme(nextTheme);
-        } else if (e.target.closest("#button-rest") || e.target.closest("#pdf-button-rest")) {
+        } else if (e.target.closest("#button-rest") || e.target.closest("#pdf-reader-button-rest")) {
             const isRestActive = document.documentElement.classList.contains("rest-mode");
             setRestMode(!isRestActive);
         } else if (e.target.closest("#button-theme-grayscale")) {

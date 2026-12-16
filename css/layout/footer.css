@@ -1,5 +1,5 @@
 /* ==========================================
-    TARJETA DE FOOTER
+    PIE DE PÁGINA (FOOTER)
 ========================================== */
 .footer-card {
     width: 95%;
@@ -12,126 +12,6 @@
     color: var(--text-footer);
     transition: var(--transition-fade);
 }
-
-a.footer-link,
-a.footer-link:visited {
-    display: inline-flex;
-    align-items: center;
-    margin: var(--space-xs) 0;
-    gap: var(--space-xs);
-    color: var(--text-footer) !important;
-    transition: var(--transition-fast);
-}
-
-a.footer-link:hover {
-    color: var(--text-footer-hover) !important;
-}
-
-a.footer-link:active {
-    transform: scale(0.95);
-    color: var(--text-footer-hover) !important;
-}
-
-/* ==========================================
-    ÍCONOS CON MASK-IMAGE EN EL FOOTER
-========================================== */
-a.footer-link::before {
-    flex-shrink: 0;
-    width: 16px;
-    height: 16px;
-    background-color: currentColor;
-    content: "";
-    mask-position: center;
-    mask-repeat: no-repeat;
-    mask-size: contain;
-    transition: transform 0.18s ease;
-}
-
-a.footer-link:hover::before {
-    transform: scale(1.1);
-}
-
-/* Contacto */
-.footer-link-instagram::before {
-    mask-image: url("/assets/img/icons/footer/link-instagram.svg");
-}
-.footer-link-email::before {
-    mask-image: url("/assets/img/icons/footer/link-mail.svg");
-}
-.footer-link-location::before {
-    mask-image: url("/assets/img/icons/footer/link-location.svg");
-}
-
-/* Proyecto */
-.footer-link-source::before {
-    mask-image: url("/assets/img/icons/footer/link-github.svg");
-}
-.footer-link-changelog::before {
-    mask-image: url("/assets/img/icons/footer/link-changelog.svg");
-}
-.footer-link-credits::before {
-    mask-image: url("/assets/img/icons/footer/link-credits.svg");
-}
-
-/* Legal */
-.footer-link-terms::before {
-    mask-image: url("/assets/img/icons/footer/link-terms.svg");
-}
-.footer-link-conduct::before {
-    mask-image: url("/assets/img/icons/footer/link-code-of-conduct.svg");
-}
-.footer-link-license::before {
-    mask-image: url("/assets/img/icons/footer/link-license.svg");
-}
-
-.footer-links {
-    display: grid;
-    grid-template-columns: 1fr;
-}
-
-.footer-column-title {
-    display: flex;
-    margin-bottom: var(--space-xs);
-    text-align: left;
-    text-transform: uppercase;
-}
-
-.footer-ce-text {
-    margin: var(--space-xs) 0;
-}
-
-.footer-ce-sub {
-    color: var(--text-footer);
-    font-size: var(--fs-xs);
-    opacity: 0.85;
-}
-
-.footer-ce-sub span {
-    font-weight: bold;
-}
-
-.footer-links-social,
-.footer-links-project,
-.footer-links-legal {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-}
-
-.footer-text {
-    margin: var(--space-xs) 0;
-    text-align: left;
-}
-
-.footer-copyright {
-    margin-top: var(--space-md);
-    padding-top: var(--space-md);
-    border-top: 1px solid rgba(255, 255, 255, 0.15);
-    color: var(--text-footer);
-    font-size: var(--fs-sm);
-    text-align: center;
-}
-
 .footer-logo {
     width: auto;
     height: 3rem;
@@ -145,10 +25,114 @@ a.footer-link:hover::before {
     transform: translateY(-2px) scale(1.05);
     filter: drop-shadow(0 6px 10px rgba(0, 0, 0, 0.22));
 }
-
 .footer-logo:active {
     transform: translateY(0) scale(0.98);
     transition-duration: 0.12s;
+}
+.footer-text {
+    margin: var(--space-xs) 0;
+    text-align: left;
+}
+.footer-ce-text {
+    margin: var(--space-xs) 0;
+}
+.footer-ce-sub {
+    color: var(--text-footer);
+    font-size: var(--fs-xs);
+    opacity: 0.85;
+}
+.footer-ce-sub span {
+    font-weight: bold;
+}
+.footer-links {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+.footer-column-title {
+    display: flex;
+    margin-bottom: var(--space-xs);
+    text-align: left;
+    text-transform: uppercase;
+}
+.footer-links-social,
+.footer-links-project,
+.footer-links-legal {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+.footer-link,
+.footer-link:visited {
+    display: inline-flex;
+    align-items: center;
+    margin: var(--space-xs) 0;
+    gap: var(--space-xs);
+    color: var(--text-footer) !important;
+    transition: var(--transition-fast);
+}
+.footer-link:hover {
+    color: var(--text-footer-hover) !important;
+}
+.footer-link:active {
+    transform: scale(0.95);
+    color: var(--text-footer-hover) !important;
+}
+
+/* ==========================================
+    ÍCONOS CON MASK-IMAGE EN EL FOOTER
+========================================== */
+.footer-link::before {
+    flex-shrink: 0;
+    width: 16px;
+    height: 16px;
+    background-color: currentColor;
+    content: "";
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+    transition: transform 0.18s ease;
+}
+.footer-link:hover::before {
+    transform: scale(1.1);
+}
+/* Contacto */
+.footer-link-instagram::before {
+    mask-image: url("/assets/img/icons/footer/link-instagram.svg");
+}
+.footer-link-email::before {
+    mask-image: url("/assets/img/icons/footer/link-mail.svg");
+}
+.footer-link-location::before {
+    mask-image: url("/assets/img/icons/footer/link-location.svg");
+}
+/* Proyecto */
+.footer-link-source::before {
+    mask-image: url("/assets/img/icons/footer/link-github.svg");
+}
+.footer-link-changelog::before {
+    mask-image: url("/assets/img/icons/footer/link-changelog.svg");
+}
+.footer-link-credits::before {
+    mask-image: url("/assets/img/icons/footer/link-credits.svg");
+}
+/* Legal */
+.footer-link-terms::before {
+    mask-image: url("/assets/img/icons/footer/link-terms.svg");
+}
+.footer-link-conduct::before {
+    mask-image: url("/assets/img/icons/footer/link-code-of-conduct.svg");
+}
+.footer-link-license::before {
+    mask-image: url("/assets/img/icons/footer/link-license.svg");
+}
+
+.footer-copyright {
+    margin-top: var(--space-md);
+    padding-top: var(--space-md);
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+    color: var(--text-footer);
+    font-size: var(--fs-sm);
+    text-align: center;
 }
 
 @media (min-width: 1024px) {
@@ -164,7 +148,7 @@ a.footer-link:hover::before {
         grid-template-columns: repeat(4, 1fr);
         gap: var(--space-md);
     }
-    a.footer-link::before {
+    .footer-link::before {
         width: 20px;
         height: 20px;
     }

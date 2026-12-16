@@ -326,10 +326,10 @@ export function initTranscribers() {
     const panelBraille = document.getElementById("panel-braille");
     const morseInput = document.getElementById("input-morse-source");
     const morseOutput = document.getElementById("output-morse-result");
-    const buttonPlay = document.getElementById("btn-morse-play");
-    const buttonStop = document.getElementById("btn-morse-stop");
-    const buttonCopy = document.getElementById("btn-morse-copy");
-    const buttonClear = document.getElementById("btn-morse-clear");
+    const buttonPlay = document.getElementById("button-morse-play");
+    const buttonStop = document.getElementById("button-morse-stop");
+    const buttonCopy = document.getElementById("button-morse-copy");
+    const buttonClear = document.getElementById("button-morse-clear");
     const brailleInput = document.getElementById("input-braille-source");
     const brailleOutput = document.getElementById("braille-output-container");
 
@@ -433,23 +433,23 @@ export function initTranscribers() {
                 .join("");
             brailleOutput.innerHTML = `
                 <div class="braille-toolbar">
-                    <button type="button" id="btn-braille-copy" class="button button-small">Copiar Braille</button>
-                    <button type="button" id="btn-braille-clear" class="button button-small">Limpiar</button>
+                    <button type="button" id="button-braille-copy" class="button button-small">Copiar Braille</button>
+                    <button type="button" id="button-braille-clear" class="button button-small">Limpiar</button>
                 </div>
                 <div id="braille-unicode-text" class="braille-unicode-box" aria-label="Texto en Braille">${unicodeText}</div>
                 <div class="braille-cells-grid">${cellsHtml}</div>
             `;
-            document.getElementById("btn-braille-copy")?.addEventListener("click", async (e) => {
-                const btn = e.currentTarget;
-                const original = btn.textContent;
+            document.getElementById("button-braille-copy")?.addEventListener("click", async (e) => {
+                const button = e.currentTarget;
+                const original = button.textContent;
                 try {
                     await navigator.clipboard.writeText(unicodeText);
-                    btn.textContent = "¡Copiado!";
+                    button.textContent = "¡Copiado!";
                 } catch {
-                    btn.textContent = "No se pudo copiar";
+                    button.textContent = "No se pudo copiar";
                 }
                 setTimeout(() => {
-                    btn.textContent = original;
+                    button.textContent = original;
                 }, 1500);
             });
         } else {
@@ -485,27 +485,27 @@ export function initTranscribers() {
                 .join("");
             brailleOutput.innerHTML = `
                 <div class="braille-toolbar">
-                    <button type="button" id="btn-braille-copy" class="button button-small">Copiar texto</button>
-                    <button type="button" id="btn-braille-clear" class="button button-small">Limpiar</button>
+                    <button type="button" id="button-braille-copy" class="button button-small">Copiar texto</button>
+                    <button type="button" id="button-braille-clear" class="button button-small">Limpiar</button>
                 </div>
                 <div id="braille-decoded-text" class="braille-unicode-box" aria-label="Texto traducido">${decodedText}</div>
                 <div class="braille-cells-grid">${cellsHtml}</div>
             `;
-            document.getElementById("btn-braille-copy")?.addEventListener("click", async (e) => {
-                const btn = e.currentTarget;
-                const original = btn.textContent;
+            document.getElementById("button-braille-copy")?.addEventListener("click", async (e) => {
+                const button = e.currentTarget;
+                const original = button.textContent;
                 try {
                     await navigator.clipboard.writeText(decodedText);
-                    btn.textContent = "¡Copiado!";
+                    button.textContent = "¡Copiado!";
                 } catch {
-                    btn.textContent = "No se pudo copiar";
+                    button.textContent = "No se pudo copiar";
                 }
                 setTimeout(() => {
-                    btn.textContent = original;
+                    button.textContent = original;
                 }, 1500);
             });
         }
-        document.getElementById("btn-braille-clear")?.addEventListener("click", () => {
+        document.getElementById("button-braille-clear")?.addEventListener("click", () => {
             brailleInput.value = "";
             renderBrailleOutput();
             brailleInput.focus();

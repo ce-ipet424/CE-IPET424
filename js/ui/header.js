@@ -97,7 +97,7 @@ async function initLiveSearch() {
             searchIndexCache = await response.json();
         } catch (error) {
             console.error(error);
-            resultsContainer.innerHTML = `<p class="search-no-results">Error al cargar el buscador.</p>`;
+            resultsContainer.innerHTML = `<p class="modal-search-no-results">Error al cargar el buscador.</p>`;
             return;
         }
     }
@@ -107,7 +107,7 @@ async function initLiveSearch() {
         const query = e.target.value.toLowerCase().trim();
         resultsContainer.innerHTML = "";
         if (query.length === 0) {
-            resultsContainer.innerHTML = `<p class="search-hint">Escribe algo para comenzar la búsqueda en el sitio...</p>`;
+            resultsContainer.innerHTML = `<p class="modal-search-hint">Escribe algo para comenzar la búsqueda en el sitio...</p>`;
             return;
         }
         // 2. Filtramos evaluando título, descripción, tipo Y el array de keywords
@@ -121,12 +121,12 @@ async function initLiveSearch() {
             return matchTitle || matchDesc || matchType || matchKeywords;
         });
         if (filtered.length === 0) {
-            resultsContainer.innerHTML = `<p class="search-no-results">No se encontraron resultados para "${query}".</p>`;
+            resultsContainer.innerHTML = `<p class="modal-search-no-results">No se encontraron resultados para "${query}".</p>`;
             return;
         }
         filtered.forEach((item) => {
             const resultLink = document.createElement("a");
-            resultLink.className = "search-result-item";
+            resultLink.className = "modal-search-result-item";
             if (item.isPdf) {
                 // Si es PDF, le inyectamos los atributos para que abra con tu visor modal de lectura existente
                 resultLink.setAttribute("href", item.url);
@@ -140,9 +140,9 @@ async function initLiveSearch() {
                 resultLink.href = item.url;
             }
             resultLink.innerHTML = `
-                <span class="search-result-type">${item.type}</span>
-                <span class="search-result-title">${item.title}</span>
-                <p class="search-result-desc">${item.description}</p>
+                <span class="modal-search-result-type">${item.type}</span>
+                <span class="modal-search-result-title">${item.title}</span>
+                <p class="modal-search-result-description">${item.description}</p>
             `;
             resultsContainer.appendChild(resultLink);
         });

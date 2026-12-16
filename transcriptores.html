@@ -44,10 +44,10 @@
     <body>
         <!-- PANTALLA DE CARGA -->
         <div id="loader-screen" class="loader-screen">
-            <div id="loader-content" class="loader-content">
-                <div id="loader-spinner" class="loader-spinner"></div>
-                <h2 id="loader-title">Transcriptores de Texto</h2>
-                <div id="loader-subtext"><p>Cargando...</p></div>
+            <div id="loader-screen-content" class="loader-screen-content">
+                <div id="loader-screen-spinner" class="loader-screen-spinner"></div>
+                <h2 id="loader-screen-title">Transcriptores de Texto</h2>
+                <div id="loader-screen-subtext"><p>Cargando...</p></div>
             </div>
         </div>
         <!-- HEADER: TÍTULO, NAVEGACIÓN Y OPCIONES -->
@@ -109,14 +109,16 @@
                         </div>
 
                         <div class="transcriber-actions-row">
-                            <button type="button" id="btn-morse-play" class="button button-small">
-                                ▶ Reproducir audio
+                            <button type="button" id="button-morse-play" class="button button-small">
+                                <span aria-hidden="true">▶</span> Reproducir audio
                             </button>
-                            <button type="button" id="btn-morse-stop" class="button button-small">■ Detener</button>
-                            <button type="button" id="btn-morse-copy" class="button button-small">
+                            <button type="button" id="button-morse-stop" class="button button-small">
+                                <span aria-hidden="true">■</span> Detener
+                            </button>
+                            <button type="button" id="button-morse-copy" class="button button-small">
                                 Copiar resultado
                             </button>
-                            <button type="button" id="btn-morse-clear" class="button button-small">Limpiar</button>
+                            <button type="button" id="button-morse-clear" class="button button-small">Limpiar</button>
                         </div>
                     </div>
 
@@ -155,8 +157,6 @@
         </main>
         <!-- PIE DE PÁGINA -->
         <div id="footer-container" class="footer-container"></div>
-        <!-- BOTÓN DE VOLVER ARRIBA -->
-        <button class="button-round button-scroll-top" id="button-scroll-top" aria-label="Volver arriba">↑</button>
         <!-- VENTANA MODAL DE ACEPTAR TÉRMINOS -->
         <div id="modal-terms-container" class="modal-terms-container"></div>
         <!-- VENTANA MODAL "EN DESARROLLO" -->

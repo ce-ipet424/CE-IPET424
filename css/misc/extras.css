@@ -2,7 +2,7 @@
     ESTILOS DE EASTER EGG
 ========================================== */
 
-/* Estilos para el confeti animado */
+/* CONFETI ANIMADO */
 .confetti-piece {
     z-index: 99999;
     position: fixed;
@@ -25,7 +25,7 @@
     }
 }
 
-/* Animación de giro para el efecto Barrel Roll */
+/* EFECTO DE GIRO (Barrel Roll) */
 html.barrel-roll,
 body.barrel-roll {
     overflow-x: hidden;
