@@ -6,7 +6,7 @@ export async function initMembers() {
     // Si no estamos en la página de nosotros, no hace nada
     if (memberCards.length === 0) return;
     try {
-        const response = await fetch("data/members.json");
+        const response = await fetch("/data/members.json");
         if (!response.ok) throw new Error("No se pudo cargar members.json");
         const membersData = await response.json();
         // Agrupamos las tarjetas por su contenedor principal (grilla) para ajustar las columnas dinámicamente

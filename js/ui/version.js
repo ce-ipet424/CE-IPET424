@@ -5,7 +5,7 @@ let cachedVersion = null;
 
 export async function getVersion({ forceRefresh = false } = {}) {
     if (cachedVersion && !forceRefresh) return cachedVersion;
-    const url = forceRefresh ? `data/version.json?t=${Date.now()}` : "data/version.json";
+    const url = forceRefresh ? `/data/version.json?t=${Date.now()}` : "/data/version.json";
     const response = await fetch(url, {
         cache: forceRefresh ? "no-store" : "default",
     });

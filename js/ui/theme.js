@@ -89,23 +89,23 @@ export function initTheme() {
         const footerVariant = FULL_LOGO_THEMES.has(normalizedTheme) ? normalizedTheme : "light";
         if (logoHeader) {
             if (normalizedTheme === "dark") {
-                logoHeader.src = "assets/img/logos/ce/dark.png";
+                logoHeader.src = "/assets/img/logos/ce/dark.png";
             } else if (normalizedTheme === "mistery") {
-                logoHeader.src = "assets/img/logos/ce/mistery.png";
+                logoHeader.src = "/assets/img/logos/ce/mistery.png";
             } else if (normalizedTheme === "holidays") {
-                logoHeader.src = "assets/img/logos/ce/holidays.png";
+                logoHeader.src = "/assets/img/logos/ce/holidays.png";
             } else if (normalizedTheme === "summer") {
-                logoHeader.src = "assets/img/logos/ce/summer.png";
+                logoHeader.src = "/assets/img/logos/ce/summer.png";
             } else if (normalizedTheme === "pink") {
-                logoHeader.src = "assets/img/logos/ce/pink.png";
+                logoHeader.src = "/assets/img/logos/ce/pink.png";
             } else if (normalizedTheme === "arg") {
-                logoHeader.src = "assets/img/logos/ce/arg.png";
+                logoHeader.src = "/assets/img/logos/ce/arg.png";
             } else {
-                logoHeader.src = "assets/img/logos/ce/light.png";
+                logoHeader.src = "/assets/img/logos/ce/light.png";
             }
         }
         if (logoFooter) {
-            logoFooter.src = `assets/img/logos/full/${footerVariant}.png`;
+            logoFooter.src = `/assets/img/logos/full/${footerVariant}.png`;
         }
     }
     function getMascotSuffix(themeKey) {
@@ -126,7 +126,7 @@ export function initTheme() {
     }
     function updateMascots(themeKey) {
         const suffix = getMascotSuffix(themeKey);
-        const mascotImages = document.querySelectorAll('img[src*="assets/img/mascot/"]');
+        const mascotImages = document.querySelectorAll('img[src*="/assets/img/mascot/"]');
         mascotImages.forEach((img) => {
             const currentSrc = img.getAttribute("src");
             // Extrae el nombre base (happy, hello, normal, wow) quitando cualquier sufijo previo

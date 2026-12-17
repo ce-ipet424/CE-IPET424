@@ -1,7 +1,7 @@
 /* ==========================================
     FUNCIONES DE ACCESIBILIDAD WEB
 ========================================== */
-import { playSound } from "../utils/sound.js";
+import { playSound } from "/js/utils/sound.js";
 
 /* ==========================================
     FUENTE DYSLEXIC

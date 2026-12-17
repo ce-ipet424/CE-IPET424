@@ -1,7 +1,7 @@
 /* ==========================================
     MÓDULO DE ACCESIBILIDAD: TAMAÑO DE FUENTE
 ========================================== */
-import { playSound } from "../utils/sound.js";
+import { playSound } from "/js/utils/sound.js";
 
 const LEVELS = [85, 90, 95, 100, 105, 110, 115, 120, 125, 130];
 let currentLevelIndex =

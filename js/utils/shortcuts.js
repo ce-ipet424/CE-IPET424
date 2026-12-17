@@ -14,7 +14,7 @@ export function initShortcuts() {
         a: "header-button-accessibility",
         i: "header-button-info",
 
-        o: "button-dark",
+        o: "button-theme-dark",
         d: "button-rest",
         l: "button-copy-link",
     };

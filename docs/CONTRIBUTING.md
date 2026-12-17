@@ -2,7 +2,7 @@
 
 ¡Bienvenido al equipo de desarrollo del sitio web del Centro de Estudiantes del IPET N° 424!
 
-Este documento fija las pautas de trabajo para mantener el código limpio, ordenado y sin conflictos cuando se programa en equipo. Para entender cómo está organizado el proyecto, antes conviene leer [ARCHITECTURE.md](./ARCHITECTURE.md).
+Este documento fija las pautas de trabajo para mantener el código limpio, ordenado y sin conflictos cuando se programa en equipo. Para entender cómo está organizado el proyecto, antes conviene leer [ARCHITECTURE.md](/docs/ARCHITECTURE.md).
 
 ---
 
@@ -16,7 +16,7 @@ Cada push a `main` se publica en producción mediante GitHub Pages. Por eso no s
 4. **Al terminar la tarea.** Hacé un commit siguiendo el formato de la sección 2, subí la rama con `git push` y abrí un pull request hacia `main`.
 5. **Revisión.** Antes de integrar, revisá el pull request en el navegador: probá la página afectada en celular y en computadora, y en modo claro y oscuro.
 
-Si tenés dudas con el número de versión que corresponde al commit, revisá el historial del repositorio y el [CHANGELOG](../CHANGELOG.md) antes de enviar los cambios.
+Si tenés dudas con el número de versión que corresponde al commit, revisá el historial del repositorio y el [CHANGELOG](/CHANGELOG.md) antes de enviar los cambios.
 
 ---
 
@@ -86,7 +86,7 @@ Todo componente nuevo tiene que poder usarse con teclado, mostrar el foco con `:
 
 ## 4. Estructura de archivos y carpetas
 
-La estructura completa, con la función de cada archivo, está en [ARCHITECTURE.md](./ARCHITECTURE.md). Estas son las carpetas principales:
+La estructura completa, con la función de cada archivo, está en [ARCHITECTURE.md](/docs/ARCHITECTURE.md). Estas son las carpetas principales:
 
 ```text
 CE-IPET424/

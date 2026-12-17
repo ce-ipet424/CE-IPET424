@@ -9,7 +9,7 @@ export async function initHolidaysWidget() {
     const container = document.getElementById("widget-holidays-content");
     try {
         // Cargar el JSON de feriados
-        const response = await fetch("data/holidays.json");
+        const response = await fetch("/data/holidays.json");
         if (!response.ok) throw new Error("No se pudo cargar holidays.json");
         const holidays = (await response.json()).items;
         const today = new Date();
@@ -70,7 +70,7 @@ export async function initDaysWidget() {
     const dayTextContainer = document.getElementById("widget-day-text");
     if (!dayTextContainer) return;
     try {
-        const response = await fetch("data/days.json");
+        const response = await fetch("/data/days.json");
         if (!response.ok) throw new Error("No se pudo cargar days.json");
         const { items: daysList } = await response.json();
         if (!daysList || daysList.length === 0) {
@@ -107,7 +107,7 @@ export async function initDailyQuoteWidget() {
     const quoteAuthorContainer = document.getElementById("widget-quote-author");
     if (!quoteTextContainer) return;
     try {
-        const response = await fetch("data/quotes.json");
+        const response = await fetch("/data/quotes.json");
         if (!response.ok) throw new Error("Failed to load quotes.json");
         const { items: quotesList } = await response.json();
         if (!quotesList || quotesList.length === 0) {
@@ -147,7 +147,7 @@ export async function initFactsWidget() {
     const copyButton = document.getElementById("button-copy-fact");
     if (!factText || !rerollButton) return;
     try {
-        const response = await fetch("data/facts.json");
+        const response = await fetch("/data/facts.json");
         if (!response.ok) throw new Error("No se pudo cargar facts.json");
         factsList = (await response.json()).items;
         if (factsList.length > 0) {

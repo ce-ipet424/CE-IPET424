@@ -1,8 +1,8 @@
 /* ==========================================
     VENTANAS MODALES EN SECUENCIA
 ========================================== */
-import { getVersion } from "./version.js";
-import { extractLatestVersionChanges } from "../utils/changelog.js";
+import { getVersion } from "/js/ui/version.js";
+import { extractLatestVersionChanges } from "/js/utils/changelog.js";
 
 export async function initModals() {
     let CURRENT_VERSION;

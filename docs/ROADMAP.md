@@ -3,7 +3,7 @@
 > **Planificación de versiones y ciclo de vida del Portal Institucional**
 > **Fecha de lanzamiento oficial (v1.0):** 16 de marzo de 2027
 
-Este documento refleja el estado real del proyecto según el [CHANGELOG](../CHANGELOG.md). Las versiones completadas se marcan con `[x]`. Las pendientes se renumeraron a partir de la 0.49, siguiendo el orden original de prioridades. Cuando una función está hecha solo en parte, se aclara entre paréntesis.
+Este documento refleja el estado real del proyecto según el [CHANGELOG](/CHANGELOG.md). Las versiones completadas se marcan con `[x]`. Las pendientes se renumeraron a partir de la 0.49, siguiendo el orden original de prioridades. Cuando una función está hecha solo en parte, se aclara entre paréntesis.
 
 ---
 

@@ -1,17 +1,17 @@
 /* ==========================================
     BOTONES DE INTERFAZ Y UTILIDADES
 ========================================== */
-import { playSound } from "../utils/sound.js";
+import { playSound } from "/js/utils/sound.js";
 
 function getAsideLabels(aside, isOpen) {
     const id = aside?.id || "";
-    if (id === "aside-news") {
+    if (id === "aside-drawer-news") {
         return {
             ariaLabel: isOpen ? "Cerrar panel de novedades" : "Abrir panel de novedades",
             title: isOpen ? "Cerrar panel" : "Abrir panel",
         };
     }
-    if (id === "aside-widgets") {
+    if (id === "aside-drawer-widgets") {
         return {
             ariaLabel: isOpen ? "Cerrar panel de widgets" : "Abrir panel de widgets",
             title: isOpen ? "Cerrar panel" : "Abrir panel",

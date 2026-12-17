@@ -4,7 +4,7 @@
 // Variable global en el archivo para guardar el índice una vez descargado
 let searchIndexCache = null;
 const ADMIN_PASSKEY = "CE2027";
-const ADMIN_URL = "admin/index.html";
+const ADMIN_URL = "/admin/index.html";
 
 export function initHeader() {
     const modal = document.getElementById("header-modal");
@@ -92,7 +92,7 @@ async function initLiveSearch() {
     // 1. Cargamos el archivo JSON mediante fetch la primera vez
     if (!searchIndexCache) {
         try {
-            const response = await fetch("data/search-index.json");
+            const response = await fetch("/data/search-index.json");
             if (!response.ok) throw new Error("No se pudo cargar el índice de búsqueda");
             searchIndexCache = await response.json();
         } catch (error) {
@@ -169,7 +169,7 @@ function loadQrLibrary() {
             return;
         }
         const script = document.createElement("script");
-        script.src = "assets/libs/qr-code-styling.min.js";
+        script.src = "/assets/libs/qr-code-styling.min.js";
         script.async = true;
         script.onload = () => resolve();
         script.onerror = () => reject(new Error("No se pudo cargar assets/libs/qr-code-styling.min.js"));
@@ -201,7 +201,7 @@ function initSiteShareQr() {
             return;
         }
         const currentUrl = window.location.href;
-        const CE_LOGO_PATH = "../../assets/img/favicons/light.png";
+        const CE_LOGO_PATH = "/assets/img/favicons/light.png";
         const presetOptions = {
             width: 200,
             height: 200,
@@ -247,15 +247,13 @@ function initSiteShareQr() {
 }
 
 function initAdminAccessModal(onClose) {
-    const form = document.getElementById("form-admin-access");
+    const form = document.getElementById("modal-admin-access-form");
     const input = document.getElementById("input-admin-password");
     const errorMsg = document.getElementById("admin-error-msg");
     if (!form || !input) return;
-
     if (errorMsg) errorMsg.hidden = true;
     input.value = "";
     setTimeout(() => input.focus(), 100);
-
     form.onsubmit = (e) => {
         e.preventDefault();
         if (input.value.trim() === ADMIN_PASSKEY) {
