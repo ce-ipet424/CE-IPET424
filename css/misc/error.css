@@ -1,5 +1,5 @@
 /* ==========================================
-    PÁGINA DE ERROR 404
+    PÁGINA DE ERROR 404 — BASE
 ========================================== */
 .error-section {
     padding: var(--space-xl) var(--space-base);
@@ -15,4 +15,10 @@
 }
 .button-home {
     margin-top: var(--space-sm);
+}
+
+/* ==========================================
+    PÁGINA DE ERROR 404 — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }

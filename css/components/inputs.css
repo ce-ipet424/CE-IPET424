@@ -1,5 +1,5 @@
 /* ==========================================
-    INPUTS
+    INPUTS — BASE
 ========================================== */
 .input {
     margin: var(--space-2xs) 0;
@@ -17,9 +17,8 @@
     outline: none;
     box-shadow: var(--shadow-input-focus);
 }
-/* ==========================================
-    TEXTAREA
-========================================== */
+
+/* --- Textarea (Base) --- */
 .textarea {
     padding: var(--space-sm);
     border: 2px solid var(--border-input);
@@ -36,9 +35,8 @@
     outline: none;
     box-shadow: var(--shadow-input-focus);
 }
-/* ==========================================
-    SELECT (desplegable)
-========================================== */
+
+/* --- Select (Base) --- */
 .select {
     padding: var(--space-sm);
     border: 2px solid var(--border-input);
@@ -83,9 +81,8 @@ select:open::picker-icon {
     transform: rotate(180deg);
 }
  */
-/* ==========================================
-    INPUT DE COLOR
-========================================== */
+
+/* --- Input de color (Base) --- */
 input[type="color"] {
     padding: var(--space-2xs);
     border: 2px solid var(--border-input);
@@ -105,9 +102,8 @@ input[type="color"]:focus {
     outline: none;
     box-shadow: var(--shadow-input-focus);
 }
-/* ==========================================
-    SUBIR ARCHIVO
-========================================== */
+
+/* --- Subir archivo (Base) --- */
 input[type="file"]::file-selector-button {
     margin-right: var(--space-xs);
     padding: var(--space-xs) var(--space-sm);
@@ -128,9 +124,8 @@ input[type="file"]::file-selector-button:active {
     transform: scale(0.96) translateY(3px);
     transition: var(--transition-active);
 }
-/* ==========================================
-    CONTROLADOR DE VOLUMEN DE SONIDO
-========================================== */
+
+/* --- Controlador de volumen de sonido (Base) --- */
 .sound-volume-control {
     display: flex;
     flex-direction: column;
@@ -157,9 +152,8 @@ input[type="file"]::file-selector-button:active {
     background: rgba(128, 128, 128, 0.35);
     cursor: pointer;
 }
-/* ==========================================
-    CONTROLADOR DE TAMAÑO DE FUENTE
-========================================== */
+
+/* --- Controlador de tamaño de fuente (Base) --- */
 .font-size-control {
     display: flex;
     flex-direction: column;
@@ -189,6 +183,12 @@ input[type="file"]::file-selector-button:active {
     min-width: 3rem;
     font-weight: bold;
     user-select: none;
+}
+
+/* ==========================================
+    INPUTS — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }
 
 /* --- Chrome, Edge, Safari --- 

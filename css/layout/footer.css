@@ -1,6 +1,6 @@
-/* ==========================================
-    PIE DE PÁGINA (FOOTER)
-========================================== */
+/* ==========================================================================
+    PIE DE PÁGINA (FOOTER) — BASE
+========================================================================== */
 .footer-card {
     width: 100%;
     max-width: 97%;
@@ -33,7 +33,6 @@
     margin: var(--space-xs) 0;
     text-align: left;
 }
-
 .footer-ce-text {
     margin: var(--space-xs) 0;
     font-size: var(--fs-xs);
@@ -80,9 +79,7 @@
     color: var(--text-footer-hover) !important;
 }
 
-/* ==========================================
-    ÍCONOS CON MASK-IMAGE EN EL FOOTER
-========================================== */
+/* --- Íconos con mask-image en el footer (Base) --- */
 .footer-link::before {
     flex-shrink: 0;
     width: 16px;
@@ -137,6 +134,9 @@
     text-align: center;
 }
 
+/* ==========================================================================
+    PIE DE PÁGINA (FOOTER) — PC (>= 1024px)
+========================================================================== */
 @media (min-width: 1024px) {
     .footer-card {
         width: 100%;

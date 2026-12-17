@@ -1,5 +1,5 @@
 /* ==========================================
-    TARJETAS DE SECCIONES Y SUBSECCIONES
+    TARJETAS DE SECCIONES Y SUBSECCIONES — BASE
 ========================================== */
 .section-card {
     padding: var(--space-md) var(--space-lg);
@@ -37,9 +37,7 @@ h6 {
     overflow-wrap: break-word;
 }
 
-/* ========================================
-    ANIMACIONES DE APARICIÓN AL HACER SCROLL
-======================================== */
+/* --- Animaciones de aparición al hacer scroll (Base) --- */
 .section-card,
 .subsection-card {
     transform: translateY(30px);
@@ -49,7 +47,6 @@ h6 {
         transform 0.3s ease;
     will-change: opacity, transform;
 }
-/* Estado final cuando entra en pantalla */
 .section-card.animated,
 .subsection-card.animated {
     transform: translateY(0);
@@ -59,4 +56,10 @@ h6 {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     column-gap: var(--space-base);
+}
+
+/* ==========================================
+    TARJETAS DE SECCIONES Y SUBSECCIONES — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }

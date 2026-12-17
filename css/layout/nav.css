@@ -1,12 +1,12 @@
-/* ==========================================
-    BARRA DE NAVEGACIÓN POR SUBPÁGINAS (NAV)
-========================================== */
+/* ==========================================================================
+    BARRA DE NAVEGACIÓN POR SUBPÁGINAS (NAV) — BASE
+========================================================================== */
 .nav-card {
     z-index: 150;
     position: sticky;
     top: 95px;
     width: 100%;
-    max-width: 95%;
+    max-width: 97%;
     margin: var(--space-xs) auto;
     border-radius: var(--radius-lg);
     background: var(--bg-base-inverted);
@@ -26,29 +26,7 @@
     color: var(--link-hover) !important;
 }
 
-@media (min-width: 1024px) {
-    .nav-card {
-        display: flex;
-        justify-content: center;
-        width: 100%;
-        max-width: 61.5%;
-    }
-    .nav-menu {
-        display: flex;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
-        gap: var(--space-lg);
-        text-align: center;
-    }
-    .nav-button-menu {
-        display: none !important;
-    }
-}
-
-/* ==========================================
-    ANIMACIÓN DE SUBRAYADO EN HOVER
-========================================== */
+/* --- Animación de subrayado en hover --- */
 .nav-menu-link::after {
     position: absolute;
     bottom: -3px; /* Separación respecto al texto */
@@ -74,4 +52,27 @@
 .nav-menu-link:focus-visible::after,
 .nav-menu-link.is-active::after {
     transform: scaleX(1);
+}
+
+/* ==========================================================================
+    BARRA DE NAVEGACIÓN POR SUBPÁGINAS (NAV) — PC (>= 1024px)
+========================================================================== */
+@media (min-width: 1024px) {
+    .nav-card {
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        max-width: 61.5%;
+    }
+    .nav-menu {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        gap: var(--space-lg);
+        text-align: center;
+    }
+    .nav-button-menu {
+        display: none !important;
+    }
 }

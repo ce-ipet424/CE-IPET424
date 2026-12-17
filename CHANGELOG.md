@@ -37,7 +37,7 @@ CAMBIOS VISUALES
 CLASES E IDS (HTML - CSS)
 
 - Se renombraron casi todas las clases e ids de los componentes (footer, header, asides, modales, quick-nav y pdf-reader)
-  incluyendo sus elementos internos. También se renombraron las clases e ids del loader, página 404 y las herramientas. - Los cambios principalmente se enfocan en que todas las clases inlcuyan el elemento principal al inicio, para mayor claridad y evitar tanta diversidad de clases. Asimismo, mayor coherencia en los archivos css
+  incluyendo sus elementos internos. También se renombraron las clases e ids del loader, página `404.html` y las herramientas. - Los cambios principalmente se enfocan en que todas las clases inlcuyan el elemento principal al inicio, para mayor claridad y evitar tanta diversidad de clases. Asimismo, mayor coherencia en los archivos css
 
 LIMPIEZA Y REORDENAMIENTO DE CÓDIGO
 
@@ -51,7 +51,7 @@ LIMPIEZA Y REORDENAMIENTO DE CÓDIGO
 - Se reordenaron muchas propiedades y selectores css, y se agregaron muchos comentarios de separación
 - Se eliminó la función para estilizar o remplazar las imágenes de enlaces rotos (`main.js`) y los estilos correspondientes en `errors.css`
 - Se eliminó `specific.css` y el contenido se movió a otros archivos
-- Se actualizó humans, el readme y el árbol de carpetas
+- Se actualizó humans, el `README.md` y el `ARCHITECTURE.md`
 
 OTROS
 
@@ -99,6 +99,25 @@ OTROS
 - Se eliminó el despliegue en GitHub Pages y la información relacionada en el Readme, debido a que no se utilizaba
 - Se corrigió la ubicación de la función del clima en el Readme
 
+### v0.59.5-alpha (16/12/26)
+
+- Se agregó un media query para pc a la mayoria de archivos css que no tenían (todos los de `global/`, `components/`, `misc/`, y algunos de `base/`). Los no afectados son los de `modules/`
+- Se separaron algunos estilos exclusivos de pc en estos media querys, y se quitaron de media querys estilos genéricos (sobre todo en los archivos de `layout/`)
+- El tamaño mínimo de fuente en el clamp() es de 13px en lugar de 12px
+- La tarjeta del Quick Nav ahora mide 85% en celular
+- Las tarjetas de Content y Nav ahora miden 97% en celular, igual que el Header y Footer
+- Se cambió el orden de importación de algunos archivos de `css/components`
+- Se modificaron todos los comentarios de los archivos previamente mencionados, para mayor claridad y separación de secciones
+
+### v0.59.6-alpha (16/12/26)
+
+- Nuevos archivos en `components/`: floating-nav y modal-media-viewer (para componentes futuros)
+    - Nuevos archivos css para estos nuevos componentes
+- Los html ahora tienen los contenedores vacíos para estos nuevos componentes
+- Los nav de los html ya no tienen el botón de menú
+- Se corrigieron muchos nombres archivos que les faltaba la extensión o las comillas invertidas en ``CHANGELOG.md`
+- Se actualizó `humans.txt`, el `README.md` y el `ARCHITECTURE.md`
+
 ---
 
 ## v0.58.0-alpha - Versión Principal (11/12/26)
@@ -111,7 +130,7 @@ Actualización de SEO y Metadatos
 - Se creó el archivo `sitemap.xml` con toda la estructura de rutas públicas del sitio.
 - Se agregaron etiquetas Open Graph y Twitter Cards personalizadas en todas las subpáginas para mejorar la vista previa al compartir enlaces en redes sociales y WhatsApp.
 - Nuevo `link rel="author"` en el index, para dirigir a `humans.txt`
-- Se actualizó el árbol de carpetas
+- Se actualizó el `ARCHITECTURE.md`
 
 ---
 
@@ -192,14 +211,14 @@ OTROS
 - Se eliminó la barra de progreso de lectura del header
 - Se eliminó una función obsoleta de `buttons.js` la cual iba a servir para el botón de resetear estilos
 - Se renombraron algunas clases
-- Se reordenaron las subpáginas del readme y se actualizó humans
+- Se reordenaron las subpáginas del `README.md` y se actualizó humans
 
 ### v0.57.1-alpha (11/12/26)
 
 - El qr descargado ahora incluye la dirección web abreviada en el nombre, en lugar de solo "Código QR"
 - El panel principal de opciones del QR ahora muestra la vista previa del nombre del archivo
 - Los modales ahora tienen altura máxima
-- Se actualizó el árbol de carpetas
+- Se actualizó el `ARCHITECTURE.md`
 
 ---
 
@@ -224,7 +243,7 @@ OTROS
 - Se renombraron las clases e ID de todos los botones de tema
 - Se eliminó la carga de hojas de estilo obsoletas en `styles.css`
 - Nuevo gradiente para el modo Arg
-- Se actualizó el árbol de carpetas, readme y humans
+- Se actualizó el `ARCHITECTURE.md`, `README.md` y humans
 
 ---
 
@@ -251,12 +270,12 @@ OTROS
 - Las letras en modo código tienen menos separación
 - El subtítulo del header ahora comienza con "Sitio" en lugar de "Portal"
 - Reorganización de `header.css` debido a su extensión
-- Se arregló el formato de muchos nombres de archivos en el changelog agregando comillas invertidas
+- Se arregló el formato de muchos nombres de archivos en el `CHANGELOG.md` agregando comillas invertidas
 - Se renomrbaron muchas clases del header y botones, y se crearon algunas nuevas
 - Los svg de los botones del header fueron renombrados para incluir button- al inicio
 - Los svg del footer fueron renombrados para incluir link- al inicio
 - `terminos.html` ahora incluye el modal de lectura de pdf
-- Se actualizó el README, el árbol de carpetas, humans y robots
+- Se actualizó el README, el `ARCHITECTURE.md`, `humans.txt` y `robots.txt`
 
 ## v0.55.1-alpha (03/12/26)
 
@@ -277,7 +296,7 @@ OTROS
 - Los gradientes de modo claro y rosa ya no incluyen el celeste más oscuro, y el de modo oscuro ya no incluye el azul más oscuro
 - Se arregló el tamaño del modal de navegación rápida
 - Las tarjetas de secciones y subsecciones tienen mayor padding
-- Se actualizó el árbol de carpetas, humans y robots
+- Se actualizó el `ARCHITECTURE.md`, `humans.txt` y `robots.txt`
 
 ---
 
@@ -288,7 +307,7 @@ OTROS
     - Funciona con los nuevos archivos `transcribers.css` y `transcribers.js`
     - Permite transcribir texto a Código Morse o Braille y viceversa, y copiar el resultado
 - Los enlaces de navegación del Header ahora tienen un título más extenso
-- Se actualizó el árbol de carpetas y el README
+- Se actualizó el `ARCHITECTURE.md` y el README
 - Nuevo icono de advertencia en `assets/img/icons/` para incluir en el futuro en el Banner de Sin Conexión
 
 ### v0.53.1-alpha (02/12/26)
@@ -336,7 +355,7 @@ OTROS
 - Se modificaron los estilos del input de color
 - Los estilos de los select, inputs numéricos y de color ahora se encuentran en `inputs.css`
 - Se eliminó el `user-select: none` a los títulos y textos
-- Se actualizó el árbol de carpetas
+- Se actualizó el `ARCHITECTURE.md`
 
 ### v0.52.1-alpha (30/11/26)
 
@@ -355,7 +374,7 @@ OTROS
 - Nuevo botón en el modal de "Compartir Sitio" el cual genera un código QR de la página donde se encuentra
 - Nuevo índice de búsqueda para acceder al generador QR
 - El grid de tarjetas ahora tiene menos separación
-- Se actualizó humans y el árbol de carpetas
+- Se actualizó `humans.txt` y el `ARCHITECTURE.md`
 
 ### v0.51.1-alpha (29/11/26)
 
@@ -390,11 +409,11 @@ OTROS
 - Los colores del modal de pdf ahora se manejan con variables y son diferentes en cada tema
 - Nuevo botón de Generar QR en el modal de Compartir Sitio (sin función de momento)
 - Se renombraron algunas clases del header, el modal de pdf y de navegación rápida para mayor consistencia
-- Se actualizó el árbol de archivos/carpetas
+- Se actualizó el `ARCHITECTURE.md`
 
 ### v0.50.2-alpha (28/11/26)
 
-- Se actualizó `MILESTONES.md` y se corrigió una línea del changelog
+- Se actualizó `MILESTONES.md` y se corrigió una línea del `CHANGELOG.md`
 
 ---
 
@@ -429,7 +448,7 @@ OTROS
 - Nuevos archivos en `admin` para controlar la administración de archivos json del sitio
 - Nuevo formato en algunos archivos json
 - Se movió el repositorio a una organización a nombre del C.E. IPET 424
-- Se actualizaron los enlaces del README y `search-index.json` a la nueva ubicación del respositorio
+- Se actualizaron los enlaces del `README.md` y `search-index.json` a la nueva ubicación del respositorio
 - Se arregló un enlace del README
 
 ### v0.48.1-alpha (21/11/26)
@@ -458,11 +477,11 @@ OTROS
 - Ahora se importan únicamente en las páginas donde se utilizan
 - Se renombró `secret.css` a `extras.css`
 - Se reworkeó la función para subir los asides al llegar al footer
-- Se actualizó humans y el árbol de carpetas
+- Se actualizó `humans.txt` y el `ARCHITECTURE.md`
 
 ### v0.47.1-alpha (21/11/26)
 
-- Ahora 404.html no tiene header ni footer
+- Ahora `404.html` no tiene header ni footer
 - Encima del título de 404 Error, ahora hay una nueva ilustración de la mascota
     - Esta es la primera vez que aparece la mascota oficialmente en el sitio web
 - El título de 404 Error ahora es más pequeño
@@ -494,14 +513,14 @@ OTROS
 - Nueva función en `header.js` para manejar el buscador
 - Archivo `data/search-index.json` para guardar las búsquedas y palabras clave
 - Ahora los botones tienen `display: inline-block` y se pueden separar mejor
-- Se agregó la clase de `section-card` a la tarjeta de 404.html
+- Se agregó la clase de `section-card` a la tarjeta de `404.html`
 - Se quitó la animación de Scroll Reveal de los botones
 - Se agrandó el tamaño de fuente de la hora de los horarios
 
 ### v0.45.1-alpha (11/11/26)
 
 - Se eliminó la tarjeta de navegación de todos los html (la última)
-- Se actualizó el árbol de carpetas
+- Se actualizó el `ARCHITECTURE.md`
 
 ### v0.45.2-alpha (13/11/26)
 
@@ -515,7 +534,7 @@ OTROS
 - Nueva función de lectura nativa de pdfs dentro del sitio
     - Las tarjetas de pdf ahora tienen un botón de LEER PDF junto al de DESCARGAR
     - Abre un modal con el nombre del pdf, botón de cerrar, expandir y modo descanso y opciones nativas del lector de pdf
-- Ahora más secciones de pdfs se muestran como ``grid-cards`
+- Ahora más secciones de pdfs se muestran como `grid-cards`
 - Los botones ahora tienen también la animación de Scroll Reveal
 - El formulario de Google ahora tiene un botón para abrir en una pestaña nueva
 - Se modificó el autor y título de todos los pdf (en los metadatos)
@@ -531,7 +550,7 @@ OTROS
 - Nuevo campo en `days.json`: TIPO, para separar entre Nacionales y Mundiales
 - Nueva carpeta `docs/` en la raíz, la cual contiene los archivos ARCHITECTURE, CONTRIBUTING y ROADMAP
 - Archivo `js/utils/animations.js` para manejar las animaciones de Scroll Reveal
-- Árbol de carpetas actualizado
+- `ARCHITECTURE.md` actualizado
 
 ---
 
@@ -539,7 +558,7 @@ OTROS
 
 - El número de versión ahora se maneja desde `version.json`
     - Los archivos de README, footer y modals ahora tienen automatizado el numerado de versión
-- La función para extrar los cambios del changelog fue movida a `js/utils/changelog.js` y se rescribió gran parte de la función
+- La función para extrar los cambios del `CHANGELOG.md` fue movida a `js/utils/changelog.js` y se rescribió gran parte de la función
 - Los estilos del modal de novedades ahora se encuentran en `modals.js`
 - Se agregó el atributo `defer` a la importación de librerías en calendario y horarios
 - Se corrigió el contenedor de los aside en calendario y horarios
@@ -547,7 +566,7 @@ OTROS
 - La carpeta `data/` ahora se encuentra en la raíz del proyecto
 - Se actualizaron las rutas
 - La clase `content-card` se renombró a `main-content`
-- Se actualizó el árbol de carpetas
+- Se actualizó el `ARCHITECTURE.md`
 
 ### v0.42.1-alpha (08/11/26)
 
@@ -594,9 +613,9 @@ OTROS
 
 - Se actualizaron completamente los Términos y Condiciones
 - Se agregó la subpágina `noticias.html` (vacía de momento) para evitar los enlaces rotos
-- En el changelog, los números de versiones ya no incluyen corchetes
+- En el `CHANGELOG.md`, los números de versiones ya no incluyen corchetes
 - Corregidos muchos errores de ortografía en varios archivos
-- Se actulizó el árbol de carpetas
+- Se actulizó el `ARCHITECTURE.md`
 
 ---
 
@@ -670,7 +689,7 @@ CAMBIOS VARIADOS
 - Se agregó este estilo de tarjetas cuadradas a varias secciones en subpáginas
 - Se cambió el gradiente de fondo del footer, haciéndolo más oscuro
 - El spinner de carga es más grande y ancho
-- Se actualizó el árbol de carpetas y archivos
+- Se actualizó el `ARCHITECTURE.md` y archivos
 
 ### v0.40.2-alpha (08/11/26)
 
@@ -711,9 +730,9 @@ CAMBIOS VARIADOS
     - `.github/ISSUE_TEMPLATE/feature_request.yml`
     - `.github/CODE_OF_CONDUCT.md`
     - `.github/PULL_REQUEST_TEMPLATE.md`
-- Se amplió el changelog incluyendo el historial desde la primera versión
+- Se amplió el `CHANGELOG.md` incluyendo el historial desde la primera versión
 - Las versiones de número redondo ahora incluyen el título de Versión Principal Mayor (a excepción de la 0.10)
-- Se corrigieron algunos niveles de viñeta en el changelog
+- Se corrigieron algunos niveles de viñeta en el `CHANGELOG.md`
 
 ### v0.38.1-alpha (04/11/26)
 
@@ -722,17 +741,17 @@ CAMBIOS VARIADOS
     - `.github/ISSUE_TEMPLATE/feature_request.yml`
     - `.github/CODE_OF_CONDUCT.md`
     - `.github/PULL_REQUEST_TEMPLATE.md`
-- Se amplió el changelog incluyendo el historial desde la primera versión
+- Se amplió el `CHANGELOG.md` incluyendo el historial desde la primera versión
 - Las versiones de número redondo ahora incluyen el título de Versión Principal Mayor (a excepción de la 0.10)
-- Se corrigieron algunos niveles de viñeta en el changelog
+- Se corrigieron algunos niveles de viñeta en el `CHANGELOG.md`
 
 ### v0.38.2-alpha (04/11/26)
 
-- Changelog
+- `CHANGELOG.md`
 
 ### v0.38.3-alpha (04/11/26)
 
-- Corregidos niveles del changelog
+- Corregidos niveles del `CHANGELOG.md`
 
 ### v0.38.4-alpha (04/11/26)
 
@@ -776,7 +795,7 @@ CAMBIOS VARIADOS
 - Nuevos archivos css `calendar.css`, `schedules.css` y `controls.css` para manejar los estilos
 - Archivo json para guardar los horarios
 - Se eliminaron las carpetas `assets/img/` `placeholder`, `posts` y `schedules`
-- Se actualizó el árbol de carpetas y humans.txt
+- Se actualizó el `ARCHITECTURE.md` y humans.txt
 - Se actualizaron comentarios
 - Cambios secretos
 
@@ -838,7 +857,7 @@ CAMBIOS VARIADOS
 
 ### v0.36.6-alpha (29/10/26)
 
-- Se actualizó el árbol de carpetas de `ARCHITECTURE.md`
+- Se actualizó el `ARCHITECTURE.md` de `ARCHITECTURE.md`
 
 ### v0.36.7-alpha (29/10/26)
 
@@ -896,7 +915,7 @@ CAMBIOS VARIADOS
 
 ### v0.34.3-alpha (19/10/26)
 
-- Ahora 404.html tiene el footer insertado en lugar de su propio footer
+- Ahora `404.html` tiene el footer insertado en lugar de su propio footer
 - Se arregló la función de `initPageTitle`
 
 ---
@@ -931,7 +950,7 @@ CAMBIOS VARIADOS
 - Se cambió la puntuación del subtítulo del header
 - Se cambió el color de borde y hover de los botones/inputs: ahora es lila
 - Se cambió el color de hover del botón de los aside
-- El footer de 404.html ahora tiene una sola línea y no tiene el logo
+- El footer de `404.html` ahora tiene una sola línea y no tiene el logo
 - Se cambiaron los colores del party-mode y se agregaron más
 - Se corrigió un enlace del README
 
@@ -983,7 +1002,7 @@ CAMBIOS VARIADOS
 - Se cambió la función para renderizar la pantalla de carga, de forma que muestra un texto diferente dependiendo la subpágina
 - Se añadió una función de respaldo pars cargar dinámicamente el título de las páginas
 - Se renombró la carpeta `pages` a `misc` para incluir reglas css especificas o aleatorias
-- Se actualizó el árbol de carpetas
+- Se actualizó el `ARCHITECTURE.md`
 
 ### v0.31.1-alpha (08/10/26)
 
@@ -1036,15 +1055,15 @@ CAMBIOS VARIADOS
 - Se eliminó el color de fondo al hacer hover en los links del menu
 - Se agregaron nuevos atajos de teclado para abrir el nuevo aside y para cerrar los modales
 - Se corrigió el atajo para abrir el aside antiguo
-- Se modificó la funcion de `extractLatestVersionChanges` para adaptarse al nuevo formato del changelog
+- Se modificó la funcion de `extractLatestVersionChanges` para adaptarse al nuevo formato del `CHANGELOG.md`
 - Se agregó un nuevo archivo `assets/data/facts.json` para guardar los datos curiosos
 - Se agregaron nuevos archivos .MD:
 
-1. `ARCHITECTURE.md` el cual incluye el árbol de carpetas y archivos que previamente estaba en el README
+1. `ARCHITECTURE.md` el cual incluye el `ARCHITECTURE.md` y archivos que previamente estaba en el README
 2. `CONTRIBUTING.md que incluye una guía de estándares y convenciones de desarrollo para el sitio
 
-- El archivo de changelog ahora está en formato `.MD` y contiene el nombre completo de las versiones
-- `README.md` ahora contiene un changelog más reducido y se actualizó la tabla de contenidos
+- El archivo de `CHANGELOG.md` ahora está en formato `.MD` y contiene el nombre completo de las versiones
+- `README.md` ahora contiene un `CHANGELOG.md` más reducido y se actualizó la tabla de contenidos
 - Se cambiaron algunas clases del aside
 - Se corrigió el error de la barra de progreso, ahora se encuentra centrada correctamente en el header
 - Se corrigieron rutas de sonido y de cursores
@@ -1054,8 +1073,8 @@ CAMBIOS VARIADOS
 
 - Ahora el escudo en el header dirige a la página web del colegio
 - Se arregló el atajo de teclado para cerrar los modales
-- El roadmap del README se movió al nuevo archivo `ROADMAP.md`
-- Se actualizó el árbol de carpetas
+- El roadmap del `README.md` se movió al nuevo archivo `ROADMAP.md`
+- Se actualizó el `ARCHITECTURE.md`
 - Se cambiaron los valores de z-index
 - Se agregó la carpeta `assets/img/schedules` para una futura función
 - Se eliminó el `link rel="manifest"` de los html a fin de trabajarlo en un futuro
@@ -1108,7 +1127,7 @@ CAMBIOS VARIADOS
 - Se agregó un botón en accesibilidad para cambiar a una fuente de texto para personas con dislexia.
 - Se agregó un atajo de teclado para abrir el aside.
 - Se movieron los temas de accesibilidad a su propio archivo CSS.
-- Se actualizó el `README.md` y su árbol de carpetas.
+- Se actualizó el `README.md` y su `ARCHITECTURE.md`.
 
 ### v0.29.3-alpha (02/10/26)
 
@@ -1170,7 +1189,7 @@ CAMBIOS VARIADOS
 
 ### v0.28.2-alpha (29/09/26)
 
-- Se actualizó el changelog.
+- Se actualizó el `CHANGELOG.md`.
 
 ---
 
@@ -1223,7 +1242,7 @@ CAMBIOS VARIADOS
 
 ### v0.27.10-alpha (24/09/26)
 
-- Se reordenó el changelog.
+- Se reordenó el `CHANGELOG.md`.
 
 ### v0.27.11-alpha (24/09/26)
 
@@ -1300,7 +1319,7 @@ CAMBIOS VARIADOS
 
 ### v0.23.1-alpha (08/09/26)
 
-- Se actualizó el footer en 404.html
+- Se actualizó el footer en `404.html`
 
 ### v0.23.2-alpha (12/09/26)
 
@@ -1385,11 +1404,11 @@ CAMBIOS VARIADOS
 ### v0.21.7-alpha (06/09/26)
 
 - Se agregó un pequeño título a cada columna del footer
-- Se corrigió el changelog
+- Se corrigió el `CHANGELOG.md`
 
 ### v0.21.8-alpha (06/09/26)
 
-- Se corrigió el changelog
+- Se corrigió el `CHANGELOG.md`
 
 ### v0.21.9-alpha (06/09/26)
 
@@ -1418,8 +1437,8 @@ ESTRUCTURA:
 - Se movieron los botones de modo oscuro, copiar enlace y el widget de clima a un aside de opciones, desplegable (el cual se inyecta con fetch al igual que el header y el footer)
 - En este mismo aside, se agregaron dos botones para futuros temas de color
 - En el footer, se agregaron enlaces al repositorio github y a la licencia MIT. También, se separó la línea de copyright de la de desarrollo, haciendo esta ultima un poco mas pequeña (ahora los textos del copyright se manejan por clases)
-- Se agregó la carpeta assets/img/bg para incluir fondos tecnológicos para tarjetas futuras
-- Ahora 404.html no tiene menú, aside y tiene un footer personalizado únicamente con el copyright
+- Se agregó la carpeta `assets/img/bg` para incluir fondos tecnológicos para tarjetas futuras
+- Ahora `404.html` no tiene menú, aside y tiene un footer personalizado únicamente con el copyright
 - Se cambió la forma en que se manejan las clases e ids: ahora todos los elementos tienen una clase y un id idénticos y específicos, y clases adicionales para estilos generales
 - CSS ahora trabaja únicamente con las clases genéricas y específicas, reservando los ids unicamente para javascript
 
@@ -1469,7 +1488,7 @@ FUNCIONES:
 
 ### v0.20.7-alpha (02/09/26)
 
-- Se corrigió el footer de 404
+- Se corrigió el footer de `404.html`
 - Se agregó margin-top al botón de volver a inicio
 - Se eliminaron líneas vacías de varios archivos
 
@@ -1535,7 +1554,7 @@ FUNCIONES:
 ## v0.17-alfa - Versión Principal (23/08/26)
 
 - Archivo LICENSE con protección legal para el sitio web
-- Se corrigieron muchas secciones del README y se actualizó el arbol de carpetas y archivos
+- Se corrigieron muchas secciones del `README.md` y se actualizó el `ARCHITECTURE.md` y archivos
 
 ### v0.17.1-alfa (23/08/26)
 
@@ -1572,7 +1591,7 @@ FUNCIONES:
 ### v0.16.4-alfa (23/08/26)
 
 - Se agregó una función en caso de que la carga de componentes falle
-- Se reelaboró el README para incluir todos los detalles del proyecto
+- Se reelaboró el `README.md` para incluir todos los detalles del proyecto
 
 ---
 
@@ -1619,8 +1638,8 @@ FUNCIONES:
 
 ### v0.14.1-alfa (17/08/26)
 
-- Se agregaron las clases section-card a las sub-páginas
-- Se agregó contenido a robots.txt
+- Se agregaron las clases `section-card` a las sub-páginas
+- Se agregó contenido a `robots.txt`
 - Ahora el texto de los botones está en mayuscula y es un poco mas pequeño, se cambió el color del borde, y además tienen un pequeño margin arriba y abajo
 - Al hacer clic en los botones aparece una pequeña animacion
 - Se movió el css de #plano-escuela de `desktop.css` a base.css para arreglar el plano en celulares

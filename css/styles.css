@@ -19,15 +19,15 @@
 @import "global/quick-nav.css";
 
 /* COMPONENTES REUTILIZABLES */
-@import "components/banners.css";
-@import "components/toasts.css";
 @import "components/modals.css";
 @import "components/buttons.css";
-@import "components/inputs.css";
 @import "components/cards.css";
+@import "components/inputs.css";
 @import "components/accordion.css";
 @import "components/widgets.css";
 @import "components/pills.css";
+@import "components/banners.css";
+@import "components/toasts.css";
 
 /* ESTRUCTURA Y LAYOUT */
 @import "layout/header.css";

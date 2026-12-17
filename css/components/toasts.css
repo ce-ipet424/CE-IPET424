@@ -1,5 +1,5 @@
 /* ==========================================
-    TOASTS FLOTANTES
+    TOASTS FLOTANTES — BASE
 ========================================== */
 .toast {
     z-index: 350;
@@ -21,9 +21,7 @@
     opacity: 1;
 }
 
-/* ==========================================
-    TOAST DE ACTUALIZACIÓN DE VERSIÓN
-========================================== */
+/* --- Toast de actualización de versión (Base) --- */
 .toast-update {
     display: flex;
     align-items: center;
@@ -48,4 +46,10 @@
 }
 .button-reload-page {
     margin-left: var(--space-xs);
+}
+
+/* ==========================================
+    TOASTS FLOTANTES — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
 }

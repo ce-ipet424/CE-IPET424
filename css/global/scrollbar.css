@@ -1,5 +1,5 @@
 /* ==========================================
-    BARRA DE SCROLL
+    BARRA DE SCROLL — BASE
 ========================================== */
 /* Solo para navegadores que NO soportan ::-webkit-scrollbar (ej. Firefox) */
 @supports not selector(::-webkit-scrollbar) {
@@ -20,4 +20,11 @@
 }
 ::-webkit-scrollbar-thumb:hover {
     background-color: var(--scrollbar-thumb-hover);
+}
+
+/* ==========================================
+    BARRA DE SCROLL — PC (>= 1024px)
+========================================== */
+@media (min-width: 1024px) {
+    /* Ajustes de scrollbar exclusivos de escritorio si hacen falta */
 }
