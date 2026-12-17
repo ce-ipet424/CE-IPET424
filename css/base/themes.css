@@ -90,7 +90,7 @@ body.dark-mode {
 }
 
 body.dark-mode #inicio {
-    background-image: url("../../assets/img/bg/bg_5.jpg");
+    background-image: url("/assets/img/bg/bg_5.jpg");
 }
 body.dark-mode iframe {
     filter: invert(0.9) hue-rotate(180deg) brightness(0.95) contrast(0.9);
@@ -181,7 +181,7 @@ body.high-contrast-mode {
 }
 
 body.high-contrast-mode #inicio {
-    background-image: url("../../assets/img/bg/bg_2.jpg");
+    background-image: url("/assets/img/bg/bg_2.jpg");
 }
 body.dark-mode iframe {
     filter: invert(0.9) hue-rotate(180deg) brightness(0.95) contrast(0.9);

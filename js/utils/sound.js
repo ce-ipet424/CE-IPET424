@@ -46,7 +46,7 @@ export function playSound(fileName, volume = 0.25) {
     }
     if (!soundEnabled) return;
 
-    const audio = new Audio(`assets/audio/effects/${fileName}`);
+    const audio = new Audio(`/assets/audio/effects/${fileName}`);
     audio.volume = Math.min(1, Math.max(0, volume * soundVolume));
     audio.currentTime = 0;
     audio.play().catch(() => {

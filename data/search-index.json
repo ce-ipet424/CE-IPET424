@@ -2,56 +2,56 @@
     {
         "title": "Inicio",
         "type": "Página",
-        "url": "index.html",
+        "url": "/index.html",
         "description": "Página principal del portal estudiantil.",
         "keywords": ["inicio", "home", "portada", "bienvenida"]
     },
     {
         "title": "Noticias",
         "type": "Página",
-        "url": "noticias.html",
+        "url": "/noticias.html",
         "description": "Últimas novedades y comunicados del centro.",
         "keywords": ["noticias", "novedades", "avisos", "comunicados", "eventos"]
     },
     {
         "title": "Sobre Nosotros",
         "type": "Página",
-        "url": "nosotros.html",
+        "url": "/nosotros.html",
         "description": "Conoce al equipo del Centro de Estudiantes.",
         "keywords": ["nosotros", "equipo", "centro", "quienes somos", "integrantes"]
     },
     {
         "title": "Nuestros Proyectos",
         "type": "Página",
-        "url": "proyectos.html",
+        "url": "/proyectos.html",
         "description": "Proyectos y propuestas en desarrollo.",
         "keywords": ["proyectos", "propuestas", "planes", "trabajos"]
     },
     {
         "title": "Contacto",
         "type": "Página",
-        "url": "contacto.html",
+        "url": "/contacto.html",
         "description": "Formulario de contacto y redes sociales.",
         "keywords": ["contacto", "redes", "instagram", "gmail", "correo", "comunicarse", "telefono", "redes sociales"]
     },
     {
         "title": "Nuestra Escuela",
         "type": "Página",
-        "url": "escuela.html",
+        "url": "/escuela.html",
         "description": "Información institucional del IPET N° 424.",
         "keywords": ["escuela", "institucion", "ipet", "ipet 424", "colegio", "taller"]
     },
     {
         "title": "Trámites",
         "type": "Página",
-        "url": "tramites.html",
+        "url": "/tramites.html",
         "description": "Guías, planillas, PDFs y gestiones escolares.",
         "keywords": ["tramites", "gestiones", "planillas", "fichas", "inscripcion", "pdf", "descargas"]
     },
     {
         "title": "Exámenes y Coloquios",
         "type": "Página",
-        "url": "examenes-coloquios.html",
+        "url": "/examenes-coloquios.html",
         "description": "Materias, docentes, tribunales, fechas y requisitos para exámenes y coloquios.",
         "keywords": [
             "examenes",
@@ -68,49 +68,49 @@
     {
         "title": "Recursos Útiles",
         "type": "Página",
-        "url": "recursos.html",
+        "url": "/recursos.html",
         "description": "Mapas, archivos y documentos descargables.",
         "keywords": ["recursos", "mapas", "archivos", "descargas", "banderas"]
     },
     {
         "title": "Herramientas Estudiantiles",
         "type": "Página",
-        "url": "herramientas.html",
+        "url": "/herramientas.html",
         "description": "Generador de horarios, calendarios y utilidades.",
         "keywords": ["herramientas", "horarios", "calendarios", "generador", "utilidades"]
     },
     {
         "title": "Feriados y Efemérides",
         "type": "Página",
-        "url": "feriados-y-efemerides.html",
+        "url": "/feriados-y-efemerides.html",
         "description": "Calendario de feriados y efemérides nacionales/mundiales.",
         "keywords": ["feriados", "efemerides", "calendario", "escolar", "fechas"]
     },
     {
         "title": "Créditos",
         "type": "Página",
-        "url": "creditos.html",
+        "url": "/creditos.html",
         "description": "Créditos y reconocimientos del desarrollo del sitio.",
         "keywords": ["creditos", "desarrollador", "autor", "version"]
     },
     {
         "title": "Generador de Horarios",
         "type": "Herramienta",
-        "url": "horarios.html",
+        "url": "/horarios.html",
         "description": "Consultá los módulos de clases por curso y descargá tu grilla.",
         "keywords": ["horarios", "modulos", "clases", "cursos", "grilla", "generador de horarios"]
     },
     {
         "title": "Generador de Calendario Anual",
         "type": "Herramienta",
-        "url": "calendario.html",
+        "url": "/calendario.html",
         "description": "Diseñá y personalizá tu propio calendario anual escolar.",
         "keywords": ["calendario", "anual", "meses", "fechas", "personalizar", "generador de calendario"]
     },
     {
         "title": "Acuerdos Escolares de Convivencia (AEC)",
         "type": "PDF / Institucional",
-        "url": "assets/docs/school/aec.pdf",
+        "url": "/assets/docs/school/aec.pdf",
         "isPdf": true,
         "description": "Reglas de convivencia institucional (disponible en Trámites).",
         "keywords": ["aec", "convivencia", "acuerdos", "reglas", "normas", "pdf", "tramites"]
@@ -118,7 +118,7 @@
     {
         "title": "Anexo AEC",
         "type": "PDF / Institucional",
-        "url": "assets/docs/school/aec-anexo.pdf",
+        "url": "/assets/docs/school/aec-anexo.pdf",
         "isPdf": true,
         "description": "Anexo de los acuerdos escolares de convivencia (disponible en Trámites).",
         "keywords": ["aec", "anexo", "convivencia", "reglamento", "pdf", "tramites"]
@@ -126,7 +126,7 @@
     {
         "title": "Autorización de Uso de Imagen, Voz y Video",
         "type": "PDF / Trámite",
-        "url": "assets/docs/school/autorizacion-imagen-voz.pdf",
+        "url": "/assets/docs/school/autorizacion-imagen-voz.pdf",
         "isPdf": true,
         "description": "Permiso firmado por tutor/a para salidas y eventos (disponible en Trámites).",
         "keywords": ["autorizacion", "imagen", "voz", "video", "permiso", "tutor", "pdf", "tramites"]
@@ -134,7 +134,7 @@
     {
         "title": "Ficha Médica (C.U.S.)",
         "type": "PDF / Trámite",
-        "url": "assets/docs/school/cus.pdf",
+        "url": "/assets/docs/school/cus.pdf",
         "isPdf": true,
         "description": "Certificado Único de Salud obligatorio para educación física (disponible en Trámites).",
         "keywords": ["cus", "ficha", "medica", "salud", "certificado", "educacion fisica", "pdf", "tramites"]
@@ -142,7 +142,7 @@
     {
         "title": "Estatuto del Centro de Estudiantes",
         "type": "PDF / Institucional",
-        "url": "assets/docs/school/estatuto.pdf",
+        "url": "/assets/docs/school/estatuto.pdf",
         "isPdf": true,
         "description": "Normativa oficial y reglamento interno.",
         "keywords": ["estatuto", "normativa", "reglamento", "leyes", "pdf"]
@@ -150,7 +150,7 @@
     {
         "title": "Ficha de Datos Familiares",
         "type": "PDF / Trámite",
-        "url": "assets/docs/school/ficha-datos-familiares.pdf",
+        "url": "/assets/docs/school/ficha-datos-familiares.pdf",
         "isPdf": true,
         "description": "Formulario de datos familiares y de contacto del estudiante (disponible en Trámites).",
         "keywords": ["ficha", "datos", "familiares", "contacto", "formulario", "pdf", "tramites"]
@@ -158,7 +158,7 @@
     {
         "title": "Importancia del Uso del Uniforme Escolar",
         "type": "PDF / Institucional",
-        "url": "assets/docs/school/IMPORTANCIA DEL USO DEL UNIFORME ESCOLAR Res. Min. N°001121.pdf",
+        "url": "/assets/docs/school/IMPORTANCIA DEL USO DEL UNIFORME ESCOLAR Res. Min. N°001121.pdf",
         "isPdf": true,
         "description": "Resolución e importancia sobre el uso del uniforme escolar.",
         "keywords": ["uniforme", "escolar", "ropa", "normativa", "resolucion", "pdf"]
@@ -166,7 +166,7 @@
     {
         "title": "Informe de Salud Anual (I.S.A.)",
         "type": "PDF / Trámite",
-        "url": "assets/docs/school/isa.pdf",
+        "url": "/assets/docs/school/isa.pdf",
         "isPdf": true,
         "description": "Planilla completada por las familias sobre salud del alumno (disponible en Trámites).",
         "keywords": ["isa", "salud", "anual", "documento", "institucional", "pdf", "tramites"]
@@ -174,7 +174,7 @@
     {
         "title": "Solicitud de Matrícula",
         "type": "PDF / Trámite",
-        "url": "assets/docs/school/solicitud-matricula.pdf",
+        "url": "/assets/docs/school/solicitud-matricula.pdf",
         "isPdf": true,
         "description": "Formulario de solicitud de matrícula escolar (disponible en Trámites).",
         "keywords": ["solicitud", "matricula", "inscripcion", "ingreso", "pdf", "tramites"]
@@ -182,7 +182,7 @@
     {
         "title": "Términos y Condiciones",
         "type": "Legal",
-        "url": "terminos.html",
+        "url": "/terminos.html",
         "description": "Términos y condiciones de uso del portal estudiantil.",
         "keywords": ["terminos", "condiciones", "legal", "uso"]
     },
@@ -245,21 +245,21 @@
     {
         "title": "Generador de Código QR",
         "type": "Herramienta",
-        "url": "generador-qr.html",
+        "url": "/generador-qr.html",
         "description": "Diseñá y personalizá tu propio código QR.",
         "keywords": ["qr", "codigo", "codigoqr", "generador", "personalizar", "generador de qr"]
     },
     {
         "title": "Herramientas de Texto",
         "type": "Herramienta",
-        "url": "editor-texto.html",
+        "url": "/editor-texto.html",
         "description": "Contador de palabras, caracteres, tiempo de lectura.",
         "keywords": ["texto", "contar", "palabras", "caracteres", "lectura", "herrameintas de texto"]
     },
     {
         "title": "Transcriptores de Texto",
         "type": "Herramienta",
-        "url": "transcriptores.html",
+        "url": "/transcriptores.html",
         "description": "Transcripción de texto a Código Morse y Braille.",
         "keywords": ["texto", "transcribir", "morse", "braille", "transcriptores", "herramientas"]
     }

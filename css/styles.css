@@ -3,40 +3,40 @@
 ========================================================================== */
 
 /* CONFIGURACIÓN Y BASE GLOBAL */
-@import "base/normalize.css";
-@import "base/reset.css";
-@import "base/variables.css";
-@import "base/themes.css";
-@import "base/seasonal.css";
-@import "base/fonts.css";
-@import "base/typography.css";
-@import "base/accessibility.css";
+@import "/css/base/normalize.css";
+@import "/css/base/reset.css";
+@import "/css/base/variables.css";
+@import "/css/base/themes.css";
+@import "/css/base/seasonal.css";
+@import "/css/base/fonts.css";
+@import "/css/base/typography.css";
+@import "/css/base/accessibility.css";
 
 /* COMPONENTES ÚNICOS */
-@import "global/loader.css";
-@import "global/scrollbar.css";
-@import "global/pdf-reader.css";
-@import "global/quick-nav.css";
+@import "/css/global/loader.css";
+@import "/css/global/scrollbar.css";
+@import "/css/global/pdf-reader.css";
+@import "/css/global/quick-nav.css";
 
 /* COMPONENTES REUTILIZABLES */
-@import "components/modals.css";
-@import "components/buttons.css";
-@import "components/cards.css";
-@import "components/inputs.css";
-@import "components/accordion.css";
-@import "components/widgets.css";
-@import "components/pills.css";
-@import "components/banners.css";
-@import "components/toasts.css";
+@import "/css/components/modals.css";
+@import "/css/components/buttons.css";
+@import "/css/components/cards.css";
+@import "/css/components/inputs.css";
+@import "/css/components/accordion.css";
+@import "/css/components/widgets.css";
+@import "/css/components/pills.css";
+@import "/css/components/banners.css";
+@import "/css/components/toasts.css";
 
 /* ESTRUCTURA Y LAYOUT */
-@import "layout/header.css";
-@import "layout/nav.css";
-@import "layout/content.css";
-@import "layout/asides.css";
-@import "layout/footer.css";
+@import "/css/layout/header.css";
+@import "/css/layout/nav.css";
+@import "/css/layout/content.css";
+@import "/css/layout/asides.css";
+@import "/css/layout/footer.css";
 
 /* ESTILOS ESPECÍFICOS */
-@import "misc/subpages.css";
-@import "misc/error.css";
-@import "misc/extras.css";
+@import "/css/misc/subpages.css";
+@import "/css/misc/error.css";
+@import "/css/misc/extras.css";

@@ -35,7 +35,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 | Publicación                 | Cloudflare Pages        |
 | Licencia                    | MIT                     |
 
-La fase alpha significa que el sitio ya funciona, pero algunas secciones todavía están vacías o incompletas, y la estructura puede cambiar de una versión a otra. El plan de cada versión está en [docs/ROADMAP.md](./docs/ROADMAP.md).
+La fase alpha significa que el sitio ya funciona, pero algunas secciones todavía están vacías o incompletas, y la estructura puede cambiar de una versión a otra. El plan de cada versión está en [docs/ROADMAP.md](/docs/ROADMAP.md).
 
 ## Qué hay en el sitio
 
@@ -135,11 +135,11 @@ Como cada push a `main` llega a producción, conviene trabajar en ramas aparte y
 
 Las carpetas principales son `components/` (fragmentos HTML compartidos), `css/` (hojas de estilo organizadas por base, componentes, layout, misc y módulos), `js/` (módulos de interfaz, utilidades, subpáginas y easter eggs), `data/` (contenido en JSON), `assets/` (imágenes, fuentes, audio y documentos), `admin/` (panel de administración) y `functions/` (funciones de Cloudflare Pages).
 
-El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE.md](./docs/ARCHITECTURE.md).
+El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE.md](/docs/ARCHITECTURE.md).
 
 ## Versiones y cambios
 
-El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](./CHANGELOG.md).
+El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](/CHANGELOG.md).
 
 La última versión, 0.59-alpha, añadió muchos atributos de accesibilidad y reordenó mucho código css, renombrando clases, ajustando y reorganziando estilos. Las subversiones posteriores prepararon los archivos css y html para la v0.60
 
@@ -155,7 +155,7 @@ Las credenciales secretas, como `GITHUB_CLIENT_SECRET`, se guardan como variable
 
 ## Contribuir
 
-Antes de programar, revisá la guía en [docs/CONTRIBUTING.md](./docs/CONTRIBUTING.md). En resumen: los identificadores de código van en inglés, los comentarios en español, y cada commit empieza con la versión y la fase, por ejemplo `[0.48.4-alpha]`.
+Antes de programar, revisá la guía en [docs/CONTRIBUTING.md](/docs/CONTRIBUTING.md). En resumen: los identificadores de código van en inglés, los comentarios en español, y cada commit empieza con la versión y la fase, por ejemplo `[0.48.4-alpha]`.
 
 Para reportar errores o proponer funciones hay plantillas de issue en `.github/ISSUE_TEMPLATE/`.
 
@@ -163,4 +163,4 @@ Para reportar errores o proponer funciones hay plantillas de issue en `.github/I
 
 Desarrollado por Juan Martín Rodríguez Bizón, presidente del Centro de Estudiantes (gestión 2026), y Gabriel Esteban Campana, secretario del Centro. Los créditos completos están en `humans.txt`.
 
-El código se distribuye bajo licencia MIT. Ver [LICENSE](./LICENSE).
+El código se distribuye bajo licencia MIT. Ver [LICENSE](/LICENSE).

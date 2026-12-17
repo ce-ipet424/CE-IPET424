@@ -2,11 +2,6 @@
     EASTER EGG: KONAMI CODE
 ========================================== */
 export function initKonami() {
-    console.log(
-        "%c Hola usuario! %c\n¿Te interesa la programación y querés colaborar en la web del Centro de Estudiantes? ¡Sumate al equipo!",
-        "font-size: 1.5rem; font-weight: bold; color: #00C4FF;",
-        "font-size: 1rem; color: #ccc;",
-    );
     const konamiCode = ["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight", "6", "7"];
     let konamiIndex = 0;
     document.addEventListener("keydown", (e) => {

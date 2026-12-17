@@ -1,7 +1,7 @@
 /* ==========================================
     CARGAR COMPONENTES HTML
 ========================================== */
-import { getVillaDoloresWeather } from "./widgets.js";
+import { getVillaDoloresWeather } from "/js/ui/widgets.js";
 
 export async function initComponents() {
     function loadComponent(containerId, htmlFile) {
@@ -38,15 +38,15 @@ export async function initComponents() {
     }
     // Esperamos a que todos los componentes se terminen de inyectar
     await Promise.all([
-        loadComponent("header-container", "components/_header.html"),
-        loadComponent("aside-news-container", "components/_aside-news.html"),
-        loadComponent("aside-widgets-container", "components/_aside-widgets.html"),
-        loadComponent("footer-container", "components/_footer.html"),
-        loadComponent("modal-terms-container", "components/_modal-terms.html"),
-        loadComponent("modal-in-dev-container", "components/_modal-in-dev.html"),
-        loadComponent("modal-whats-new-container", "components/_modal-whats-new.html"),
-        loadComponent("modal-quick-nav-container", "components/_modal-quick-nav.html"),
-        loadComponent("modal-pdf-reader-container", "components/_modal-pdf-reader.html"),
+        loadComponent("header-container", "/components/_header.html"),
+        loadComponent("aside-news-container", "/components/_aside-news.html"),
+        loadComponent("aside-widgets-container", "/components/_aside-widgets.html"),
+        loadComponent("footer-container", "/components/_footer.html"),
+        loadComponent("modal-terms-container", "/components/_modal-terms.html"),
+        loadComponent("modal-in-dev-container", "/components/_modal-in-dev.html"),
+        loadComponent("modal-whats-new-container", "/components/_modal-whats-new.html"),
+        loadComponent("modal-quick-nav-container", "/components/_modal-quick-nav.html"),
+        loadComponent("modal-pdf-reader-container", "/components/_modal-pdf-reader.html"),
     ]);
     // Una vez inyectado el HTML del aside en el DOM:
     await getVillaDoloresWeather();

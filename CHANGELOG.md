@@ -118,6 +118,16 @@ OTROS
 - Se corrigieron muchos nombres archivos que les faltaba la extensión o las comillas invertidas en ``CHANGELOG.md`
 - Se actualizó `humans.txt`, el `README.md` y el `ARCHITECTURE.md`
 
+### v0.59.7-alpha (17/12/26)
+
+- Ahora todas las rutas en css, js, el search-index, manifest, admin, docs, readme y los módulos html son absolutas desde la raíz (comienzan con / y el nombre de la carpeta/archivo directo)
+    - Se eliminaron todas las rutas relativas en los archivos mencionados
+- El easter egg del mensaje de consola ahora se encuentra directamente en `main.js` en lugar de en `konami.js`
+- Se renombró el id del formulario de acceso a Admin
+- Se corrigió el id de los aside en `buttons.js`
+- Se corrigió el id del botón de modo oscuro en `shortcuts.js`
+- Se actualizó `humans.txt`
+
 ---
 
 ## v0.58.0-alpha - Versión Principal (11/12/26)

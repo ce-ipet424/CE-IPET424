@@ -1,8 +1,8 @@
 /* ==========================================================================
     MAIN.JS - ARCHIVO PRINCIPAL DE JAVASCRIPT
 ========================================================================== */
-import { initComponents } from "./ui/components.js";
-import { initButtons } from "./ui/buttons.js";
+import { initComponents } from "/js/ui/components.js";
+import { initButtons } from "/js/ui/buttons.js";
 import {
     initHolidaysWidget,
     initDaysWidget,
@@ -10,23 +10,23 @@ import {
     initFactsWidget,
     initWeatherDateTimeWidget,
     initViewsWidget,
-} from "./ui/widgets.js";
-import { initVersion } from "./ui/version.js";
-import { initUpdateToast } from "./ui/toasts.js";
-import { initBanners } from "./ui/banners.js";
-import { initTheme } from "./ui/theme.js";
-import { initModals } from "./ui/modals.js";
-import { initHeader } from "./ui/header.js";
-import { initPdfReader } from "./ui/pdf-reader.js";
-import { initQuickNav } from "./ui/quick-nav.js";
-import { initFontSize } from "./utils/font-size.js";
-import { initScrollAnimations } from "./utils/animations.js";
-import { initRandomGradients } from "./utils/gradients.js";
-import { initNavScrollSpy } from "./utils/scrollspy.js";
-import { initDyslexia, initAnimations } from "./utils/accessibility.js";
-import { initSound, playSound } from "./utils/sound.js";
-import { initShortcuts } from "./utils/shortcuts.js";
-import { initExtras } from "./extras/extras.js";
+} from "/js/ui/widgets.js";
+import { initVersion } from "/js/ui/version.js";
+import { initUpdateToast } from "/js/ui/toasts.js";
+import { initBanners } from "/js/ui/banners.js";
+import { initTheme } from "/js/ui/theme.js";
+import { initModals } from "/js/ui/modals.js";
+import { initHeader } from "/js/ui/header.js";
+import { initPdfReader } from "/js/ui/pdf-reader.js";
+import { initQuickNav } from "/js/ui/quick-nav.js";
+import { initFontSize } from "/js/utils/font-size.js";
+import { initScrollAnimations } from "/js/utils/animations.js";
+import { initRandomGradients } from "/js/utils/gradients.js";
+import { initNavScrollSpy } from "/js/utils/scrollspy.js";
+import { initDyslexia, initAnimations } from "/js/utils/accessibility.js";
+import { initSound, playSound } from "/js/utils/sound.js";
+import { initShortcuts } from "/js/utils/shortcuts.js";
+import { initExtras } from "/js/extras/extras.js";
 
 document.addEventListener("DOMContentLoaded", async () => {
     await initComponents();
@@ -94,3 +94,8 @@ window.addEventListener("scroll", () => {
 });
 
 console.log("C.E. IPET 424 - Sitio inicializado correctamente");
+console.log(
+    "%c Hola usuario! %c\nTe interesa la programación y querés colaborar en la web del Centro de Estudiantes? Sumate al equipo!",
+    "font-size: 1.5rem; font-weight: bold; color: #00C4FF;",
+    "font-size: 1rem; color: #ccc;",
+);

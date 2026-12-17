@@ -1,6 +1,6 @@
 # Hitos del desarrollo
 
-Este documento registra los momentos más importantes en la vida del sitio: el inicio del desarrollo, los cambios de hosting, la incorporación de la licencia, el cambio de organización del repositorio y las versiones principales. No reemplaza al [CHANGELOG](../CHANGELOG.md), que tiene el detalle de cada cambio. Acá solo aparecen los hitos que marcaron un antes y un después.
+Este documento registra los momentos más importantes en la vida del sitio: el inicio del desarrollo, los cambios de hosting, la incorporación de la licencia, el cambio de organización del repositorio y las versiones principales. No reemplaza al [CHANGELOG](/CHANGELOG.md), que tiene el detalle de cada cambio. Acá solo aparecen los hitos que marcaron un antes y un después.
 
 Las fechas de versión salen del CHANGELOG. Las fechas de hosting salen de la revisión del autor en los paneles de Cloudflare. Cuando una fecha no tiene fuente, figura como `[PENDIENTE]`.
 
@@ -62,7 +62,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 - **Versión:** 0.1-alfa
 - **Qué pasó:** Se registra la primera entrada del CHANGELOG, que marca el comienzo del proyecto.
 - **Por qué importó:** A partir de acá el sitio tiene un historial de versiones.
-- **Fuente:** [CHANGELOG, entrada 0.1-alfa](../CHANGELOG.md)
+- **Fuente:** [CHANGELOG, entrada 0.1-alfa](/CHANGELOG.md)
 - **Verificado:** Sí. La fecha es la de la entrada del CHANGELOG. Si se quiere la fecha del primer commit, hay que sacarla del historial de Git.
 
 ### 11/08/2026: Primer alojamiento en Cloudflare
@@ -89,7 +89,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 - **Versión:** 0.17-alfa
 - **Qué pasó:** Se agrega el archivo `LICENSE` con protección legal para el sitio web. Desde la versión 0.20 el footer enlaza a la licencia MIT.
 - **Por qué importó:** Define en qué condiciones se puede reutilizar el código.
-- **Fuente:** [CHANGELOG, entrada 0.17-alfa](../CHANGELOG.md)
+- **Fuente:** [CHANGELOG, entrada 0.17-alfa](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ### 30/08/2026: Versión 0.20, primer despliegue automatizado
@@ -98,7 +98,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 - **Versión:** 0.20-alfa (Versión Principal Mayor)
 - **Qué pasó:** El footer suma enlaces al repositorio y a la licencia MIT. Se agrega el workflow `.github/workflows/static.yml`, que automatiza el despliegue.
 - **Por qué importó:** Es el primer cambio grande en la forma de publicar el sitio.
-- **Fuente:** [CHANGELOG, entrada 0.20-alfa](../CHANGELOG.md)
+- **Fuente:** [CHANGELOG, entrada 0.20-alfa](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ### 04/10/2026: Versión 0.30 y fecha provisional de lanzamiento
@@ -107,7 +107,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 - **Versión:** 0.30 (Versión Principal Mayor)
 - **Qué pasó:** Se fija como fecha provisional de lanzamiento el 9 de marzo de 2027.
 - **Por qué importó:** Es la referencia para planificar la versión 1.0.
-- **Fuente:** [CHANGELOG, entrada 0.30](../CHANGELOG.md)
+- **Fuente:** [CHANGELOG, entrada 0.30](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ### 07/11/2026: Versión 0.40
@@ -116,7 +116,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 - **Versión:** 0.40.0-alfa (Versión Principal Mayor)
 - **Qué pasó:** Se publica la versión 0.40 como versión principal mayor.
 - **Por qué importó:** Es una de las tres versiones principales mayores del ciclo alfa hasta la fecha.
-- **Fuente:** [CHANGELOG, entrada 0.40.0-alfa](../CHANGELOG.md)
+- **Fuente:** [CHANGELOG, entrada 0.40.0-alfa](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ### 21/11/2026: El repositorio pasa a la organización del C.E.
@@ -125,7 +125,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 - **Versión:** 0.48.0-alfa
 - **Qué pasó:** El repositorio se mueve a una organización a nombre del C.E. IPET 424. Se actualizan los enlaces del README y del índice de búsqueda a la nueva ubicación.
 - **Por qué importó:** El repositorio queda bajo la institución y no bajo una cuenta personal.
-- **Fuente:** [CHANGELOG, entrada 0.48.0-alfa](../CHANGELOG.md)
+- **Fuente:** [CHANGELOG, entrada 0.48.0-alfa](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ### 26/11/2026: Versión 0.50
@@ -134,7 +134,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 - **Versión:** 0.50.0-alfa (Versión Principal Mayor)
 - **Qué pasó:** Se publica la versión 0.50 como versión principal mayor.
 - **Por qué importó:** Es una de las tres versiones principales mayores del ciclo alfa hasta la fecha.
-- **Fuente:** [CHANGELOG, entrada 0.50.0-alfa](../CHANGELOG.md)
+- **Fuente:** [CHANGELOG, entrada 0.50.0-alfa](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ---
