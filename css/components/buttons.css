@@ -10,9 +10,9 @@ a.button {
     background-color: var(--bg-button);
     color: var(--text-button);
     font-weight: bold;
-    font-size: var(--fs-sm);
+    font-size: 90%;
     text-align: center;
-    text-transform: uppercase;
+    text-transform: capitalize;
     transition: var(--transition-button);
     user-select: none;
 }
@@ -127,4 +127,9 @@ a.button:focus {
     BOTONES — PC (>= 1024px)
 ========================================== */
 @media (min-width: 1024px) {
+    .button,
+    a.button {
+        font-size: 90%;
+        text-transform: uppercase;
+    }
 }

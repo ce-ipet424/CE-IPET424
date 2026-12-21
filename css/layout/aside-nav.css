@@ -7,8 +7,7 @@
     z-index: 400;
     position: fixed;
     inset: 0;
-    backdrop-filter: blur(2px);
-    background: rgba(0, 0, 0, 0.65);
+    background-color: var(--blur-modal-color);
     opacity: 1;
     pointer-events: auto;
     transition:
@@ -37,17 +36,17 @@
     visibility: visible;
     z-index: 450;
     position: fixed;
-    top: 0.5%;
-    right: 1%;
-    bottom: 0.5%;
+    top: 1%;
+    right: 0;
+    bottom: 1%;
     flex-direction: column;
     width: 100%;
-    max-width: 65%;
+    max-width: 75%;
     padding: var(--space-md);
     overflow-y: auto;
     gap: var(--space-sm);
     transform: translateX(0);
-    border-radius: var(--radius-xl);
+    border-radius: var(--radius-xl) 0 0 var(--radius-xl);
     background: var(--bg-base);
     box-shadow: var(--shadow-modal);
     opacity: 1;
