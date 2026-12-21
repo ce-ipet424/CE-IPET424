@@ -29,7 +29,6 @@ CE-IPET424/
 │   ├── fonts/                                  # Tipografías locales en formato .woff2
 │   ├── img/
 │   │   ├── bg/                                     # Fondos de pantalla
-│   │   ├── cursors/                                # Cursores personalizados (.cur)
 │   │   ├── favicons/                               # Ícono de pestaña para modo claro y oscuro
 │   │   ├── gallery/
 │   │   │   ├── members/                                # Fotos de integrantes del Centro
@@ -89,9 +88,9 @@ CE-IPET424/
 │   │   ├── quick-nav.css                           # Navegación rápida
 │   │   └── scrollbar.css                           # Barra de desplazamiento
 │   ├── layout/                                 # Estructura general de la página
+│   │   ├── aside-nav.css                           # Panel de navegación
 │   │   ├── asides.css                              # Paneles laterales
 │   │   ├── content.css                             # Contenedor principal
-│   │   └── floating-nav.css                        # Navegación flotante
 │   │   ├── footer.css                              # Pie de página
 │   │   ├── header.css                              # Encabezado
 │   │   └── nav.css                                 # Navegación
@@ -198,6 +197,7 @@ CE-IPET424/
 ├── README.md                               # Documentación principal
 ├── recursos.html                           # Descargas y enlaces útiles (faltan algunos archivos)
 ├── robots.txt                              # Indicaciones para buscadores
+├── simbolos-nacionales.html                # Cultura: símbolos patrios y elementos nacionales
 ├── sitemap.xml                             # Árbol de páginas, para buscadores
 ├── terminos.html                           # Términos y condiciones de uso
 ├── tramites.html                           # Trámites y formularios en PDF

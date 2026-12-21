@@ -46,8 +46,8 @@
 }
 .footer-links {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: var(--space-sm);
+    grid-template-columns: 1fr;
+    gap: var(--space-md);
 }
 .footer-column-title {
     display: flex;
@@ -71,7 +71,8 @@
     color: var(--text-footer) !important;
     transition: var(--transition-fast);
 }
-.footer-link:hover {
+.footer-link:hover,
+.footer-link:focus-visible {
     color: var(--text-footer-hover) !important;
 }
 .footer-link:active {
@@ -91,7 +92,8 @@
     mask-size: contain;
     transition: transform 0.18s ease;
 }
-.footer-link:hover::before {
+.footer-link:hover::before,
+.footer-link:focus-visible::before {
     transform: scale(1.1);
 }
 /* Contacto */
@@ -139,11 +141,7 @@
 ========================================================================== */
 @media (min-width: 1024px) {
     .footer-card {
-        width: 100%;
         max-width: 82%;
-        height: auto !important;
-        min-height: fit-content;
-        max-height: none !important;
         overflow: visible;
     }
     .footer-ce-text {
@@ -154,6 +152,7 @@
     }
     .footer-links {
         grid-template-columns: repeat(4, 1fr);
+        gap: var(--space-sm);
     }
     .footer-link::before {
         width: 20px;

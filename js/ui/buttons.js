@@ -91,20 +91,39 @@ export function initButtons() {
         });
     }
     // Control para desplegar/ocultar el panel de personalización
+    // En buttons.js
+    const CUSTOMIZE_PANEL_STORAGE_KEY = "ipet424_customize_panel_open";
+
+    function syncCustomizePanelUI(button, panel, isOpen, { scroll = false } = {}) {
+        panel.style.display = isOpen ? "grid" : "none";
+        panel.classList.toggle("open", isOpen);
+        button.textContent = isOpen ? "Cerrar opciones" : "Abrir opciones";
+        button.setAttribute("aria-expanded", String(isOpen));
+        button.setAttribute("aria-controls", "customize-panel");
+
+        if (isOpen && scroll) {
+            requestAnimationFrame(() => {
+                panel.scrollIntoView({ behavior: "smooth", block: "start" });
+            });
+        }
+    }
+
     const buttonToggleCustomize = document.getElementById("button-toggle-customize");
     const customizePanel = document.getElementById("customize-panel");
+
     if (buttonToggleCustomize && customizePanel) {
-        const initiallyOpen = customizePanel.style.display === "grid";
-        buttonToggleCustomize.setAttribute("aria-expanded", String(initiallyOpen));
-        buttonToggleCustomize.setAttribute("aria-controls", "customize-panel");
+        const savedState = localStorage.getItem(CUSTOMIZE_PANEL_STORAGE_KEY);
+        const initialOpen = savedState !== null ? savedState === "true" : customizePanel.style.display === "grid";
+
+        syncCustomizePanelUI(buttonToggleCustomize, customizePanel, initialOpen);
+
         buttonToggleCustomize.addEventListener("click", () => {
-            const isVisible = customizePanel.style.display === "grid";
-            customizePanel.style.display = isVisible ? "none" : "grid";
-            const nextState = !isVisible;
-            buttonToggleCustomize.textContent = nextState ? "Cerrar opciones" : "Abrir opciones";
-            buttonToggleCustomize.setAttribute("aria-expanded", String(nextState));
+            const nextState = customizePanel.style.display !== "grid";
+            localStorage.setItem(CUSTOMIZE_PANEL_STORAGE_KEY, String(nextState));
+            syncCustomizePanelUI(buttonToggleCustomize, customizePanel, nextState, { scroll: nextState });
         });
     }
+
     // Botón de compartir sitio
     const buttonShare = document.getElementById("button-share");
     if (!buttonShare) return;

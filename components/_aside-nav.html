@@ -1,0 +1,115 @@
+<!-- ==========================================
+    CAPA OSCURA Y ASIDE DE NAVEGACIÓN MÓVIL
+========================================== -->
+<div class="nav-aside-backdrop hidden" id="nav-aside-backdrop" aria-hidden="true"></div>
+
+<aside
+    class="nav-aside-drawer hidden"
+    id="nav-aside-drawer"
+    aria-label="Menú de navegación del sitio"
+    data-random-gradient
+>
+    <div class="nav-aside-header">
+        <span class="nav-aside-title">Menú</span>
+        <button
+            type="button"
+            id="nav-aside-close"
+            class="button-close-header-modal nav-aside-close"
+            title="Cerrar"
+            aria-label="Cerrar menú de navegación"
+        >
+            &times;
+        </button>
+    </div>
+
+    <!-- SECCIÓN 1: NAVEGACIÓN DE SUBPÁGINA -->
+    <section class="nav-aside-section" aria-labelledby="nav-aside-subpage-title">
+        <h2 class="nav-aside-section-title" id="nav-aside-subpage-title">Esta sección</h2>
+        <div class="nav-aside-subpage-list" id="nav-aside-subpage-list">
+            <p class="nav-aside-empty-msg">No hay secciones en esta página.</p>
+        </div>
+    </section>
+
+    <hr class="nav-aside-divider" />
+
+    <!-- SECCIÓN 2: NAVEGACIÓN DEL SITIO -->
+    <section class="nav-aside-section" aria-labelledby="nav-aside-site-title">
+        <h2 class="nav-aside-section-title" id="nav-aside-site-title">Otras secciones</h2>
+
+        <nav class="nav-aside-list" aria-label="Menú principal">
+            <div class="nav-aside-group">
+                <button type="button" class="nav-aside-trigger" aria-expanded="false">
+                    <span class="nav-aside-trigger-label">INICIO</span>
+                    <span class="nav-aside-arrow" aria-hidden="true">▾</span>
+                </button>
+                <div class="nav-aside-submenu">
+                    <a class="header-nav-link" href="index.html">Inicio</a>
+                    <a class="header-nav-link" href="noticias.html">Noticias Recientes</a>
+                </div>
+            </div>
+
+            <div class="nav-aside-group">
+                <button type="button" class="nav-aside-trigger" aria-expanded="false">
+                    <span class="nav-aside-trigger-label">ESCUELA</span>
+                    <span class="nav-aside-arrow" aria-hidden="true">▾</span>
+                </button>
+                <div class="nav-aside-submenu">
+                    <a class="header-nav-link" href="escuela.html">Nuestra Escuela</a>
+                    <a class="header-nav-link" href="tramites.html">Trámites y Descargas</a>
+                    <a class="header-nav-link" href="examenes-coloquios.html">Exámenes y Coloquios</a>
+                    <a class="header-nav-link" href="horarios.html">Horarios Escolares</a>
+                </div>
+            </div>
+
+            <div class="nav-aside-group">
+                <button type="button" class="nav-aside-trigger" aria-expanded="false">
+                    <span class="nav-aside-trigger-label">NOSOTROS</span>
+                    <span class="nav-aside-arrow" aria-hidden="true">▾</span>
+                </button>
+                <div class="nav-aside-submenu">
+                    <a class="header-nav-link" href="nosotros.html">Sobre Nosotros</a>
+                    <a class="header-nav-link" href="proyectos.html">Nuestros Proyectos</a>
+                    <a class="header-nav-link" href="contacto.html">Contacto y Redes</a>
+                </div>
+            </div>
+
+            <div class="nav-aside-group">
+                <button type="button" class="nav-aside-trigger" aria-expanded="false">
+                    <span class="nav-aside-trigger-label">RECURSOS</span>
+                    <span class="nav-aside-arrow" aria-hidden="true">▾</span>
+                </button>
+                <div class="nav-aside-submenu">
+                    <a class="header-nav-link" href="recursos.html">Recursos Útiles</a>
+                    <a class="header-nav-link" href="herramientas.html">Herramientas Estudiantiles</a>
+                    <a class="header-nav-link" href="feriados-y-efemerides.html">Feriados y Efemérides</a>
+                    <a class="header-nav-link" href="simbolos-nacionales.html">Símbolos Nacionales</a>
+                </div>
+            </div>
+
+            <div class="nav-aside-group">
+                <button type="button" class="nav-aside-trigger" aria-expanded="false">
+                    <span class="nav-aside-trigger-label">UTILIDADES</span>
+                    <span class="nav-aside-arrow" aria-hidden="true">▾</span>
+                </button>
+                <div class="nav-aside-submenu">
+                    <a class="header-nav-link" href="calendario.html">Calendario Anual</a>
+                    <a class="header-nav-link" href="generador-qr.html">Generador de Código QR</a>
+                    <a class="header-nav-link" href="editor-texto.html">Herramientas de Texto</a>
+                    <a class="header-nav-link" href="transcriptores.html">Transcriptores</a>
+                </div>
+            </div>
+
+            <div class="nav-aside-group" id="aside-dropdown-proyecto">
+                <button type="button" class="nav-aside-trigger" aria-expanded="false">
+                    <span class="nav-aside-trigger-label">PROYECTO</span>
+                    <span class="nav-aside-arrow" aria-hidden="true">▾</span>
+                </button>
+                <div class="nav-aside-submenu">
+                    <a class="header-nav-link" href="proyecto-web.html">Información del Sitio Web</a>
+                    <a class="header-nav-link" href="creditos.html">Créditos del Proyecto</a>
+                    <a class="header-nav-link" href="aviso-legal.html">Aviso Legal</a>
+                </div>
+            </div>
+        </nav>
+    </section>
+</aside>

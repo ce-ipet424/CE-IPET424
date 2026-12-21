@@ -1,30 +1,50 @@
 /* ==========================================
     MÓDULO DE DESCARGA DE HORARIOS
 ========================================== */
+
+/* ------------------------------------------
+    1. CONTENEDOR Y VARIABLES LOCALES
+------------------------------------------ */
 .schedule-container {
     display: grid;
     grid-template-columns: 95px repeat(5, 1fr);
     min-height: 45vh;
-    margin-bottom: var(--space-lg);
     padding: 1rem;
     overflow-x: auto;
     gap: 6px;
     border-radius: var(--radius-sm);
     background-color: var(--grid-bg);
-    /* Variable de escala de fuente local para los horarios */
+    scroll-margin-top: 5.5rem;
+
+    /* Escala de fuente local */
     --schedule-font-scale: 100%;
     font-size: var(--schedule-font-scale);
-    /* Valores por defecto pedidos */
-    --grid-bg: #eee; /* Gris para Fondo */
-    --header-bg: #0088ff; /* Azul para Header */
-    --time-bg: #e2e8f0; /* Gris para Hora */
-    --break-bg: #cbd5e1; /* Lila/Grisáceo para Recreo */
-    --subject-bg: #ffffff; /* Blanco para Materias */
 
+    /* Colores de fondo por defecto */
+    --grid-bg: #eee;
+    --header-bg: #0088ff;
+    --time-bg: #e2e8f0;
+    --break-bg: #cbd5e1;
+    --subject-bg: #ffffff;
+
+    /* Colores de texto por defecto */
+    --header-text: #ffffff;
+    --cell-text: #000423;
+
+    /* Borde interno (outline) */
     --cell-outline-width: 0px;
     --cell-outline-color: #000745;
     --cell-outline-offset: -2px;
 }
+
+.schedule-container > .placeholder-text {
+    grid-column: 1 / -1;
+    color: var(--azul1);
+}
+
+/* ------------------------------------------
+    2. BORDES INTERNOS (OUTLINE)
+------------------------------------------ */
 .schedule-container.cell-outline-thin {
     --cell-outline-width: 1.5px;
     --cell-outline-offset: -1.5px;
@@ -44,31 +64,35 @@
     outline-offset: var(--cell-outline-offset);
 }
 
-.schedule-container > .placeholder-text {
-    grid-column: 1 / -1;
-    color: var(--azul1);
-}
+/* ------------------------------------------
+    3. BANNER Y ENCABEZADOS
+------------------------------------------ */
 .schedule-course-banner {
     grid-column: 1 / -1;
     padding: 10px 14px;
     border-radius: 6px;
     background-color: var(--header-bg);
-    color: var(--blanco);
+    color: var(--header-text);
     font-weight: bold;
     font-size: 1em;
     letter-spacing: 0.5px;
     text-align: center;
     text-transform: uppercase;
 }
+
 .schedule-header {
     padding: 10px;
     border-radius: 6px;
     background-color: var(--header-bg);
-    color: var(--blanco);
+    color: var(--header-text);
     font-weight: bold;
     font-size: 0.8em;
     text-align: center;
 }
+
+/* ------------------------------------------
+    4. CELDAS, HORARIOS Y RECREOS
+------------------------------------------ */
 .schedule-time {
     display: flex;
     align-items: center;
@@ -76,11 +100,12 @@
     padding: 8px;
     border-radius: 6px;
     background-color: var(--time-bg);
-    color: var(--azul1);
+    color: var(--cell-text);
     font-weight: bold;
     font-size: 0.75em;
     text-align: center;
 }
+
 .schedule-cell {
     display: flex;
     flex-direction: column;
@@ -93,28 +118,55 @@
     text-align: center;
     transition: background-color 0.2s ease;
 }
+
 .schedule-cell.subject-small .subject-name {
     font-size: 0.75em;
     line-height: 1.1;
 }
+
 .subject-name {
-    color: var(--azul1);
+    color: var(--cell-text);
     font-weight: bold;
     font-size: 0.85em;
 }
+
 .teacher-name {
-    color: var(--gris1);
+    color: var(--cell-text);
     font-size: 0.75em;
+    opacity: 0.7;
 }
+
 .schedule-container.no-teachers .teacher-name {
     display: none;
 }
+
 .schedule-break-row {
     grid-column: 1 / -1;
     padding: var(--space-xs);
     border-radius: var(--radius-xs);
     background-color: var(--break-bg);
+    color: var(--cell-text);
     font-weight: bold;
     font-size: 0.85em;
     text-align: center;
+}
+
+/* ------------------------------------------
+    5. RESPONSIVE
+------------------------------------------ */
+@media (max-width: 768px) {
+    .schedule-container {
+        grid-template-columns: 75px repeat(5, minmax(110px, 1fr));
+        padding: 0.75rem;
+        gap: 4px;
+    }
+
+    .schedule-course-banner {
+        font-size: 0.9em;
+    }
+
+    .schedule-cell {
+        min-height: 4.25rem;
+        padding: 6px;
+    }
 }

@@ -7,7 +7,6 @@
     --fs-sp-title: clamp(1.35rem, 2.5vw, 1.9rem);
     --space-sp-card-y: 1.25rem;
     --space-sp-card-x: 1.35rem;
-    --radius-sp-card: 1.5rem;
     --radius-sp-pill: 999px;
 }
 
@@ -102,7 +101,7 @@
     padding: var(--space-xs) var(--space-sm);
     gap: var(--space-sm);
     border: 1px solid var(--border-widget);
-    border-radius: var(--radius-sp-card);
+    border-radius: var(--radius-sm);
     background: var(--bg-widget);
 }
 
@@ -113,13 +112,6 @@
     flex-direction: column;
     justify-content: space-between;
     min-width: 0;
-    padding: var(--space-sp-card-y) var(--space-sp-card-x);
-    padding-top: var(--space-lg);
-    gap: var(--space-xs);
-    border: 1px solid var(--border-widget);
-    border-radius: var(--radius-sp-card);
-    background: var(--bg-widget);
-    color: var(--text-widget);
     transition:
         transform var(--transition-smooth),
         background-color var(--transition-fast);
@@ -146,9 +138,7 @@
 .sp-frame-box {
     margin-top: var(--space-sm);
     overflow: hidden;
-    border: 1px solid var(--border-widget);
-    border-radius: var(--radius-sp-card);
-    background: var(--bg-widget);
+    border-radius: var(--radius-sm);
 }
 
 .sp-action-row,
@@ -179,7 +169,7 @@
     padding: var(--space-sm) var(--space-base);
     gap: var(--space-sm);
     border: 1px solid var(--border-widget);
-    border-radius: var(--radius-sp-card);
+    border-radius: var(--radius-sm);
     background: var(--bg-widget);
 }
 
@@ -221,14 +211,6 @@
 .iframe-container {
     display: flex;
     justify-content: center;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .sp-mascot-float,
-    .sp-card {
-        animation: none !important;
-        transition: none !important;
-    }
 }
 
 /* ==========================================================================

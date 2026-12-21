@@ -67,11 +67,11 @@
 @media (min-width: 1024px) {
     .quick-nav-card {
         width: auto;
-        max-width: 50% !important;
+        max-width: 60% !important;
     }
     .quick-nav-grid {
         grid-template-rows: repeat(3, auto);
-        grid-template-columns: repeat(4, auto);
+        grid-template-columns: repeat(5, auto);
     }
     .quick-nav-item img {
         height: 5rem;

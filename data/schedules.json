@@ -1,6 +1,6 @@
 {
-    "1-A": {
-        "year": "1° Año \"A\" - T. Mañana",
+    "1_A": {
+        "year": "1° Año \"A\"",
         "rows": [
             {
                 "type": "subject",
@@ -66,12 +66,158 @@
                 },
                 "thursday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "friday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Olga Bonino" }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO"
+            },
+            {
+                "type": "subject",
+                "time": "12:25 a 13:05",
+                "monday": { "subject": "INGLÉS", "teacher": "Gabriela Suárez (Sup.)" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Olga Bonino" }
+            },
+            {
+                "type": "subject",
+                "time": "13:00 a 13:40",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": ""
+                },
+                "thursday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": ""
+                },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "subject",
+                "time": "13:40 a 14:20",
+                "monday": { "subject": "EDUCACIÓN FÍSICA", "teacher": "Cynthia Barrionuevo (13:30 a 14:30)" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": ""
+                },
+                "thursday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": ""
+                },
+                "friday": { "subject": "EDUCACIÓN FÍSICA", "teacher": "Cynthia Barrionuevo (13:30 a 14:30)" }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
+                "type": "subject",
+                "time": "14:30 a 15:10",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": ""
+                },
+                "thursday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": ""
+                },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "subject",
+                "time": "15:10 a 15:50",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": ""
+                },
+                "thursday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": ""
+                },
+                "friday": { "subject": "", "teacher": "" }
             }
         ]
     },
-    "1-B": {
-        "year": "1° Año \"B\" - T. Tarde",
+    "1_B": {
+        "year": "1° Año \"B\"",
         "rows": [
+            {
+                "type": "subject",
+                "time": "10:10 a 10:50",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": {
+                    "subject": "TALLER COMPUTACIÓN / DIBUJO TÉCNICO",
+                    "teacher": "José Luis Albornoz / Belén Quinteros"
+                }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
+                "type": "subject",
+                "time": "11:00 a 11:40",
+                "monday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (11:10 a 13:10)" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": {
+                    "subject": "TALLER COMPUTACIÓN / DIBUJO TÉCNICO",
+                    "teacher": "José Luis Albornoz / Belén Quinteros"
+                }
+            },
+            {
+                "type": "subject",
+                "time": "11:40 a 12:20",
+                "monday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (11:10 a 13:10)" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": {
+                    "subject": "TALLER COMPUTACIÓN / DIBUJO TÉCNICO",
+                    "teacher": "José Luis Albornoz / Belén Quinteros"
+                }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
+                "type": "subject",
+                "time": "12:25 a 13:05",
+                "monday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (11:10 a 13:10)" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": {
+                    "subject": "TALLER COMPUTACIÓN / DIBUJO TÉCNICO",
+                    "teacher": "José Luis Albornoz / Belén Quinteros"
+                }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO"
+            },
             {
                 "type": "subject",
                 "time": "13:30 a 14:10",
@@ -141,23 +287,27 @@
                 "friday": { "subject": "FÍSICA", "teacher": "Darío Aguirre" }
             },
             {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
                 "type": "subject",
-                "time": "17:50 a 18:30",
+                "time": "17:55 a 18:35",
                 "monday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Victoria Oviedo" },
-                "tuesday": { "subject": "BIOLOGÍA", "teacher": "Sandra Altamirano" },
-                "wednesday": { "subject": "", "teacher": "" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "BIOLOGÍA", "teacher": "Sandra Altamirano" },
                 "thursday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Victoria Oviedo" },
                 "friday": { "subject": "FÍSICA", "teacher": "Darío Aguirre" }
             }
         ]
     },
-    "2-A": {
-        "year": "2° Año \"A\" - T. Mañana",
+    "2_A": {
+        "year": "2° Año \"A\"",
         "rows": [
             {
                 "type": "subject",
                 "time": "08:00 a 08:40",
-                "monday": { "subject": "CIUDADANÍA", "teacher": "Olga Bonino" },
+                "monday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Olga Bonino" },
                 "tuesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
                 "wednesday": { "subject": "QUÍMICA", "teacher": "Lourdes Torres" },
                 "thursday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
@@ -166,7 +316,7 @@
             {
                 "type": "subject",
                 "time": "08:40 a 09:20",
-                "monday": { "subject": "CIUDADANÍA", "teacher": "Olga Bonino" },
+                "monday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Olga Bonino" },
                 "tuesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
                 "wednesday": { "subject": "QUÍMICA", "teacher": "Lourdes Torres" },
                 "thursday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
@@ -179,7 +329,7 @@
             {
                 "type": "subject",
                 "time": "09:30 a 10:10",
-                "monday": { "subject": "CIUDADANÍA", "teacher": "Olga Bonino" },
+                "monday": { "subject": "CIUDADANÍA Y PARTICIPACIÓN", "teacher": "Olga Bonino" },
                 "tuesday": { "subject": "INGLÉS", "teacher": "Elizabeth Suarez" },
                 "wednesday": { "subject": "QUÍMICA", "teacher": "Lourdes Torres" },
                 "thursday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
@@ -215,12 +365,143 @@
                 "wednesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
                 "thursday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
                 "friday": { "subject": "MÚSICA / ED. FÍSICA", "teacher": "Vanesa Oliva / Marita Molfa" }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO / RECREO"
+            },
+            {
+                "type": "subject",
+                "time": "11:40 a 12:20",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": { "subject": "DIBUJO TÉCNICO", "teacher": "Belén Quinteros" },
+                "wednesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO"
+            },
+            {
+                "type": "subject",
+                "time": "13:00 A 13:40",
+                "monday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": "Pablo Roveres / Gabriel Zelada / Mario Tomassini"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
+                    "teacher": "Pablo Roveres / Gabriel Zelada"
+                }
+            },
+            {
+                "type": "subject",
+                "time": "13:40 a 14:20",
+                "monday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": "Pablo Roveres / Gabriel Zelada / Mario Tomassini"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
+                    "teacher": "Pablo Roveres / Gabriel Zelada"
+                }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
+                "type": "subject",
+                "time": "14:20 a 15:00",
+                "monday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": "Pablo Roveres / Gabriel Zelada / Mario Tomassini"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
+                    "teacher": "Pablo Roveres / Gabriel Zelada"
+                }
+            },
+            {
+                "type": "subject",
+                "time": "15:00 a 15:40",
+                "monday": {
+                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "teacher": "Pablo Roveres / Gabriel Zelada / Mario Tomassini"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": { "subject": "", "teacher": "" }
             }
         ]
     },
-    "2-B": {
-        "year": "2° Año \"B\" - T. Tarde",
+    "2_B": {
+        "year": "2° Año \"B\"",
         "rows": [
+            {
+                "type": "subject",
+                "time": "11:00 a 11:40",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": {
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": {
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "subject",
+                "time": "11:40 a 12:20",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": {
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": {
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
+                "type": "subject",
+                "time": "12:25 a 13:05",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": {
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": {
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
+                    "teacher": "José Luis Albornoz / Lucas Comes"
+                },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO"
+            },
             {
                 "type": "subject",
                 "time": "13:30 a 14:10",
@@ -302,8 +583,12 @@
                 "friday": { "subject": "HISTORIA", "teacher": "Victoria Oviedo" }
             },
             {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
                 "type": "subject",
-                "time": "17:50 a 18:30",
+                "time": "17:55 a 18:35",
                 "monday": {
                     "subject": "EDUCACIÓN TECNOLÓGICA / DIBUJO TÉCNICO",
                     "teacher": "Mario Tomassini / Mabel Faggioli"
@@ -318,8 +603,8 @@
             }
         ]
     },
-    "3-A": {
-        "year": "3° Año \"A\" - T. Mañana",
+    "3_A": {
+        "year": "3° Año \"A\"",
         "rows": [
             {
                 "type": "subject",
@@ -384,6 +669,10 @@
                 "friday": { "subject": "GEOGRAFÍA", "teacher": "Valeria Altamirano" }
             },
             {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
                 "type": "subject",
                 "time": "12:25 a 13:05",
                 "monday": { "subject": "FÍSICA", "teacher": "Laura Aldeco" },
@@ -391,12 +680,171 @@
                 "wednesday": { "subject": "QUÍMICA", "teacher": "Candela Villarreal" },
                 "thursday": { "subject": "FÍSICA", "teacher": "Laura Aldeco" },
                 "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO"
+            },
+            {
+                "type": "subject",
+                "time": "13:30 a 14:10",
+                "monday": { "subject": "", "teacher": "" },
+                "tuesday": {
+                    "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
+                    "teacher": "Ana Martin / Mario Tomassini"
+                },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (13:30 a 15:30)" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "subject",
+                "time": "14:10 a 14:50",
+                "monday": {
+                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / Mario Tomassini"
+                },
+                "tuesday": {
+                    "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
+                    "teacher": "Ana Martin / Mario Tomassini"
+                },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (13:30 a 15:30)" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO"
+            },
+            {
+                "type": "subject",
+                "time": "15:00 a 15:40",
+                "monday": {
+                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / Mario Tomassini"
+                },
+                "tuesday": {
+                    "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
+                    "teacher": "Ana Martin / Mario Tomassini"
+                },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (13:30 a 15:30)" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "subject",
+                "time": "15:40 a 16:20",
+                "monday": {
+                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / Mario Tomassini"
+                },
+                "tuesday": {
+                    "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
+                    "teacher": "Ana Martin / Mario Tomassini"
+                },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO"
+            },
+            {
+                "type": "subject",
+                "time": "16:30 a 17:10",
+                "monday": {
+                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / Mario Tomassini"
+                },
+                "tuesday": {
+                    "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
+                    "teacher": "Ana Martin / Mario Tomassini"
+                },
+                "wednesday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": { "subject": "", "teacher": "" }
             }
         ]
     },
-    "3-B": {
-        "year": "3° Año \"B\" - T. Tarde",
+    "3_B": {
+        "year": "3° Año \"B\"",
         "rows": [
+            {
+                "type": "subject",
+                "time": "09:30 a 10:10",
+                "monday": {
+                    "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / José Luis Albornoz"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": {
+                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / José Luis Albornoz"
+                },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "subject",
+                "time": "10:10 a 10:50",
+                "monday": {
+                    "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / José Luis Albornoz"
+                },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": {
+                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / José Luis Albornoz"
+                },
+                "thursday": { "subject": "", "teacher": "" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
+                "type": "subject",
+                "time": "11:00 a 11:40",
+                "monday": { "subject": "DIBUJO TÉCNICO", "teacher": "Pablo Pitetti" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": {
+                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / José Luis Albornoz"
+                },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (11:10 a 13:10)" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "subject",
+                "time": "11:40 a 12.20",
+                "monday": { "subject": "DIBUJO TÉCNICO", "teacher": "Pablo Pitetti" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": {
+                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
+                    "teacher": "Pablo Pitetti / José Luis Albornoz"
+                },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (11:10 a 13:10)" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
+                "type": "subject",
+                "time": "12:25 a 13:05",
+                "monday": { "subject": "EDUCACIÓN TECNOLÓGICA", "teacher": "Pablo Pitetti" },
+                "tuesday": { "subject": "", "teacher": "" },
+                "wednesday": { "subject": "TALLER COMPUTACIÓN", "teacher": "José Luis Albornoz" },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (11:10 a 13:10)" },
+                "friday": { "subject": "", "teacher": "" }
+            },
+            {
+                "type": "break",
+                "text": "ALMUERZO"
+            },
             {
                 "type": "subject",
                 "time": "13:30 a 14:10",
@@ -460,18 +908,22 @@
                 "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             },
             {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
                 "type": "subject",
-                "time": "17:50 a 18:30",
+                "time": "17:55 a 18:35",
                 "monday": { "subject": "QUÍMICA", "teacher": "Lorena Bequis" },
-                "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Valeria Altamirano" },
+                "tuesday": { "subject": "", "teacher": "" },
                 "wednesday": { "subject": "GEOGRAFÍA", "teacher": "Valeria Altamirano" },
                 "thursday": { "subject": "INGLÉS", "teacher": "Romina Escudero (Sup.)" },
                 "friday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" }
             }
         ]
     },
-    "4-A": {
-        "year": "4° Año \"A\" - T. Mañana - Informática",
+    "4_A": {
+        "year": "4° Año \"A\" - Informática",
         "rows": [
             {
                 "type": "subject",
@@ -479,8 +931,8 @@
                 "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Paola Ramírez" },
                 "wednesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
-                "thursday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" },
-                "friday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" }
+                "thursday": { "subject": "LAB. DE APLICACIONES I", "teacher": "Ivana Guzmán" },
+                "friday": { "subject": "LAB. DE APLICACIONES I", "teacher": "Ivana Guzmán" }
             },
             {
                 "type": "subject",
@@ -488,8 +940,8 @@
                 "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Paola Ramírez" },
                 "wednesday": { "subject": "HISTORIA", "teacher": "Melisa Sosa" },
-                "thursday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" },
-                "friday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" }
+                "thursday": { "subject": "LAB. DE APLICACIONES I", "teacher": "Ivana Guzmán" },
+                "friday": { "subject": "LAB. DE APLICACIONES I", "teacher": "Ivana Guzmán" }
             },
             {
                 "type": "break",
@@ -501,7 +953,7 @@
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Paola Ramírez" },
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Yamilé Garay (Sup.)" },
                 "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
-                "thursday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" },
+                "thursday": { "subject": "LAB. DE APLICACIONES I", "teacher": "Ivana Guzmán" },
                 "friday": { "subject": "ARTES VISUALES", "teacher": "Melisa Ochoa" }
             },
             {
@@ -510,7 +962,7 @@
                 "monday": { "subject": "MATEMÁTICA", "teacher": "Paola Ramírez" },
                 "tuesday": { "subject": "GEOGRAFÍA", "teacher": "Yamilé Garay (Sup.)" },
                 "wednesday": { "subject": "LENGUA Y LITERATURA", "teacher": "Marisa Sappia" },
-                "thursday": { "subject": "LABORATORIO DE APLICACIONES I", "teacher": "Ivana Guzmán" },
+                "thursday": { "subject": "LAB. DE APLICACIONES I", "teacher": "Ivana Guzmán" },
                 "friday": { "subject": "ARTES VISUALES", "teacher": "Melisa Ochoa" }
             },
             {
@@ -567,7 +1019,7 @@
                     "teacher": "Luciano Gigena (Sup.)"
                 },
                 "wednesday": { "subject": "LAB. SIST. OPERATIVOS", "teacher": "Franco Prigent" },
-                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo" },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (13:30 a 15:30)" },
                 "friday": { "subject": "", "teacher": "" }
             },
             {
@@ -579,7 +1031,7 @@
                     "teacher": "Luciano Gigena (Sup.)"
                 },
                 "wednesday": { "subject": "LAB. SIST. OPERATIVOS", "teacher": "Franco Prigent" },
-                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo" },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (13:30 a 15:30)" },
                 "friday": { "subject": "", "teacher": "" }
             },
             {
@@ -592,13 +1044,13 @@
                 "monday": { "subject": "INGLÉS", "teacher": "Viviana Zárate (Sup.)" },
                 "tuesday": { "subject": "QUÍMICA", "teacher": "Candela Villarreal" },
                 "wednesday": { "subject": "LAB. SIST. OPERATIVOS", "teacher": "Franco Prigent" },
-                "thursday": { "subject": "", "teacher": "" },
+                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (13:30 a 15:30)" },
                 "friday": { "subject": "", "teacher": "" }
             },
             {
                 "type": "subject",
                 "time": "15:40 a 16:20",
-                "monday": { "subject": "INGLÉS", "teacher": "Viviana Zárate (Sup.)" },
+                "monday": { "subject": "", "teacher": "" },
                 "tuesday": { "subject": "QUÍMICA", "teacher": "Candela Villarreal" },
                 "wednesday": { "subject": "LAB. SIST. OPERATIVOS", "teacher": "Franco Prigent" },
                 "thursday": { "subject": "", "teacher": "" },
@@ -619,8 +1071,8 @@
             }
         ]
     },
-    "4-B": {
-        "year": "4° Año \"B\" - T. Tarde - Programación",
+    "4_B": {
+        "year": "4° Año \"B\" - Programación",
         "rows": [
             {
                 "type": "subject",
@@ -730,8 +1182,8 @@
             }
         ]
     },
-    "5-A": {
-        "year": "5° Año \"A\" - T. Mañana - Informática",
+    "5_A": {
+        "year": "5° Año \"A\" - Informática",
         "rows": [
             {
                 "type": "subject",
@@ -762,7 +1214,7 @@
                 "tuesday": { "subject": "HISTORIA", "teacher": "Marisa Sappia" },
                 "wednesday": { "subject": "GESTIÓN DE DATOS", "teacher": "Aldana Cruceño (Sup.)" },
                 "thursday": { "subject": "SISTEMAS Y ORGANIZACIONES", "teacher": "Romina Carreras" },
-                "friday": { "subject": "LABORATORIO DE HARDWARE", "teacher": "Daiana Lujan" }
+                "friday": { "subject": "", "teacher": "" }
             },
             {
                 "type": "subject",
@@ -826,7 +1278,7 @@
                 "time": "15:00 a 15:40",
                 "monday": { "subject": "FÍSICA", "teacher": "Gloria Gazzia" },
                 "tuesday": { "subject": "FÍSICA", "teacher": "Gloria Gazzia" },
-                "wednesday": { "subject": "INGLÉS", "teacher": "Trescher Bibiana" },
+                "wednesday": { "subject": "INGLÉS", "teacher": "Bibiana Trescher" },
                 "thursday": { "subject": "QUÍMICA", "teacher": "Lorena Bequis" },
                 "friday": { "subject": "PSICOLOGÍA", "teacher": "Rosana Urquiza" }
             },
@@ -835,7 +1287,7 @@
                 "time": "15:40 a 16:20",
                 "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
-                "wednesday": { "subject": "INGLÉS", "teacher": "Trescher Bibiana" },
+                "wednesday": { "subject": "INGLÉS", "teacher": "Bibiana Trescher" },
                 "thursday": { "subject": "", "teacher": "" },
                 "friday": { "subject": "PSICOLOGÍA", "teacher": "Rosana Urquiza" }
             },
@@ -848,7 +1300,7 @@
                 "time": "16:30 a 17:10",
                 "monday": { "subject": "LENGUA Y LITERATURA", "teacher": "Silvia Ligorria" },
                 "tuesday": { "subject": "MATEMÁTICA", "teacher": "Romina Sosa" },
-                "wednesday": { "subject": "INGLÉS", "teacher": "Trescher Bibiana" },
+                "wednesday": { "subject": "INGLÉS", "teacher": "Bibiana Trescher" },
                 "thursday": { "subject": "", "teacher": "" },
                 "friday": { "subject": "PSICOLOGÍA", "teacher": "Rosana Urquiza" }
             },
@@ -863,8 +1315,8 @@
             }
         ]
     },
-    "5-B": {
-        "year": "5° Año \"B\" - T. Tarde - Programación",
+    "5_B": {
+        "year": "5° Año \"B\" - Programación",
         "rows": [
             {
                 "type": "subject",
@@ -872,8 +1324,12 @@
                 "monday": { "subject": "", "teacher": "" },
                 "tuesday": { "subject": "", "teacher": "" },
                 "wednesday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
-                "thursday": { "subject": "PROGRAMACIÓN II", "teacher": "Miguel Berezosky" },
+                "thursday": { "subject": "INFORMÁTICA APLICADA II", "teacher": "Franco Prigent" },
                 "friday": { "subject": "SISTEMAS DE INFORMACIÓN", "teacher": "Luciano Gigena" }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
             },
             {
                 "type": "subject",
@@ -983,8 +1439,8 @@
             }
         ]
     },
-    "6-A": {
-        "year": "6° Año \"A\" - T. Mañana - Informática",
+    "6_A": {
+        "year": "6° Año \"A\" - Informática",
         "rows": [
             {
                 "type": "subject",
@@ -1025,7 +1481,7 @@
                 "time": "10:10 a 10:50",
                 "monday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Lucas Oviedo" },
                 "tuesday": { "subject": "LABORATORIO DE PROGRAMACIÓN", "teacher": "Aldana Cruceño (Sup.)" },
-                "wednesday": { "subject": "LABORATORIO DE APLICACIONES II", "teacher": "Franco Prigent" },
+                "wednesday": { "subject": "LAB. DE APLICACIONES II", "teacher": "Franco Prigent" },
                 "thursday": {
                     "subject": "ECONOMÍA Y G. DE LA P.I.",
                     "teacher": "Myriam Ribba"
@@ -1040,8 +1496,8 @@
                 "type": "subject",
                 "time": "11:00 a 11:40",
                 "monday": { "subject": "ANÁLISIS MATEMÁTICO", "teacher": "Lucas Oviedo" },
-                "tuesday": { "subject": "LABORATORIO DE APLICACIONES II", "teacher": "Franco Prigent" },
-                "wednesday": { "subject": "LABORATORIO DE APLICACIONES II", "teacher": "Franco Prigent" },
+                "tuesday": { "subject": "LAB. DE APLICACIONES II", "teacher": "Franco Prigent" },
+                "wednesday": { "subject": "LAB. DE APLICACIONES II", "teacher": "Franco Prigent" },
                 "thursday": {
                     "subject": "ECONOMÍA Y G. DE LA P.I.",
                     "teacher": "Myriam Ribba"
@@ -1052,8 +1508,8 @@
                 "type": "subject",
                 "time": "11:40 a 12:20",
                 "monday": { "subject": "ESTADÍSTICA", "teacher": "Romina Sosa" },
-                "tuesday": { "subject": "LABORATORIO DE APLICACIONES II", "teacher": "Franco Prigent" },
-                "wednesday": { "subject": "LABORATORIO DE APLICACIONES II", "teacher": "Franco Prigent" },
+                "tuesday": { "subject": "LAB. DE APLICACIONES II", "teacher": "Franco Prigent" },
+                "wednesday": { "subject": "LAB. DE APLICACIONES II", "teacher": "Franco Prigent" },
                 "thursday": {
                     "subject": "ECONOMÍA Y G. DE LA P.I.",
                     "teacher": "Myriam Ribba"
@@ -1061,11 +1517,15 @@
                 "friday": { "subject": "ESTADÍSTICA", "teacher": "Romina Sosa" }
             },
             {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
                 "type": "subject",
                 "time": "12:20 a 13:00",
                 "monday": { "subject": "INGLÉS", "teacher": "Bibiana Trescher" },
                 "tuesday": { "subject": "BASE DE DATOS", "teacher": "Ivana Guzmán" },
-                "wednesday": { "subject": "LABORATORIO DE APLICACIONES II", "teacher": "Franco Prigent" },
+                "wednesday": { "subject": "LAB. DE APLICACIONES II", "teacher": "Franco Prigent" },
                 "thursday": { "subject": "BASE DE DATOS", "teacher": "Ivana Guzmán" },
                 "friday": { "subject": "INGLÉS", "teacher": "Bibiana Trescher" }
             },
@@ -1107,16 +1567,16 @@
             {
                 "type": "subject",
                 "time": "15:40 a 16:20",
-                "monday": { "subject": "ED. FÍSICA", "teacher": "Marita Molfa (16 a 17 hs)" },
+                "monday": { "subject": "EDUCACIÓN FÍSICA", "teacher": "Marita Molfa (16 a 17 hs)" },
                 "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": { "subject": "ED. FÍSICA", "teacher": "Marita Molfa (16 a 17 hs)" },
+                "wednesday": { "subject": "EDUCACIÓN FÍSICA", "teacher": "Marita Molfa (16 a 17 hs)" },
                 "thursday": { "subject": "", "teacher": "" },
                 "friday": { "subject": "", "teacher": "" }
             }
         ]
     },
-    "6-B": {
-        "year": "6° Año \"B\" - T. Tarde - Programación",
+    "6_B": {
+        "year": "6° Año \"B\" - Programación",
         "rows": [
             {
                 "type": "subject",
@@ -1224,6 +1684,10 @@
                 "friday": { "subject": "CIUDADANÍA Y POLÍTICA", "teacher": "Yanina Heredia (Sup)." }
             },
             {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
                 "type": "subject",
                 "time": "16:30 a 17:10",
                 "monday": { "subject": "PROGRAMACIÓN III", "teacher": "Marcelo Ramirez (Sup.)" },
@@ -1234,8 +1698,8 @@
             }
         ]
     },
-    "7-A": {
-        "year": "7° Año \"A\" - T. Tarde - Informática",
+    "7_A": {
+        "year": "7° Año \"A\" - Informática",
         "rows": [
             {
                 "type": "subject",
@@ -1313,6 +1777,10 @@
                 "friday": { "subject": "EMPRENDIMIENTO", "teacher": "Romina Carreras (Sup.)" }
             },
             {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
                 "type": "subject",
                 "time": "15:00 a 15:40",
                 "monday": { "subject": "MARCO JURÍDICO", "teacher": "Claudia Petraco" },
@@ -1329,6 +1797,10 @@
                 "wednesday": { "subject": "CONEXIÓN A REDES EXT.", "teacher": "Pedro Rojo" },
                 "thursday": { "subject": "MHMYS", "teacher": "Franco Prigent" },
                 "friday": { "subject": "INGLÉS TÉCNICO", "teacher": "Bibiana Trescher" }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
             },
             {
                 "type": "subject",
@@ -1349,6 +1821,10 @@
                 "friday": { "subject": "INGLÉS TÉCNICO", "teacher": "Bibiana Trescher" }
             },
             {
+                "type": "break",
+                "text": "RECREO"
+            },
+            {
                 "type": "subject",
                 "time": "17:55 a 18:35",
                 "monday": { "subject": "I. Y M. REDES LOCALES", "teacher": "Pedro Rojo" },
@@ -1359,8 +1835,8 @@
             }
         ]
     },
-    "7-B": {
-        "year": "7° Año \"B\" - T. Tarde - Programación",
+    "7_B": {
+        "year": "7° Año \"B\" - Programación",
         "rows": [
             {
                 "type": "subject",
@@ -1422,19 +1898,19 @@
             {
                 "type": "subject",
                 "time": "13:30 a 14:10",
-                "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Trescher Bibiana" },
+                "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Bibiana Trescher" },
                 "tuesday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
-                "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" },
-                "thursday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
+                "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Pedro Rojo" },
+                "thursday": { "subject": "BASE DE DATOS II", "teacher": "Dolores Ligorria" },
                 "friday": { "subject": "HIGIENE Y SEGURIDAD", "teacher": "Emiliano Romero" }
             },
             {
                 "type": "subject",
                 "time": "14:10 a 14:50",
-                "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Trescher Bibiana" },
+                "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Bibiana Trescher" },
                 "tuesday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
-                "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" },
-                "thursday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
+                "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Pedro Rojo" },
+                "thursday": { "subject": "BASE DE DATOS II", "teacher": "Dolores Ligorria" },
                 "friday": { "subject": "HIGIENE Y SEGURIDAD", "teacher": "Emiliano Romero" }
             },
             {
@@ -1444,20 +1920,20 @@
             {
                 "type": "subject",
                 "time": "15:00 a 15:40",
-                "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Trescher Bibiana" },
+                "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Bibiana Trescher" },
                 "tuesday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
-                "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" },
-                "thursday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
+                "wednesday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Pedro Rojo" },
+                "thursday": { "subject": "BASE DE DATOS II", "teacher": "Dolores Ligorria" },
                 "friday": { "subject": "HIGIENE Y SEGURIDAD", "teacher": "Emiliano Romero" }
             },
             {
                 "type": "subject",
                 "time": "15:40 a 16:20",
-                "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "TrescherBibiana" },
+                "monday": { "subject": "INGLÉS TÉCNICO", "teacher": "Bibiana Trescher" },
                 "tuesday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
-                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba" },
+                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Florencia Martínez (Sup.)" },
                 "thursday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
-                "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" }
+                "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Pedro Rojo" }
             },
             {
                 "type": "break",
@@ -1466,25 +1942,29 @@
             {
                 "type": "subject",
                 "time": "16:30 a 17:10",
-                "monday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
+                "monday": { "subject": "BASE DE DATOS II", "teacher": "Dolores Ligorria" },
                 "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba" },
-                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba" },
+                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Florencia Martínez (Sup.)" },
                 "thursday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
-                "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" }
+                "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Pedro Rojo" }
             },
             {
                 "type": "subject",
                 "time": "17:10 a 17:50",
-                "monday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
+                "monday": { "subject": "BASE DE DATOS II", "teacher": "Dolores Ligorria" },
                 "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba" },
-                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba" },
+                "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Florencia Martínez (Sup.)" },
                 "thursday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },
-                "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Rojo Pedro" }
+                "friday": { "subject": "APP. DE NUEVAS TECNOLOGÍAS", "teacher": "Pedro Rojo" }
+            },
+            {
+                "type": "break",
+                "text": "RECREO"
             },
             {
                 "type": "subject",
                 "time": "17:55 a 18:35",
-                "monday": { "subject": "BASE DE DATOS II", "teacher": "Ligorria Dolores" },
+                "monday": { "subject": "BASE DE DATOS II", "teacher": "Dolores Ligorria" },
                 "tuesday": { "subject": "MARCO JURÍDICO", "teacher": "Myriam Ribba" },
                 "wednesday": { "subject": "EMPRENDIMIENTO", "teacher": "Myriam Ribba" },
                 "thursday": { "subject": "LAB. DE INFORMÁTICA", "teacher": "Miguel Berezosky" },

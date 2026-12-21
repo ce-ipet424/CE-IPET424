@@ -39,6 +39,7 @@ export async function initComponents() {
     // Esperamos a que todos los componentes se terminen de inyectar
     await Promise.all([
         loadComponent("header-container", "/components/_header.html"),
+        loadComponent("aside-nav-container", "/components/_aside-nav.html"),
         loadComponent("aside-news-container", "/components/_aside-news.html"),
         loadComponent("aside-widgets-container", "/components/_aside-widgets.html"),
         loadComponent("footer-container", "/components/_footer.html"),
