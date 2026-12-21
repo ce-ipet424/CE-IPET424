@@ -1,7 +1,7 @@
 /* ==========================================
     BOTONES DE INTERFAZ Y UTILIDADES
 ========================================== */
-import { playSound } from "/js/utils/sound.js";
+import { playSound } from "/js/general/sound.js";
 
 function getAsideLabels(aside, isOpen) {
     const id = aside?.id || "";
