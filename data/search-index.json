@@ -87,6 +87,27 @@
         "keywords": ["feriados", "efemerides", "calendario", "escolar", "fechas"]
     },
     {
+        "title": "Símbolos Nacionales",
+        "type": "Página",
+        "url": "/simbolos-nacionales.html",
+        "description": "Información sobre los símbolos patrios y elementos nacionales de la República Argentina.",
+        "keywords": [
+            "simbolos",
+            "nacionales",
+            "patrios",
+            "bandera",
+            "escudo",
+            "himno",
+            "escarapela",
+            "ceibo",
+            "hornero",
+            "mate",
+            "rodocrosita",
+            "cultura",
+            "argentina"
+        ]
+    },
+    {
         "title": "Créditos",
         "type": "Página",
         "url": "/creditos.html",

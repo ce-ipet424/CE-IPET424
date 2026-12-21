@@ -4,6 +4,121 @@ Todos los cambios notables y parches de este proyecto son registrados en este ar
 
 ---
 
+## v0.60.0-alpha - Versión Principal Mayor (21/12/26)
+
+Actualización de Interfaz Móvil
+
+HEADER, NAV-CARD, FOOTER y ASIDES de pc
+
+- Ahora el header y el nav-card tienen una sombra intensa al hacer scroll
+- El header en móvil ahora incluye el escudo del IPET 424
+- Se arregló y unificó el estilo de los 3 botones del header
+- El escudo del IPET ahora es un svg en lugar de un png
+- En pc, el header ya no tiene position sticky
+- Se renombró la clase de los botones del header en celular
+- Los logos ahora están contenidos en `header-logos`, el contenedor de títulos ahroa es `header-titles`
+- En celular, el botón de Buscar ahora abre el mismo modal de búsqueda que el botón del pc
+- La tarjeta de navegación ahora tiene position-sticky y calcula su altura en función del header (en pc)
+- En celular, ahora la nav-card es invisible
+- El footer en móvil ahora tiene una sola columna, alineada a la izquierda, con más separación
+- La altura de los aside ahora se calcula en función de la altura del header, por lo que se agrandan o achican dependiendo de la resolución o al solaparse con el footer (en lugar de cortarse)
+- Se modificó la animación de la flecha del botón del aside
+- Nuevas funciones en `main.js` para controlar los tamaños mencionados
+
+ASIDE de NAVEGACIÓN
+
+- El componente `floating-nav` se renombró a `aside-nav` (y los contenedores en los archivos html también)
+- Ahora es un aside con un nuevo estilo adptado a celular
+- Es accesible desde el botón de Menú
+- Está dividido en dos secciones:
+    - ESTA SECCIÓN contiene los mismos enlaces del `nav-card`, movidos aquí
+    - OTRAS SECCIONES contiene los enlaces a subpáginas, divididos en las mismas secciones que en `header-nav`
+- Nuevas funciones en `main.js` para controlar este aside
+
+ACORDEONES DE OPCIONES
+
+- Nuevos modales accesibles desde el botón de Configuración: son los mismos 6 que los modales del header (configuración, temas, accesiblidad, compartir, info y administración)
+- El botón de Configuración abre una pila de botones que al presionarlos expanden las tarjetas de modal. Tienen los mismos iconos y opciones que los modales del header
+- Nueva función en `header.js` para controlar estas funciones
+
+HORARIOS, CALENDARIO y GENERADOR QR
+
+- Ahora estas subpáginas tienen hero
+- Ya no se encuentra todo en una sola tarjeta, sino que son dos o tres tarjetas separadas (controles, y el visualizador, aparte del hero)
+- Se cambió el orden de muchos controles, y algunos están agrupados con una nueva clase `mobile-two-inputs`
+- El navegador ahora guarda las preferencias de estilos seleccionadas en estas tres subpáginas
+- Los `color-trigger` ahora son cuadrados en lugar de redondos, son más pequeños y con menos separación entre sí
+- Se ajustaron los estilos de los paneles de control para celular, pasando a ser una sola columna
+- El navegador ahora guarda correctamente el estado del panel de control (abierto/cerrado) desde `buttons.js`
+- Al hacer focus a los select, tienen el mismo estilo de borde y sombreado que el focus de los input
+- El font-size-control ahora tiene mucho menos padding
+- Se reordenaron los archivos css de estos 3 módulos
+- Se reorganizó y optimizó el funcionamiento y los archivos js completos, separando entre variables, constantes, funciones, renderizados, etc.
+- Se reordenaron completamente los css de estas 3 páginas y el de controles
+
+HORARIOS
+
+- El selector de curso ya no muestra el turno (únicamente curso, div y especialidad)
+- Nuevas opciones de personalizacion:
+    - Temas predeterminados: Claro (default), Oscuro, Alto Contraste
+    - Opciones de colores: Texto de Títulos, Texto de Celdas
+- El color de borde se movió a la grilla de colores y ahora tiene color-dropdown
+- El navegador ahora guarda el curso seleccionado
+- La url del navegador ahora es dinámica dependiendo del curso seleccionado
+- Ahora el tamaño máximo de fuente es 125% en lugar de 120%
+- Se arreglaron muchísimos horarios en `schedules.json`, agregando recreos faltantes, horas mal escritas, materias incorrectas o cambiadas de lugar, muchos contraturnos faltantes en cursos bajos sobre todo
+- Se agregaron o eliminaron algunas abreviaturas de nombres de materias
+
+CALENDARIO
+
+- Nueva opción para seleccionar el año 2028
+- Nueva opción de vista: Bimensual (6 páginas, sin función aún)
+- Nuevas opciones de personalización:
+    - Temas predeterminados: Claro (default), Oscuro, Alto Contraste
+    - Nueva opción de color: Texto del Celdas (números)
+- El color de borde se movió a la grilla de colores y ahora tiene color-dropdown
+- El navegador ahora guarda el año seleccionado
+- La url del navegador ahora es dinámica dependiendo del año seleccionado
+
+GENERADOR QR
+
+- La distribución en celular ahora es una sola columna: controles básicos, luego la vista del qr, y luego las opciones de personalización
+- Nuevas opciones de personalizacion:
+    - Temas predeterminados: Default, Invertido, Alto Contraste
+    - Input de margen de logo interno
+- La url del navegador es dinámica dependiendo del texto/url ingresada
+- El botón de quitar logo ahora se encunetra junto al selector de logo, el cual ahora es menos ancho
+
+NOSOTROS
+
+- Las tarjetas de miembro ahora tienen gradientes dinámicos
+- Los elementos de la tarjeta tienen mucha menos separación, por lo que son más pequeñas
+- La distribución en celular ahora es de 2 columnas, siendo que si queda una sola suelta se ubica al centro
+
+SIMBOLOS NACIONALES
+
+- Nueva subpágina `simbolos-nacionales.html`, accesible desde el header, el menú y el Quick Nav
+    - Esta incluye contenido placeholder sobre símbolos patrios y nacionales
+- Nuevos iconos en `header/` y `quick-nav/` para esta subpágina
+
+OTROS
+
+- La fuente de texto base ahora es siempre 16px independientemente de la resolución (cambiando con font-scale a preferencia del usuario)
+- La grilla de tarjetas `grid-cards` ahora tiene una sola columna en celular
+- Los widgets ahora no tienen margin
+- El controlador de volumen tiene menos padding
+- Los label de volumen y tamaño de texto ahora tienen su propia clase
+- El botón de Modo Festividades ahora dice Modo Navideño
+- Los resultados de búsqueda del modal de búsqueda ahora usan los colores de fondo/hover del widget
+- El quick-nav ahora tiene 5 columnas en lugar de 4
+- Se eliminaron algunas variables y estilos innecesarios de `subpages.css`
+- Se eliminaron los cursores personalizados de `assets/img/cursors`. Ahora las variables usan los cursores por defecto
+- Las rutas de los archivos enlazados en `404.html` ahora son absolutas (con /)
+- Se actualizó `README.md`, `sitemap.xml`, `ARCHITECTURE.md`, `search-index.json` y `humans.txt`
+- Se eliminó el campo `buttonText` de `themes.js` debido a que no se usaba
+
+---
+
 ## v0.59.0-alpha - Versión Principal (15/12/26)
 
 Actualización de Accesibilidad, Clases y Reordenamiento
@@ -36,8 +151,7 @@ CAMBIOS VISUALES
 
 CLASES E IDS (HTML - CSS)
 
-- Se renombraron casi todas las clases e ids de los componentes (footer, header, asides, modales, quick-nav y pdf-reader)
-  incluyendo sus elementos internos. También se renombraron las clases e ids del loader, página `404.html` y las herramientas. - Los cambios principalmente se enfocan en que todas las clases inlcuyan el elemento principal al inicio, para mayor claridad y evitar tanta diversidad de clases. Asimismo, mayor coherencia en los archivos css
+- Se renombraron casi todas las clases e ids de los componentes (footer, header, asides, modales, quick-nav y pdf-reader) incluyendo sus elementos internos. También se renombraron las clases e ids del loader, página `404.html` y las herramientas. - Los cambios principalmente se enfocan en que todas las clases inlcuyan el elemento principal al inicio, para mayor claridad y evitar tanta diversidad de clases. Asimismo, mayor coherencia en los archivos css
 
 LIMPIEZA Y REORDENAMIENTO DE CÓDIGO
 

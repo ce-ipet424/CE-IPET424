@@ -15,6 +15,7 @@ export function initHeader() {
     const overlay = document.getElementById("modal-overlay");
     const modalMap = {
         "header-button-search": { title: "Buscador del Sitio", contentId: "content-search" },
+        "header-mobile-button-search": { title: "Buscador del Sitio", contentId: "content-search" },
         "header-button-themes": { title: "Temas y Colores", contentId: "content-themes" },
         "header-button-accessibility": { title: "Accesibilidad", contentId: "content-accessibility" },
         "header-button-info": { title: "Información", contentId: "content-info" },
@@ -39,7 +40,7 @@ export function initHeader() {
         modal.classList.add("is-active");
         modal.setAttribute("aria-hidden", "false");
         // Si abrió el buscador, enfocamos el input automáticamente
-        if (key === "header-button-search") {
+        if (key === "header-button-search" || key === "header-mobile-button-search") {
             setTimeout(() => {
                 const searchInput = document.getElementById("modal-search-input");
                 if (searchInput) searchInput.focus();
@@ -82,6 +83,7 @@ export function initHeader() {
             closeModal();
         }
     });
+    initMobileSettingsModal();
 }
 
 // Lógica de filtrado en tiempo real para el buscador
@@ -180,9 +182,9 @@ function loadQrLibrary() {
 
 function initSiteShareQr() {
     const buttonGenerateQr = document.getElementById("button-generate-qr");
-    const qrWrapper = document.getElementById("site-qr-wrapper");
-    const qrContainer = document.getElementById("site-qr-container");
-    const qrUrlLabel = document.getElementById("site-qr-url");
+    const qrWrapper = document.getElementById("modal-share-site-qr-wrapper");
+    const qrContainer = document.getElementById("modal-share-site-qr-container");
+    const qrUrlLabel = document.getElementById("modal-share-site-qr-url");
     if (!buttonGenerateQr || !qrWrapper || !qrContainer) {
         return;
     }
@@ -266,4 +268,103 @@ function initAdminAccessModal(onClose) {
             input.select();
         }
     };
+}
+
+export function initMobileSettingsModal() {
+    const openBtn = document.getElementById("header-mobile-button-settings");
+    const modal = document.getElementById("mobile-settings-modal");
+    const backdrop = document.getElementById("mobile-settings-backdrop");
+    const closeBtn = document.getElementById("mobile-settings-close");
+
+    if (!openBtn || !modal) return;
+
+    const cards = Array.from(modal.querySelectorAll(".mobile-accordion-card"));
+
+    const restoreCardContent = (card) => {
+        const contentId = card.dataset.contentId;
+        const source = contentId ? document.getElementById(contentId) : null;
+        const body = card.querySelector(".mobile-accordion-body");
+        if (!source || !body) return;
+
+        while (body.firstChild) {
+            source.appendChild(body.firstChild);
+        }
+    };
+
+    const closeAllCards = (exceptCard = null) => {
+        cards.forEach((card) => {
+            if (card === exceptCard) return;
+            card.classList.remove("open");
+            const trigger = card.querySelector(".mobile-accordion-trigger");
+            if (trigger) trigger.setAttribute("aria-expanded", "false");
+            restoreCardContent(card);
+        });
+    };
+
+    const closeModal = () => {
+        const activeEl = document.activeElement;
+        if (activeEl && modal.contains(activeEl)) {
+            if (typeof activeEl.blur === "function") activeEl.blur();
+            if (openBtn && typeof openBtn.focus === "function") openBtn.focus();
+        }
+
+        closeAllCards();
+        modal.classList.add("hidden");
+        modal.setAttribute("aria-hidden", "true");
+        modal.inert = true;
+        document.body.classList.remove("mobile-settings-open");
+    };
+
+    const openModal = () => {
+        modal.inert = false;
+        modal.classList.remove("hidden");
+        modal.setAttribute("aria-hidden", "false");
+        document.body.classList.add("mobile-settings-open");
+    };
+
+    openBtn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        if (modal.classList.contains("hidden")) {
+            openModal();
+        } else {
+            closeModal();
+        }
+    });
+
+    if (closeBtn) closeBtn.addEventListener("click", closeModal);
+    if (backdrop) backdrop.addEventListener("click", closeModal);
+
+    cards.forEach((card) => {
+        const trigger = card.querySelector(".mobile-accordion-trigger");
+        const body = card.querySelector(".mobile-accordion-body");
+        const contentId = card.dataset.contentId;
+
+        if (!trigger || !body || !contentId) return;
+
+        trigger.addEventListener("click", () => {
+            const willOpen = !card.classList.contains("open");
+            closeAllCards(card);
+
+            if (willOpen) {
+                const source = document.getElementById(contentId);
+                if (source) {
+                    while (source.firstChild) {
+                        body.appendChild(source.firstChild);
+                    }
+                }
+                card.classList.add("open");
+                trigger.setAttribute("aria-expanded", "true");
+            } else {
+                card.classList.remove("open");
+                trigger.setAttribute("aria-expanded", "false");
+                restoreCardContent(card);
+            }
+        });
+    });
+
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !modal.classList.contains("hidden")) {
+            closeModal();
+        }
+    });
 }

@@ -32,6 +32,7 @@
 /* ESTRUCTURA Y LAYOUT */
 @import "/css/layout/header.css";
 @import "/css/layout/nav.css";
+@import "/css/layout/aside-nav.css";
 @import "/css/layout/content.css";
 @import "/css/layout/asides.css";
 @import "/css/layout/footer.css";

@@ -6,61 +6,51 @@ const THEMES = {
         class: "",
         favicon: "/assets/img/favicons/light.png",
         themeColor: "#0088FF",
-        buttonText: "Modo Oscuro",
     },
     dark: {
         class: "dark-mode",
         favicon: "/assets/img/favicons/dark.png",
         themeColor: "#000423",
-        buttonText: "Modo Claro",
     },
     "high-contrast": {
         class: "high-contrast-mode",
         favicon: "/assets/img/favicons/dark.png",
         themeColor: "#000000",
-        buttonText: "Modo Alto Contraste",
     },
     code: {
         class: "code-mode",
         favicon: "/assets/img/favicons/dark.png",
         themeColor: "#0a0a0a",
-        buttonText: "Modo Código",
     },
     colorblind: {
         class: "colorblind-mode",
         favicon: "/assets/img/favicons/light.png",
         themeColor: "#0b131e",
-        buttonText: "Modo Daltónico",
     },
     mistery: {
         class: "mistery-mode",
         favicon: "/assets/img/favicons/dark.png",
         themeColor: "#120d1a",
-        buttonText: "Modo Misterio",
     },
     holidays: {
         class: "holidays-mode",
         favicon: "/assets/img/favicons/light.png",
         themeColor: "#120606",
-        buttonText: "Modo Navidad",
     },
     summer: {
         class: "summer-mode",
         favicon: "/assets/img/favicons/light.png",
         themeColor: "#004e7c",
-        buttonText: "Modo Verano",
     },
     pink: {
         class: "pink-mode",
         favicon: "/assets/img/favicons/light.png",
         themeColor: "#0088FF",
-        buttonText: "Modo Rosa",
     },
     arg: {
         class: "arg-mode",
         favicon: "/assets/img/favicons/light.png",
         themeColor: "#0088FF",
-        buttonText: "Modo Argentina",
     },
 };
 

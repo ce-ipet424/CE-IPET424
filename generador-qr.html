@@ -53,74 +53,520 @@
         </div>
         <!-- HEADER: TÍTULO, NAVEGACIÓN Y OPCIONES -->
         <div id="header-container" class="header-container"></div>
+        <!-- PANEL LATERAL DE NAVEGACIÓN -->
+        <div id="aside-nav-container" class="aside-nav-container"></div>
         <!-- PANEL LATERAL DE NOVEDADES -->
         <div id="aside-news-container" class="aside-news-container"></div>
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
         <main id="main-content" class="main-content">
-            <!-- SECCIÓN: GENERADOR Y PERSONALIZADOR DE QR -->
-            <section id="qr-generator" class="section-card qr-section" data-random-gradient>
+            <!-- HERO: TÍTULO Y DESCRIPCIÓN -->
+            <section id="qr-hero" class="section-card qr-hero" data-random-gradient>
                 <h2>Generador y Personalizador de QR</h2>
                 <p class="text paragraph">
                     Ingresá un enlace o texto, ajustá los colores y el estilo de los puntos, y descargá tu código QR.
                 </p>
+            </section>
 
-                <div class="qr-full-container">
-                    <!-- Controles (reutilizando clases de controls.css) -->
-                    <div class="controls-panel" data-random-gradient>
-                        <div class="controls-top-row controls-qr" id="controls-top-row">
-                            <div class="control-group">
-                                <label for="input-qr-data">Enlace o texto</label>
-                                <input
-                                    type="text"
-                                    id="input-qr-data"
-                                    class="input qr-input"
-                                    placeholder="https://..."
-                                />
+            <!-- SECCIÓN: CONTROLES, VISTA PREVIA Y PERSONALIZACIÓN -->
+            <div id="qr-generator" class="qr-full-container qr-section">
+                <!-- Controles (reutilizando clases de controls.css) -->
+                <div class="controls-panel" data-random-gradient>
+                    <div class="controls-top-row controls-qr" id="controls-top-row">
+                        <div class="control-group">
+                            <label for="input-qr-data">Enlace o texto</label>
+                            <input type="text" id="input-qr-data" class="input qr-input" placeholder="https://..." />
+                        </div>
+                        <!-- Formato y descarga -->
+                        <div class="control-group">
+                            <label for="button-download-qr">Formato y descarga</label>
+                            <div class="two-inputs">
+                                <select class="select" id="select-qr-format">
+                                    <option value="png" selected>PNG</option>
+                                    <option value="jpeg">JPEG</option>
+                                    <option value="svg">SVG</option>
+                                </select>
+                                <button type="button" id="button-download-qr" class="button">Descargar</button>
                             </div>
-                            <!-- Formato y descarga -->
-                            <div class="control-group">
-                                <label for="button-download-qr">Formato y descarga</label>
-                                <div class="two-inputs">
-                                    <select class="select" id="select-qr-format">
-                                        <option value="png" selected>PNG</option>
-                                        <option value="jpeg">JPEG</option>
-                                        <option value="svg">SVG</option>
-                                    </select>
-                                    <button type="button" id="button-download-qr" class="button">Descargar</button>
+                        </div>
+                        <small id="qr-filename-preview" class="qr-filename-preview" aria-live="polite"
+                            >Codigo QR.png</small
+                        >
+                        <div class="control-group">
+                            <label for="button-toggle-customize">Opciones de diseño</label>
+                            <button type="button" id="button-toggle-customize" class="button button-toggle-customize">
+                                Personalizar <span class="button-toggle-customize-arrow" aria-hidden="true">▾</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                <!-- CONTENEDOR DINÁMICO DEL QR -->
+                <div id="qr-preview-container" class="qr-preview-container">
+                    <div id="qr-container" class="qr-container"></div>
+                    <p id="qr-placeholder" class="placeholder-text">
+                        Escribí un enlace o texto arriba para generar el código QR.
+                    </p>
+                </div>
+            </div>
+            <div id="customize-panel" class="customize-panel qr-customize-panel subsection-card" data-random-gradient>
+                <!-- Preset rápido de diseño -->
+                <div class="control-group">
+                    <label for="select-qr-preset">Preset de colores</label>
+                    <select class="select" id="select-qr-preset">
+                        <option value="default" selected>Default</option>
+                        <option value="invertido">Invertido</option>
+                        <option value="alto-contraste">Alto contraste</option>
+                    </select>
+                </div>
+
+                <!-- Puntos: estilo y color -->
+                <div class="control-group">
+                    <label for="select-dots-type">Estilo de puntos</label>
+                    <div class="two-inputs">
+                        <select class="select" id="select-dots-type">
+                            <option value="square">Cuadrado</option>
+                            <option value="dots">Circulo</option>
+                            <option value="rounded" selected>Redondeado</option>
+                            <option value="extra-rounded">Redondeado 2</option>
+                            <option value="classy">Clásico</option>
+                            <option value="classy-rounded">Clásico 2</option>
+                        </select>
+                        <div class="color-picker-wrapper">
+                            <button
+                                type="button"
+                                class="color-trigger"
+                                id="button-color-qr-dots"
+                                style="background-color: #000745"
+                                title="Cambiar color de puntos"
+                            ></button>
+                            <div class="color-dropdown" id="dropdown-qr-dots">
+                                <div class="color-grid">
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Marino"
+                                        style="background-color: #000745"
+                                        data-color="#000745"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Pizarra"
+                                        style="background-color: #0f172a"
+                                        data-color="#0f172a"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Azul IPET"
+                                        style="background-color: #0055cc"
+                                        data-color="#0055cc"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Cobalto"
+                                        style="background-color: #1d4ed8"
+                                        data-color="#1d4ed8"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Esmeralda"
+                                        style="background-color: #047857"
+                                        data-color="#047857"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Carmesí"
+                                        style="background-color: #b91c1c"
+                                        data-color="#b91c1c"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Ámbar"
+                                        style="background-color: #b45309"
+                                        data-color="#b45309"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Violeta"
+                                        style="background-color: #6d28d9"
+                                        data-color="#6d28d9"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Grafito"
+                                        style="background-color: #334155"
+                                        data-color="#334155"
+                                    ></span>
+                                    <label
+                                        class="color-swatch custom-swatch"
+                                        aria-hidden="true"
+                                        title="Color personalizado"
+                                    >
+                                        ⚙️<input
+                                            type="color"
+                                            class="hidden-color-input"
+                                            id="color-qr-dots"
+                                            value="#000745"
+                                        />
+                                    </label>
                                 </div>
-                            </div>
-                            <small id="qr-filename-preview" class="qr-filename-preview" aria-live="polite"
-                                >Codigo QR.png</small
-                            >
-                            <div class="control-group">
-                                <label for="button-toggle-customize">Opciones de diseño</label>
-                                <button
-                                    type="button"
-                                    id="button-toggle-customize"
-                                    class="button button-toggle-customize"
-                                >
-                                    Personalizar <span class="button-toggle-customize-arrow" aria-hidden="true">▾</span>
-                                </button>
                             </div>
                         </div>
                     </div>
-                    <!-- CONTENEDOR DINÁMICO DEL QR -->
-                    <div id="qr-preview-container" class="qr-preview-container">
-                        <div id="qr-container" class="qr-container"></div>
-                        <p id="qr-placeholder" class="placeholder-text">
-                            Escribí un enlace o texto arriba para generar el código QR.
-                        </p>
+                </div>
+
+                <!-- Cuadrados de esquinas: estilo y color -->
+                <div class="control-group">
+                    <label for="select-corners-square-type">Cuadrados de esquinas</label>
+                    <div class="two-inputs">
+                        <select class="select" id="select-corners-square-type">
+                            <option value="square">Cuadrado</option>
+                            <option value="dots">Circulo</option>
+                            <option value="rounded" selected>Redondeado</option>
+                        </select>
+                        <div class="color-picker-wrapper">
+                            <button
+                                type="button"
+                                class="color-trigger"
+                                id="button-color-corners-square"
+                                style="background-color: #000745"
+                                title="Cambiar color de cuadrados de esquinas"
+                            ></button>
+                            <div class="color-dropdown" id="dropdown-corners-square">
+                                <div class="color-grid">
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Marino"
+                                        style="background-color: #000745"
+                                        data-color="#000745"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Pizarra"
+                                        style="background-color: #0f172a"
+                                        data-color="#0f172a"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Azul IPET"
+                                        style="background-color: #0055cc"
+                                        data-color="#0055cc"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Cobalto"
+                                        style="background-color: #1d4ed8"
+                                        data-color="#1d4ed8"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Esmeralda"
+                                        style="background-color: #047857"
+                                        data-color="#047857"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Carmesí"
+                                        style="background-color: #b91c1c"
+                                        data-color="#b91c1c"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Ámbar"
+                                        style="background-color: #b45309"
+                                        data-color="#b45309"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Violeta"
+                                        style="background-color: #6d28d9"
+                                        data-color="#6d28d9"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Grafito"
+                                        style="background-color: #334155"
+                                        data-color="#334155"
+                                    ></span>
+                                    <label
+                                        class="color-swatch custom-swatch"
+                                        aria-hidden="true"
+                                        title="Color personalizado"
+                                    >
+                                        ⚙️<input
+                                            type="color"
+                                            class="hidden-color-input"
+                                            id="color-corners-square"
+                                            value="#000745"
+                                        />
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
 
-                <div id="customize-panel" class="customize-panel qr-customize-panel">
-                    <!-- Imagen de logo subida por el usuario -->
-                    <div class="control-group">
-                        <label for="input-qr-image">Logo (opcional)</label>
+                <!-- Puntos de esquinas: estilo y color -->
+                <div class="control-group">
+                    <label for="select-corners-dot-type">Puntos de esquinas</label>
+                    <div class="two-inputs">
+                        <select class="select" id="select-corners-dot-type">
+                            <option value="square">Cuadrado</option>
+                            <option value="dots">Circulo</option>
+                            <option value="rounded" selected>Redondeado</option>
+                        </select>
+                        <div class="color-picker-wrapper">
+                            <button
+                                type="button"
+                                class="color-trigger"
+                                id="button-color-corners-dot"
+                                style="background-color: #000745"
+                                title="Cambiar color de puntos de esquinas"
+                            ></button>
+                            <div class="color-dropdown" id="dropdown-corners-dot">
+                                <div class="color-grid">
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Marino"
+                                        style="background-color: #000745"
+                                        data-color="#000745"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Pizarra"
+                                        style="background-color: #0f172a"
+                                        data-color="#0f172a"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Azul IPET"
+                                        style="background-color: #0055cc"
+                                        data-color="#0055cc"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Cobalto"
+                                        style="background-color: #1d4ed8"
+                                        data-color="#1d4ed8"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Esmeralda"
+                                        style="background-color: #047857"
+                                        data-color="#047857"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Carmesí"
+                                        style="background-color: #b91c1c"
+                                        data-color="#b91c1c"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Ámbar"
+                                        style="background-color: #b45309"
+                                        data-color="#b45309"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Violeta"
+                                        style="background-color: #6d28d9"
+                                        data-color="#6d28d9"
+                                    ></span>
+                                    <span
+                                        class="color-swatch"
+                                        role="button"
+                                        tabindex="0"
+                                        aria-label="Grafito"
+                                        style="background-color: #334155"
+                                        data-color="#334155"
+                                    ></span>
+                                    <label
+                                        class="color-swatch custom-swatch"
+                                        aria-hidden="true"
+                                        title="Color personalizado"
+                                    >
+                                        ⚙️<input
+                                            type="color"
+                                            class="hidden-color-input"
+                                            id="color-corners-dot"
+                                            value="#000745"
+                                        />
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Fondo: dropdown tenue -->
+                <div class="control-group">
+                    <label for="button-color-qr-bg">Color de fondo</label>
+                    <div class="color-picker-wrapper">
+                        <button
+                            type="button"
+                            class="color-trigger"
+                            id="button-color-qr-bg"
+                            style="background-color: #ffffff"
+                            title="Cambiar color de fondo"
+                        ></button>
+                        <div class="color-dropdown" id="dropdown-qr-bg">
+                            <div class="color-grid">
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Blanco"
+                                    style="background-color: #ffffff"
+                                    data-color="#ffffff"
+                                ></span>
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Hielo"
+                                    style="background-color: #f8fafc"
+                                    data-color="#f8fafc"
+                                ></span>
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Celeste suave"
+                                    style="background-color: #eff6ff"
+                                    data-color="#eff6ff"
+                                ></span>
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Azul suave"
+                                    style="background-color: #dbeafe"
+                                    data-color="#dbeafe"
+                                ></span>
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Menta suave"
+                                    style="background-color: #ecfdf5"
+                                    data-color="#ecfdf5"
+                                ></span>
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Coral suave"
+                                    style="background-color: #fef2f2"
+                                    data-color="#fef2f2"
+                                ></span>
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Ámbar suave"
+                                    style="background-color: #fffbeb"
+                                    data-color="#fffbeb"
+                                ></span>
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Lila suave"
+                                    style="background-color: #f5f3ff"
+                                    data-color="#f5f3ff"
+                                ></span>
+                                <span
+                                    class="color-swatch"
+                                    role="button"
+                                    tabindex="0"
+                                    aria-label="Gris suave"
+                                    style="background-color: #f1f5f9"
+                                    data-color="#f1f5f9"
+                                ></span>
+                                <label
+                                    class="color-swatch custom-swatch"
+                                    aria-hidden="true"
+                                    title="Color personalizado"
+                                >
+                                    ⚙️<input type="color" class="hidden-color-input" id="color-qr-bg" value="#ffffff" />
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Imagen de logo subida por el usuario -->
+                <div class="control-group">
+                    <label for="input-qr-image">Logo (opcional)</label>
+                    <div class="qr-file-row">
                         <input type="file" id="input-qr-image" class="qr-file-input input" accept="image/*" />
                         <button type="button" id="button-clear-image" class="button button-small">Quitar</button>
+                    </div>
+                </div>
+                <div class="mobile-two-inputs">
+                    <!-- Margen del logo -->
+                    <div class="control-group">
+                        <label for="input-qr-logo-margin">Margen del logo</label>
+                        <input
+                            type="number"
+                            id="input-qr-logo-margin"
+                            class="qr-number-input input"
+                            min="0"
+                            max="30"
+                            value="4"
+                        />
                     </div>
 
                     <!-- Margen general del QR -->
@@ -135,65 +581,16 @@
                             value="12"
                         />
                     </div>
-
-                    <!-- Fondo: solo color -->
-                    <div class="control-group">
-                        <label for="color-qr-bg">Color de fondo</label>
-                        <input type="color" id="color-qr-bg" class="input-color" value="#ffffff" />
-                    </div>
-
-                    <!-- Puntos: estilo y color -->
-                    <div class="control-group">
-                        <label for="select-dots-type">Estilo de puntos</label>
-                        <div class="two-inputs">
-                            <select class="select" id="select-dots-type">
-                                <option value="square">Cuadrado</option>
-                                <option value="dots">Circulo</option>
-                                <option value="rounded" selected>Redondeado</option>
-                                <option value="extra-rounded">Redondeado 2</option>
-                                <option value="classy">Clásico</option>
-                                <option value="classy-rounded">Clásico 2</option>
-                            </select>
-                            <input type="color" id="color-qr-dots" class="input-color" value="#000745" />
-                        </div>
-                    </div>
-
-                    <!-- Cuadrados de esquinas: estilo y color -->
-                    <div class="control-group">
-                        <label for="select-corners-square-type">Cuadrados de esquinas</label>
-                        <div class="two-inputs">
-                            <select class="select" id="select-corners-square-type">
-                                <option value="square">Cuadrado</option>
-                                <option value="dots">Circulo</option>
-                                <option value="rounded" selected>Redondeado</option>
-                            </select>
-                            <input type="color" id="color-corners-square" class="input-color" value="#000745" />
-                        </div>
-                    </div>
-
-                    <!-- Puntos de esquinas: estilo y color -->
-                    <div class="control-group">
-                        <label for="select-corners-dot-type">Puntos de esquinas</label>
-                        <div class="two-inputs">
-                            <select class="select" id="select-corners-dot-type">
-                                <option value="square">Cuadrado</option>
-                                <option value="dots">Circulo</option>
-                                <option value="rounded" selected>Redondeado</option>
-                            </select>
-                            <input type="color" id="color-corners-dot" class="input-color" value="#000745" />
-                        </div>
-                    </div>
-
-                    <!-- Restablecer estilos del QR -->
-                    <div class="control-group">
-                        <label for="button-reset-qr-styles">Restablecer estilos</label>
-                        <button type="button" id="button-reset-qr-styles" class="button">Restablecer ⟲</button>
-                    </div>
                 </div>
-            </section>
+
+                <!-- Restablecer estilos del QR -->
+                <div class="control-group">
+                    <label for="button-reset-qr-styles">Restablecer estilos</label>
+                    <button type="button" id="button-reset-qr-styles" class="button">Restablecer ⟲</button>
+                </div>
+            </div>
         </main>
-        <!-- MENÚ DE NAVEGACIÓN FLOTANTE -->
-        <div id="flotaing-nav-container" class="flotaing-nav-container"></div>
+
         <!-- PIE DE PÁGINA -->
         <div id="footer-container" class="footer-container"></div>
         <!-- VENTANA MODAL DE ACEPTAR TÉRMINOS -->

@@ -1,17 +1,33 @@
 /* ==========================================
     MÓDULO GENERADOR DE QR
 ========================================== */
+
+/* ------------------------------------------
+   1. Contenedor general y layout principal
+   ------------------------------------------ */
 .qr-section {
     display: flex;
     flex-direction: column;
     gap: var(--space-sm) var(--space-base);
 }
 
-.qr-customize-panel {
-    grid-template-rows: auto;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+.qr-full-container {
+    width: 100%;
+    gap: var(--space-2xs);
 }
 
+@media (min-width: 1024px) {
+    .qr-full-container {
+        display: grid;
+        grid-template-rows: 1fr;
+        grid-template-columns: 4fr 5fr;
+        gap: var(--space-md);
+    }
+}
+
+/* ------------------------------------------
+   2. Vista previa del QR y texto guía
+   ------------------------------------------ */
 .qr-preview-container {
     display: flex;
     flex-direction: column;
@@ -22,6 +38,7 @@
     border-radius: var(--radius-md);
     background-color: var(--bg-editor-info);
 }
+
 .qr-container canvas,
 .qr-container svg {
     display: block;
@@ -33,26 +50,6 @@
     border-radius: var(--radius-sm);
 }
 
-.placeholder-text {
-    color: var(--text);
-    font-style: italic;
-    text-align: center;
-    opacity: 0.75;
-}
-
-.qr-customize-panel.is-open {
-    display: grid;
-    grid-template-rows: auto;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-}
-
-.qr-full-container {
-    display: grid;
-    grid-template-columns: 4fr 5fr;
-    width: 100%;
-    gap: var(--space-md);
-}
-
 .qr-filename-preview {
     font-size: var(--fs-xs);
     text-align: center;
@@ -60,6 +57,16 @@
     opacity: 0.8;
 }
 
+.placeholder-text {
+    color: var(--text);
+    font-style: italic;
+    text-align: center;
+    opacity: 0.75;
+}
+
+/* ------------------------------------------
+   3. Botón de alternar personalización
+   ------------------------------------------ */
 .button-toggle-customize-arrow {
     display: inline-block;
     font-size: var(--fs-base);
@@ -67,4 +74,102 @@
     transition:
         transform 0.22s cubic-bezier(0.22, 1, 0.36, 1),
         opacity 0.22s ease;
+}
+
+/* ------------------------------------------
+   4. Panel de personalización
+   ------------------------------------------ */
+.qr-customize-panel {
+    display: none;
+}
+
+.qr-customize-panel.is-open {
+    display: grid;
+}
+
+@media (max-width: 1023px) {
+    .qr-customize-panel {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-sm);
+    }
+
+    /* Fila 1: Preset y Color de fondo juntos */
+    .qr-customize-panel > .control-group:has(#select-qr-preset) {
+        order: 1;
+    }
+    .qr-customize-panel > .control-group:has(#button-color-qr-bg) {
+        order: 2;
+    }
+
+    /* Filas siguientes: puntos y esquinas a ancho completo */
+    .qr-customize-panel > .control-group:has(#select-dots-type) {
+        grid-column: 1 / -1;
+        order: 3;
+    }
+    .qr-customize-panel > .control-group:has(#select-corners-square-type) {
+        grid-column: 1 / -1;
+        order: 4;
+    }
+    .qr-customize-panel > .control-group:has(#select-corners-dot-type) {
+        grid-column: 1 / -1;
+        order: 5;
+    }
+
+    /* Logo y restablecer a ancho completo */
+    .qr-customize-panel > .control-group:has(#input-qr-image) {
+        grid-column: 1 / -1;
+        order: 6;
+    }
+    .qr-customize-panel > .control-group:has(#button-reset-qr-styles) {
+        grid-column: 1 / -1;
+        order: 8;
+    }
+
+    /* Márgenes ya agrupados en .mobile-two-inputs */
+    .qr-customize-panel > .mobile-two-inputs {
+        grid-column: 1 / -1;
+        order: 7;
+    }
+}
+
+/* ------------------------------------------
+   5. Selectores de color (dropdowns QR)
+   ------------------------------------------ */
+.qr-customize-panel .color-pickers-container {
+    display: flex;
+    align-items: stretch;
+    min-height: 3.3rem;
+    padding: 0;
+}
+
+.qr-customize-panel .color-picker-wrapper {
+    display: flex;
+    flex: 1;
+    align-items: stretch;
+    width: 100%;
+    min-height: 3.3rem;
+    padding: 0;
+}
+
+.qr-customize-panel .color-trigger {
+    width: 100%;
+    height: 100%;
+    min-height: 3.3rem;
+    border: 2px solid var(--border-input);
+    border-radius: var(--radius-md);
+}
+
+.qr-customize-panel .color-trigger:hover {
+    transform: none;
+}
+
+.qr-customize-panel .color-trigger:focus {
+    border-color: var(--border-input-focus);
+    outline: none;
+    box-shadow: var(--shadow-input-focus);
+}
+
+.qr-customize-panel .color-dropdown {
+    z-index: 250;
 }

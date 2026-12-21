@@ -1,24 +1,30 @@
 <header id="header-card" class="header-card">
     <div id="header-mobile-content" class="header-mobile-content">
         <!-- Logos -->
-        <a href="index.html"
-            ><img
-                src="/assets/img/logos/ce/light.png"
-                id="header-logo-centro"
-                class="header-logo header-logo-centro"
-                alt="Logo del Centro de Estudiantes"
-        /></a>
+        <div class="header-logos">
+            <a href="index.html"
+                ><img
+                    src="/assets/img/logos/ce/light.png"
+                    id="header-logo-centro"
+                    class="header-logo header-logo-centro"
+                    alt="Logo del Centro de Estudiantes"
+            /></a>
+        </div>
+
         <!-- Títulos -->
-        <h1 id="header-mobile-title" class="header-mobile-title">C.E. IPET 424</h1>
+        <div class="header-titles">
+            <h1 id="header-title" class="header-title">C.E. IPET 424</h1>
+            <p id="header-subtitle" class="header-subtitle">Sitio estudiantil oficial</p>
+        </div>
         <!-- Cuadrícula 2x2 de iconos (Config, Accesibilidad, Temas, Opciones) -->
         <div class="header-mobile-buttons" aria-label="Controles rápidos">
-            <button type="button" class="header-button" id="header-mobile-button-search" title="Buscar">
+            <button type="button" class="header-mobile-button" id="header-mobile-button-search" title="Buscar">
                 <img src="/assets/img/icons/header/button-search.svg" alt="" aria-hidden="true" />
             </button>
-            <button type="button" class="header-button" id="header-mobile-button-settings" title="Configuración">
+            <button type="button" class="header-mobile-button" id="header-mobile-button-settings" title="Configuración">
                 <img src="/assets/img/icons/header/button-settings.svg" alt="" aria-hidden="true" />
             </button>
-            <button type="button" class="header-button" id="header-mobile-button-menu" title="Menú">
+            <button type="button" class="header-mobile-button" id="header-mobile-button-menu" title="Menú">
                 <img src="/assets/img/icons/header/button-menu.svg" alt="" aria-hidden="true" />
             </button>
         </div>
@@ -26,22 +32,24 @@
 
     <div id="header-pc-content" class="header-pc-content">
         <!-- Logos -->
-        <a href="index.html"
-            ><img
-                src="/assets/img/logos/ce/light.png"
-                id="header-logo-centro"
-                class="header-logo header-logo-centro"
-                alt="Logo del Centro de Estudiantes"
-        /></a>
-        <a href="escuela.html"
-            ><img
-                src="/assets/img/logos/escudo.png"
-                id="header-escudo-ipet"
-                class="header-logo header-escudo-ipet"
-                alt="Escudo del IPET N° 424"
-        /></a>
+        <div class="header-logos">
+            <a href="index.html"
+                ><img
+                    src="/assets/img/logos/ce/light.png"
+                    id="header-logo-centro"
+                    class="header-logo header-logo-centro"
+                    alt="Logo del Centro de Estudiantes"
+            /></a>
+            <a href="escuela.html"
+                ><img
+                    src="/assets/img/logos/escudo.svg"
+                    id="header-escudo-ipet"
+                    class="header-logo header-escudo-ipet"
+                    alt="Escudo del IPET N° 424"
+            /></a>
+        </div>
         <!-- Títulos -->
-        <div class="header-titles-content">
+        <div class="header-titles">
             <h1 id="header-title" class="header-title">Centro de Estudiantes IPET N° 424</h1>
             <p id="header-subtitle" class="header-subtitle">
                 Sitio estudiantil oficial: Novedades, proyectos y contacto
@@ -87,6 +95,7 @@
                     <a class="header-nav-link" href="recursos.html">Recursos Útiles</a>
                     <a class="header-nav-link" href="herramientas.html">Herramientas Estudiantiles</a>
                     <a class="header-nav-link" href="feriados-y-efemerides.html">Feriados y Efemérides</a>
+                    <a class="header-nav-link" href="simbolos-nacionales.html">Símbolos Nacionales</a>
                 </div>
             </div>
             <div class="header-dropdown">
@@ -235,7 +244,7 @@
                 class="button config-column-button button-theme-holidays"
                 data-set-theme="holidays"
             >
-                Modo Festividades
+                Modo Navidadeño
             </button>
             <button
                 type="button"
@@ -262,10 +271,10 @@
         <div class="modal-config-column">
             <h3>Audio</h3>
             <button type="button" id="button-sound" class="button config-column-button button-sound">Sonido: sí</button>
+            <label for="input-sound-volume" class="sound-volume-label">
+                Volumen: <span id="sound-volume-value">50%</span>
+            </label>
             <div class="sound-volume-control" id="sound-volume-control">
-                <label for="input-sound-volume" class="sound-volume-label">
-                    Volumen: <span id="sound-volume-value">50%</span>
-                </label>
                 <input
                     type="range"
                     id="input-sound-volume"
@@ -312,8 +321,10 @@
         Modo daltónico
     </button>
     <button type="button" id="button-dyslexic" class="button config-button button-dyslexic">Modo dislexia: sí</button>
+
+    <label for="font-size-control" class="font-size-label">Tamaño de texto</label>
+
     <div class="font-size-control">
-        <h4 class="font-size-label">Tamaño de texto</h4>
         <div class="font-size-buttons-group">
             <button
                 type="button"
@@ -457,4 +468,104 @@
         </p>
         <button type="submit" id="button-submit-admin" class="button button-confirm-admin">Ingresar</button>
     </form>
+</div>
+
+<!-- MODAL MÓVIL DE CONFIGURACIÓN (6 MINI-MODALES EN ACORDEÓN) -->
+<div id="mobile-settings-modal" class="mobile-settings-modal hidden" aria-hidden="true">
+    <div class="mobile-settings-backdrop" id="mobile-settings-backdrop"></div>
+    <div class="mobile-settings-stack" role="dialog" aria-modal="true" aria-label="Opciones del sitio">
+        <button
+            type="button"
+            class="button-close-header-modal mobile-settings-close"
+            id="mobile-settings-close"
+            title="Cerrar"
+            aria-label="Cerrar opciones"
+        >
+            &times;
+        </button>
+
+        <div class="mobile-accordion-card" data-content-id="content-settings">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+                <img
+                    class="mobile-accordion-icon"
+                    src="/assets/img/icons/header/button-settings.svg"
+                    alt=""
+                    aria-hidden="true"
+                />
+                <span class="mobile-accordion-label">Configuración</span>
+                <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="mobile-accordion-body"></div>
+        </div>
+
+        <div class="mobile-accordion-card" data-content-id="content-themes">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+                <img
+                    class="mobile-accordion-icon"
+                    src="/assets/img/icons/header/button-themes.svg"
+                    alt=""
+                    aria-hidden="true"
+                />
+                <span class="mobile-accordion-label">Temas</span>
+                <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="mobile-accordion-body"></div>
+        </div>
+
+        <div class="mobile-accordion-card" data-content-id="content-accessibility">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+                <img
+                    class="mobile-accordion-icon"
+                    src="/assets/img/icons/header/button-accessibility.svg"
+                    alt=""
+                    aria-hidden="true"
+                />
+                <span class="mobile-accordion-label">Accesibilidad</span>
+                <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="mobile-accordion-body"></div>
+        </div>
+
+        <div class="mobile-accordion-card" data-content-id="content-share">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+                <img
+                    class="mobile-accordion-icon"
+                    src="/assets/img/icons/header/button-share.svg"
+                    alt=""
+                    aria-hidden="true"
+                />
+                <span class="mobile-accordion-label">Compartir</span>
+                <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="mobile-accordion-body"></div>
+        </div>
+
+        <div class="mobile-accordion-card" data-content-id="content-info">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+                <img
+                    class="mobile-accordion-icon"
+                    src="/assets/img/icons/header/button-info.svg"
+                    alt=""
+                    aria-hidden="true"
+                />
+                <span class="mobile-accordion-label">Información</span>
+                <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="mobile-accordion-body"></div>
+        </div>
+
+        <div class="mobile-accordion-card" data-content-id="content-admin">
+            <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
+                <img
+                    class="mobile-accordion-icon"
+                    src="/assets/img/icons/header/button-admin.svg"
+                    alt=""
+                    aria-hidden="true"
+                />
+                <span class="mobile-accordion-label">Administración</span>
+                <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
+            </button>
+            <div class="mobile-accordion-body"></div>
+        </div>
+    </div>
 </div>

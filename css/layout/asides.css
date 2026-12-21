@@ -14,14 +14,14 @@
         display: flex;
         z-index: 100;
         position: fixed;
-        top: 58vh;
+        /* Usa el borde inferior visible del header + 20px */
+        top: calc(var(--header-visible-bottom) + var(--space-xs));
         align-items: center;
         width: 20px;
-        height: 81%;
-        max-height: 82vh;
+        /* Se estira automáticamente desde su top hasta 20px antes del borde inferior */
+        height: calc(100vh - var(--header-visible-bottom) - var(--space-xs) * 2);
         padding: var(--space-md);
         overflow: hidden;
-        transform: translateY(-50%);
         border-radius: var(--radius-xl);
         box-shadow: var(--shadow-base);
         transition: var(--transition-drawer);
@@ -48,10 +48,13 @@
         cursor: var(--pointer);
     }
     .aside-button-toggle-icon {
-        transform: scaleY(4);
+        transform: rotate(0deg) scaleY(4);
         color: var(--aside-button-icon);
         font-weight: bold;
         font-size: var(--fs-xl);
+        transition:
+            transform 0.8s ease,
+            color 0.8s ease;
         transition: var(--transition-button);
         user-select: none;
     }
@@ -61,11 +64,11 @@
         flex-direction: column;
         align-items: center;
         justify-content: flex-start;
-        width: 200px;
-        max-height: 80vh;
-        padding: var(--space-lg) 0;
+        width: 100%;
+        max-height: 99%;
         overflow-x: hidden;
         overflow-y: auto;
+        gap: var(--space-base);
         opacity: 0;
         transition: var(--transition-drawer-content);
     }
@@ -104,11 +107,15 @@
         filter: brightness(1.1);
     }
     .aside-drawer.open .aside-button-toggle-icon {
+        display: inline-block !important;
+        transform: rotate(0deg) scaleY(4) !important;
         transition: var(--transition-drawer-content);
+        transition: transform 0.8s ease !important;
     }
-    .aside-drawer-news.open .aside-button-toggle-icon {
-        transform: rotate(180deg) scaleY(4);
+    .aside-drawer.open .aside-button-toggle-icon {
+        transform: rotate(180deg) scaleY(4) !important;
     }
+    .aside-drawer-news.open .aside-button-toggle-icon,
     .aside-drawer-widgets.open .aside-button-toggle-icon {
         transform: rotate(180deg) scaleY(4);
     }

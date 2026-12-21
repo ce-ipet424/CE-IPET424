@@ -28,7 +28,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                 |
 | :-------------------------- | :---------------------- |
-| Versión actual              | 0.59-alpha (15/12/2026) |
+| Versión actual              | 0.60-alpha (22/12/2026) |
 | Inicio del desarrollo       | 7 de agosto de 2026     |
 | Lanzamiento previsto (v1.0) | 23 de marzo de 2027     |
 | Fase                        | Alpha                   |
@@ -53,6 +53,7 @@ La fase alpha significa que el sitio ya funciona, pero algunas secciones todaví
 | `recursos.html`              | Descargas, símbolos patrios, mapas, teléfonos de emergencia y guías rápidas    |
 | `herramientas.html`          | Herramientas y utilidades para estudiantes                                     |
 | `feriados-y-efemerides.html` | Cultural: feriados próximos y efemérides nacionales/mundiales                  |
+| `simbolos-nacionales.html`   | Cultural: símbolos patrios y elementos nacionales de Argentina                 |
 | `calendario.html`            | Generador de calendario anual personalizable, con descarga                     |
 | `generador-qr.html`          | Generador de código QR personalizable, con descarga                            |
 | `editor-texto.html`          | Herramientas de edición y contador de texto                                    |
@@ -141,7 +142,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](/CHANGELOG.md).
 
-La última versión, 0.59-alpha, añadió muchos atributos de accesibilidad y reordenó mucho código css, renombrando clases, ajustando y reorganziando estilos. Las subversiones posteriores prepararon los archivos css y html para la v0.60
+La última versión, 0.60-alpha, agregó estilos nuevos para el header y la navegación en celular, reworkeó muchas funciones de los módulos de calendario, horarios y qr, hizo responsive muchos componentes y reordenó mucho código.
 
 ## Datos personales
 

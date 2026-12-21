@@ -193,7 +193,7 @@
     /* ==========================================================================
     CURSORES
     ========================================================================== */
-    --default: url("/assets/img/cursors/default.cur"), auto;
-    --pointer: url("/assets/img/cursors/pointer.cur"), pointer;
-    --text: url("/assets/img/cursors/text.cur"), text;
+    --default: auto;
+    --pointer: pointer;
+    --text: text;
 }

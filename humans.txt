@@ -9,9 +9,9 @@
   A la comunidad educativa y cuerpo docente del IPET N° 424 por el apoyo constante a las iniciativas estudiantiles.
 
 /* SITE */
-  Last update: 2026/12/17
+  Last update: 2026/12/21
   Language: Español (es)
   Standards: HTML5, CSS3, JS (ES6+)
   Components: Modular CSS, Vanilla JS
   Software / Editors: Visual Studio Code, Git, GitHub
-  Hosting: Cloudflare Pages & GitHub Pages
+  Hosting: Cloudflare Pages

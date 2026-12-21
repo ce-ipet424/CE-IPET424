@@ -1,69 +1,72 @@
 /* ==========================================
     MÓDULO DE CALENDARIO DESCARGABLE
 ========================================== */
+
+/* ------------------------------------------
+   1. Contenedor principal y variables
+------------------------------------------ */
 .calendar-container {
     width: 100%;
     margin-bottom: var(--space-lg);
     border-radius: var(--radius-sm);
     background-color: var(--calendar-bg, transparent);
-    /* Variable de escala de fuente local por defecto */
+
+    /* Escala tipográfica local */
     --calendar-font-scale: 100%;
     font-size: var(--calendar-font-scale);
-    /* Variables por defecto para los 5 elementos personalizables */
+
+    /* Colores personalizables (7 zonas) */
     --title-color: #2b6cb0;
     --dayheader-color: #010f8f;
-    --cell-bg: #eee;
+    --cell-bg: #eeeeee;
     --monthbg-color: #ffffff;
     --calendar-bg: transparent;
+    --number-color: #010f8f;
 
+    /* Borde interno de celdas */
     --cell-outline-width: 0px;
     --cell-outline-color: #000745;
     --cell-outline-offset: -1.5px;
 
+    /* Filtros de resaltado (preservan colores elegidos) */
     --day-filter-strong: brightness(0.8);
     --day-filter-soft: brightness(0.9);
 }
 
-.calendar-container.cell-outline-thin {
-    --cell-outline-width: 1.5px;
-    --cell-outline-offset: -1.5px;
+.calendario-section {
+    padding: var(--space-base) var(--space-md);
+    border-radius: var(--radius-2xl);
+    background: var(--bg-section-card);
+    box-shadow: var(--shadow-section-card);
+    color: var(--text-section-card);
+    transition: var(--transition-smooth);
 }
 
-.calendar-container.cell-outline-thick {
-    --cell-outline-width: 2.5px;
-    --cell-outline-offset: -2.5px;
+.placeholder-text {
+    padding: var(--space-lg);
+    font-style: italic;
+    text-align: center;
+    opacity: 0.7;
 }
 
-.cell-day:not(.empty) {
-    outline: var(--cell-outline-width) solid var(--cell-outline-color);
-    outline-offset: var(--cell-outline-offset);
-}
-
-/* Sábados: filtro más suave */
-#calendar-container.highlight-saturdays .cell-day.is-saturday:not(.empty) {
-    filter: var(--day-filter-soft);
-}
-
-/* Domingos: mismo filtro que feriados */
-#calendar-container.highlight-sundays .cell-day.is-sunday:not(.empty) {
-    filter: var(--day-filter-strong);
-}
-
-/* Feriados: mismo filtro que domingos (mayor prioridad que sábado si coincide) */
-#calendar-container.highlight-holidays .cell-day.is-holiday:not(.empty) {
-    filter: var(--day-filter-strong);
-}
-
+/* ------------------------------------------
+   2. Modos de visualización (Grillas)
+------------------------------------------ */
 #calendar-container.calendar-grid-12-hojas {
     display: grid;
     grid-template-columns: 1fr;
     gap: var(--space-base);
 }
+
 #calendar-container.calendar-grid-1-hoja {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-xs);
 }
+
+/* ------------------------------------------
+   3. Tarjetas de mes y cabeceras
+------------------------------------------ */
 .month-card {
     display: flex;
     flex-direction: column;
@@ -74,6 +77,7 @@
     background-color: var(--monthbg-color);
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
 }
+
 .month-title {
     margin: 0;
     color: var(--title-color);
@@ -83,48 +87,128 @@
     text-align: center;
     text-transform: uppercase;
 }
+
 .grid-month-days {
     display: grid;
     grid-template-columns: repeat(7, 1fr);
     gap: var(--space-xs);
     text-align: center;
 }
+
 .header-day {
     padding: 4px 0;
     color: var(--dayheader-color);
     font-weight: bold;
     font-size: 0.8em;
 }
+
+/* ------------------------------------------
+   4. Celdas de días y alineación del número
+------------------------------------------ */
 .cell-day {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    display: grid;
+    place-items: center;
     aspect-ratio: 1;
+    padding: 0.35em;
     border-radius: 6px;
     background-color: var(--cell-bg);
-    color: var(--azul1);
+    color: var(--number-color);
     font-weight: 600;
     font-size: 0.85em;
     transition: background-color 0.2s;
 }
+
 .cell-day.empty {
     background-color: transparent;
 }
+
+.cell-day:not(.empty) {
+    outline: var(--cell-outline-width) solid var(--cell-outline-color);
+    outline-offset: var(--cell-outline-offset);
+}
+
 .number-day {
     color: inherit;
 }
-.placeholder-text {
-    padding: var(--space-lg);
-    font-style: italic;
-    text-align: center;
-    opacity: 0.7;
+
+/* Posiciones del número (9 variantes) */
+#calendar-container.day-pos-top-left .cell-day:not(.empty) {
+    place-items: start start;
 }
 
-.calendario-section {
-    padding: var(--space-base) var(--space-md);
-    border-radius: var(--radius-2xl);
-    background: var(--bg-section-card);
-    box-shadow: var(--shadow-section-card);
-    color: var(--text-section-card);
-    transition: var(--transition-smooth);
+#calendar-container.day-pos-top-center .cell-day:not(.empty) {
+    place-items: start center;
+}
+
+#calendar-container.day-pos-top-right .cell-day:not(.empty) {
+    place-items: start end;
+}
+
+#calendar-container.day-pos-middle-left .cell-day:not(.empty) {
+    place-items: center start;
+}
+
+#calendar-container.day-pos-center .cell-day:not(.empty) {
+    place-items: center center;
+}
+
+#calendar-container.day-pos-middle-right .cell-day:not(.empty) {
+    place-items: center end;
+}
+
+#calendar-container.day-pos-bottom-left .cell-day:not(.empty) {
+    place-items: end start;
+}
+
+#calendar-container.day-pos-bottom-center .cell-day:not(.empty) {
+    place-items: end center;
+}
+
+#calendar-container.day-pos-bottom-right .cell-day:not(.empty) {
+    place-items: end end;
+}
+
+/* ------------------------------------------
+   5. Bordes y resaltado de días
+------------------------------------------ */
+.calendar-container.cell-outline-thin {
+    --cell-outline-width: 1.5px;
+    --cell-outline-offset: -1.5px;
+}
+
+.calendar-container.cell-outline-thick {
+    --cell-outline-width: 2.5px;
+    --cell-outline-offset: -2.5px;
+}
+
+#calendar-container.highlight-saturdays .cell-day.is-saturday:not(.empty) {
+    filter: var(--day-filter-soft);
+}
+
+#calendar-container.highlight-sundays .cell-day.is-sunday:not(.empty) {
+    filter: var(--day-filter-strong);
+}
+
+#calendar-container.highlight-holidays .cell-day.is-holiday:not(.empty) {
+    filter: var(--day-filter-strong);
+}
+
+/* ------------------------------------------
+   6. Responsividad
+------------------------------------------ */
+@media (max-width: 900px) {
+    #calendar-container.calendar-grid-1-hoja {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 560px) {
+    #calendar-container.calendar-grid-1-hoja {
+        grid-template-columns: 1fr;
+    }
+
+    .month-card {
+        padding: 0.75rem;
+        border-radius: 1rem;
+    }
 }

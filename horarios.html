@@ -54,56 +54,66 @@
         </div>
         <!-- HEADER: TÍTULO, NAVEGACIÓN Y OPCIONES -->
         <div id="header-container" class="header-container"></div>
+        <!-- PANEL LATERAL DE NAVEGACIÓN -->
+        <div id="aside-nav-container" class="aside-nav-container"></div>
         <!-- PANEL LATERAL DE NOVEDADES -->
         <div id="aside-news-container" class="aside-news-container"></div>
         <!-- PANEL LATERAL DE WIDGETS -->
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
+        <!-- CONTENEDOR PRINCIPAL -->
         <main id="main-content" class="main-content">
-            <!-- SECCIÓN: HORARIOS Y DESCARGA -->
-            <section id="horarios" class="section-card horarios-section" data-random-gradient>
+            <!-- 1. HERO: TÍTULO Y DESCRIPCIÓN -->
+            <section id="horarios-hero" class="section-card horarios-hero" data-random-gradient>
                 <h2>Generador y Personalizador de Horarios</h2>
-                <!-- Controles de personalización (Selectores, botones, etc.) -->
-                <div class="controls-panel" data-random-gradient>
-                    <!-- Fila superior: Curso y Botón -->
-                    <div class="controls-top-row" id="controls-top-row">
-                        <div class="control-group">
-                            <label for="select-year">Curso</label>
-                            <select class="select" id="select-year">
-                                <option value="1-A">1° A</option>
-                                <option value="1-B">1° B</option>
-                                <option value="2-A">2° A</option>
-                                <option value="2-B">2° B</option>
-                                <option value="3-A">3° A</option>
-                                <option value="3-B">3° B</option>
-                                <option value="4-A">4° A</option>
-                                <option value="4-B">4° B</option>
-                                <option value="5-A">5° A</option>
-                                <option value="5-B">5° B</option>
-                                <option value="6-A">6° A</option>
-                                <option value="6-B">6° B</option>
-                                <option value="7-A">7° A</option>
-                                <option value="7-B">7° B</option>
+                <p class="text paragraph">
+                    Elegí tu curso, ajustá los colores, tipografía o visibilidad de docentes y exportá tu grilla en PNG
+                    o PDF.
+                </p>
+            </section>
+
+            <!-- 2. CONTROLES Y PERSONALIZACIÓN -->
+            <section id="horarios-controles" class="controls-panel section-card" data-random-gradient>
+                <!-- Fila superior: Curso y Botón -->
+                <div class="controls-top-row" id="controls-top-row">
+                    <div class="control-group">
+                        <label for="select-year">Curso</label>
+                        <select class="select" id="select-year">
+                            <option value="1_A">1° A</option>
+                            <option value="1_B">1° B</option>
+                            <option value="2_A">2° A</option>
+                            <option value="2_B">2° B</option>
+                            <option value="3_A">3° A</option>
+                            <option value="3_B">3° B</option>
+                            <option value="4_A">4° A</option>
+                            <option value="4_B">4° B</option>
+                            <option value="5_A">5° A</option>
+                            <option value="5_B">5° B</option>
+                            <option value="6_A">6° A</option>
+                            <option value="6_B">6° B</option>
+                            <option value="7_A">7° A</option>
+                            <option value="7_B">7° B</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="button-download-schedule">Formato y descarga</label>
+                        <div class="two-inputs">
+                            <select class="select" id="select-format">
+                                <option value="image" selected>PNG</option>
+                                <option value="pdf">PDF</option>
                             </select>
-                        </div>
-                        <div class="control-group">
-                            <label for="button-download-schedule">Formato y descarga</label>
-                            <div class="two-inputs">
-                                <select class="select" id="select-format">
-                                    <option value="image" selected>PNG</option>
-                                    <option value="pdf">PDF</option>
-                                </select>
-                                <button type="button" id="button-download-schedule" class="button">Descargar</button>
-                            </div>
-                        </div>
-                        <div class="control-group">
-                            <label for="button-toggle-customize">Personalizar diseño</label>
-                            <button type="button" id="button-toggle-customize" class="button button-toggle-customize">
-                                Abrir opciones
-                            </button>
+                            <button type="button" id="button-download-schedule" class="button">Descargar</button>
                         </div>
                     </div>
-                    <div id="customize-panel" class="customize-panel">
+                    <div class="control-group">
+                        <label for="button-toggle-customize">Personalizar diseño</label>
+                        <button type="button" id="button-toggle-customize" class="button button-toggle-customize">
+                            Abrir opciones
+                        </button>
+                    </div>
+                </div>
+                <div id="customize-panel" class="customize-panel">
+                    <div class="mobile-two-inputs">
                         <div class="control-group">
                             <label for="select-font">Tipografía</label>
                             <select class="select" id="select-font">
@@ -116,507 +126,730 @@
                             </select>
                         </div>
                         <div class="control-group">
-                            <span>Colores</span>
-                            <div class="color-pickers-container">
-                                <!-- 1. Color Header -->
-                                <div class="color-picker-wrapper">
-                                    <span class="color-label">Rótulo</span>
-                                    <button
-                                        type="button"
-                                        class="color-trigger"
-                                        id="button-color-header"
-                                        style="background-color: #0088ff"
-                                        title="Cambiar color de Header"
-                                    ></button>
-                                    <div class="color-dropdown" id="dropdown-header">
-                                        <div class="color-grid">
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 1"
-                                                style="background-color: #0088ff"
-                                                data-color="#0088FF"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 2"
-                                                style="background-color: #3b82f6"
-                                                data-color="#3B82F6"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 3"
-                                                style="background-color: #60a5fa"
-                                                data-color="#60A5FA"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 4"
-                                                style="background-color: #93c5fd"
-                                                data-color="#93C5FD"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 5"
-                                                style="background-color: #34d399"
-                                                data-color="#34D399"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 6"
-                                                style="background-color: #f87171"
-                                                data-color="#F87171"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 7"
-                                                style="background-color: #fbbf24"
-                                                data-color="#FBBF24"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 8"
-                                                style="background-color: #a78bfa"
-                                                data-color="#A78BFA"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 9"
-                                                style="background-color: #334155"
-                                                data-color="#334155"
-                                            ></span>
-                                            <label
-                                                class="color-swatch custom-swatch"
-                                                aria-hidden="true"
-                                                title="Color personalizado"
-                                            >
-                                                ⚙️<input
-                                                    type="color"
-                                                    class="hidden-color-input"
-                                                    id="color-header"
-                                                    value="#0088FF"
-                                                />
-                                            </label>
-                                        </div>
+                            <label for="select-schedule-theme">Tema de grilla</label>
+                            <select class="select" id="select-schedule-theme">
+                                <option value="default" selected>Claro</option>
+                                <option value="dark">Oscuro</option>
+                                <option value="high-contrast">Alto contraste</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="control-group">
+                        <span>Colores</span>
+                        <div class="color-pickers-container">
+                            <!-- 1. Color Header -->
+                            <div class="color-picker-wrapper">
+                                <span class="color-label">Rótulo</span>
+                                <button
+                                    type="button"
+                                    class="color-trigger"
+                                    id="button-color-header"
+                                    style="background-color: #0088ff"
+                                    title="Cambiar color de Header"
+                                ></button>
+                                <div class="color-dropdown" id="dropdown-header">
+                                    <div class="color-grid">
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 1"
+                                            style="background-color: #0088ff"
+                                            data-color="#0088FF"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 2"
+                                            style="background-color: #3b82f6"
+                                            data-color="#3B82F6"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 3"
+                                            style="background-color: #60a5fa"
+                                            data-color="#60A5FA"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 4"
+                                            style="background-color: #93c5fd"
+                                            data-color="#93C5FD"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 5"
+                                            style="background-color: #34d399"
+                                            data-color="#34D399"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 6"
+                                            style="background-color: #f87171"
+                                            data-color="#F87171"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 7"
+                                            style="background-color: #fbbf24"
+                                            data-color="#FBBF24"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 8"
+                                            style="background-color: #a78bfa"
+                                            data-color="#A78BFA"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 9"
+                                            style="background-color: #334155"
+                                            data-color="#334155"
+                                        ></span>
+                                        <label
+                                            class="color-swatch custom-swatch"
+                                            aria-hidden="true"
+                                            title="Color personalizado"
+                                        >
+                                            ⚙️<input
+                                                type="color"
+                                                class="hidden-color-input"
+                                                id="color-header"
+                                                value="#0088FF"
+                                            />
+                                        </label>
                                     </div>
                                 </div>
-                                <!-- 2. Color Hora -->
-                                <div class="color-picker-wrapper">
-                                    <span class="color-label">Hora</span>
-                                    <button
-                                        type="button"
-                                        class="color-trigger"
-                                        id="button-color-time"
-                                        style="background-color: #e2e8f0"
-                                        title="Cambiar color de Hora"
-                                    ></button>
-                                    <div class="color-dropdown" id="dropdown-time">
-                                        <div class="color-grid">
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 1"
-                                                style="background-color: #f8fafc"
-                                                data-color="#f8fafc"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 2"
-                                                style="background-color: #e2e8f0"
-                                                data-color="#e2e8f0"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 3"
-                                                style="background-color: #cbd5e1"
-                                                data-color="#cbd5e1"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 4"
-                                                style="background-color: #bfdbfe"
-                                                data-color="#bfdbfe"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 5"
-                                                style="background-color: #bbf7d0"
-                                                data-color="#bbf7d0"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 6"
-                                                style="background-color: #fef08a"
-                                                data-color="#fef08a"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 7"
-                                                style="background-color: #fed7aa"
-                                                data-color="#fed7aa"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 8"
-                                                style="background-color: #fecdd3"
-                                                data-color="#fecdd3"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 9"
-                                                style="background-color: #e9d5ff"
-                                                data-color="#e9d5ff"
-                                            ></span>
-                                            <label
-                                                class="color-swatch custom-swatch"
-                                                aria-hidden="true"
-                                                title="Color personalizado"
-                                            >
-                                                ⚙️<input
-                                                    type="color"
-                                                    class="hidden-color-input"
-                                                    id="color-time"
-                                                    value="#e2e8f0"
-                                                />
-                                            </label>
-                                        </div>
+                            </div>
+                            <!-- 2. Color Hora -->
+                            <div class="color-picker-wrapper">
+                                <span class="color-label">Hora</span>
+                                <button
+                                    type="button"
+                                    class="color-trigger"
+                                    id="button-color-time"
+                                    style="background-color: #e2e8f0"
+                                    title="Cambiar color de Hora"
+                                ></button>
+                                <div class="color-dropdown" id="dropdown-time">
+                                    <div class="color-grid">
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 1"
+                                            style="background-color: #f8fafc"
+                                            data-color="#f8fafc"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 2"
+                                            style="background-color: #e2e8f0"
+                                            data-color="#e2e8f0"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 3"
+                                            style="background-color: #cbd5e1"
+                                            data-color="#cbd5e1"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 4"
+                                            style="background-color: #bfdbfe"
+                                            data-color="#bfdbfe"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 5"
+                                            style="background-color: #bbf7d0"
+                                            data-color="#bbf7d0"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 6"
+                                            style="background-color: #fef08a"
+                                            data-color="#fef08a"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 7"
+                                            style="background-color: #fed7aa"
+                                            data-color="#fed7aa"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 8"
+                                            style="background-color: #fecdd3"
+                                            data-color="#fecdd3"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 9"
+                                            style="background-color: #e9d5ff"
+                                            data-color="#e9d5ff"
+                                        ></span>
+                                        <label
+                                            class="color-swatch custom-swatch"
+                                            aria-hidden="true"
+                                            title="Color personalizado"
+                                        >
+                                            ⚙️<input
+                                                type="color"
+                                                class="hidden-color-input"
+                                                id="color-time"
+                                                value="#e2e8f0"
+                                            />
+                                        </label>
                                     </div>
                                 </div>
-                                <!-- 3. Color Recreo -->
-                                <div class="color-picker-wrapper">
-                                    <span class="color-label">Recreo</span>
-                                    <button
-                                        type="button"
-                                        class="color-trigger"
-                                        id="button-color-break"
-                                        style="background-color: #cbd5e1"
-                                        title="Cambiar color de Recreo"
-                                    ></button>
-                                    <div class="color-dropdown" id="dropdown-break">
-                                        <div class="color-grid">
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 1"
-                                                style="background-color: #e2e8f0"
-                                                data-color="#e2e8f0"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 2"
-                                                style="background-color: #cbd5e1"
-                                                data-color="#cbd5e1"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 3"
-                                                style="background-color: #e9d5ff"
-                                                data-color="#e9d5ff"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 4"
-                                                style="background-color: #fecdd3"
-                                                data-color="#fecdd3"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 5"
-                                                style="background-color: #fed7aa"
-                                                data-color="#fed7aa"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 6"
-                                                style="background-color: #fef08a"
-                                                data-color="#fef08a"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 7"
-                                                style="background-color: #bbf7d0"
-                                                data-color="#bbf7d0"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 8"
-                                                style="background-color: #bae6fd"
-                                                data-color="#bae6fd"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 9"
-                                                style="background-color: #94a3b8"
-                                                data-color="#94a3b8"
-                                            ></span>
-                                            <label
-                                                class="color-swatch custom-swatch"
-                                                aria-hidden="true"
-                                                title="Color personalizado"
-                                            >
-                                                ⚙️<input
-                                                    type="color"
-                                                    class="hidden-color-input"
-                                                    id="color-break"
-                                                    value="#cbd5e1"
-                                                />
-                                            </label>
-                                        </div>
+                            </div>
+                            <!-- 3. Color Recreo -->
+                            <div class="color-picker-wrapper">
+                                <span class="color-label">Recreo</span>
+                                <button
+                                    type="button"
+                                    class="color-trigger"
+                                    id="button-color-break"
+                                    style="background-color: #cbd5e1"
+                                    title="Cambiar color de Recreo"
+                                ></button>
+                                <div class="color-dropdown" id="dropdown-break">
+                                    <div class="color-grid">
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 1"
+                                            style="background-color: #e2e8f0"
+                                            data-color="#e2e8f0"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 2"
+                                            style="background-color: #cbd5e1"
+                                            data-color="#cbd5e1"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 3"
+                                            style="background-color: #e9d5ff"
+                                            data-color="#e9d5ff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 4"
+                                            style="background-color: #fecdd3"
+                                            data-color="#fecdd3"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 5"
+                                            style="background-color: #fed7aa"
+                                            data-color="#fed7aa"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 6"
+                                            style="background-color: #fef08a"
+                                            data-color="#fef08a"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 7"
+                                            style="background-color: #bbf7d0"
+                                            data-color="#bbf7d0"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 8"
+                                            style="background-color: #bae6fd"
+                                            data-color="#bae6fd"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 9"
+                                            style="background-color: #94a3b8"
+                                            data-color="#94a3b8"
+                                        ></span>
+                                        <label
+                                            class="color-swatch custom-swatch"
+                                            aria-hidden="true"
+                                            title="Color personalizado"
+                                        >
+                                            ⚙️<input
+                                                type="color"
+                                                class="hidden-color-input"
+                                                id="color-break"
+                                                value="#cbd5e1"
+                                            />
+                                        </label>
                                     </div>
                                 </div>
-                                <!-- 4. Color Materia -->
-                                <div class="color-picker-wrapper">
-                                    <span class="color-label">Materia</span>
-                                    <button
-                                        type="button"
-                                        class="color-trigger"
-                                        id="button-color-subjects"
-                                        style="background-color: #ffffff"
-                                        title="Cambiar color de Materia"
-                                    ></button>
-                                    <div class="color-dropdown" id="dropdown-subjects">
-                                        <div class="color-grid">
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 1"
-                                                style="background-color: #ffffff"
-                                                data-color="#ffffff"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 2"
-                                                style="background-color: #f8fafc"
-                                                data-color="#f8fafc"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 3"
-                                                style="background-color: #eff6ff"
-                                                data-color="#eff6ff"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 4"
-                                                style="background-color: #f0fdf4"
-                                                data-color="#f0fdf4"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 5"
-                                                style="background-color: #fefce8"
-                                                data-color="#fefce8"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 6"
-                                                style="background-color: #fff7ed"
-                                                data-color="#fff7ed"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 7"
-                                                style="background-color: #fff1f2"
-                                                data-color="#fff1f2"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 8"
-                                                style="background-color: #faf5ff"
-                                                data-color="#faf5ff"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 9"
-                                                style="background-color: #f1f5f9"
-                                                data-color="#f1f5f9"
-                                            ></span>
-                                            <label
-                                                class="color-swatch custom-swatch"
-                                                aria-hidden="true"
-                                                title="Color personalizado"
-                                            >
-                                                ⚙️<input
-                                                    type="color"
-                                                    class="hidden-color-input"
-                                                    id="color-subjects"
-                                                    value="#ffffff"
-                                                />
-                                            </label>
-                                        </div>
+                            </div>
+                            <!-- 4. Color Materia -->
+                            <div class="color-picker-wrapper">
+                                <span class="color-label">Materia</span>
+                                <button
+                                    type="button"
+                                    class="color-trigger"
+                                    id="button-color-subjects"
+                                    style="background-color: #ffffff"
+                                    title="Cambiar color de Materia"
+                                ></button>
+                                <div class="color-dropdown" id="dropdown-subjects">
+                                    <div class="color-grid">
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 1"
+                                            style="background-color: #ffffff"
+                                            data-color="#ffffff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 2"
+                                            style="background-color: #f8fafc"
+                                            data-color="#f8fafc"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 3"
+                                            style="background-color: #eff6ff"
+                                            data-color="#eff6ff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 4"
+                                            style="background-color: #f0fdf4"
+                                            data-color="#f0fdf4"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 5"
+                                            style="background-color: #fefce8"
+                                            data-color="#fefce8"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 6"
+                                            style="background-color: #fff7ed"
+                                            data-color="#fff7ed"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 7"
+                                            style="background-color: #fff1f2"
+                                            data-color="#fff1f2"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 8"
+                                            style="background-color: #faf5ff"
+                                            data-color="#faf5ff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 9"
+                                            style="background-color: #f1f5f9"
+                                            data-color="#f1f5f9"
+                                        ></span>
+                                        <label
+                                            class="color-swatch custom-swatch"
+                                            aria-hidden="true"
+                                            title="Color personalizado"
+                                        >
+                                            ⚙️<input
+                                                type="color"
+                                                class="hidden-color-input"
+                                                id="color-subjects"
+                                                value="#ffffff"
+                                            />
+                                        </label>
                                     </div>
                                 </div>
-                                <!-- 5. Color Fondo General -->
-                                <div class="color-picker-wrapper">
-                                    <span class="color-label">Fondo</span>
-                                    <button
-                                        type="button"
-                                        class="color-trigger"
-                                        id="button-color-grid"
-                                        style="background-color: #eee"
-                                        title="Cambiar color de Fondo"
-                                    ></button>
-                                    <div class="color-dropdown" id="dropdown-grid">
-                                        <div class="color-grid">
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 1"
-                                                style="background-color: #eee"
-                                                data-color="#f1f5f9"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 2"
-                                                style="background-color: #e2e8f0"
-                                                data-color="#e2e8f0"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 3"
-                                                style="background-color: #dbeafe"
-                                                data-color="#dbeafe"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 4"
-                                                style="background-color: #dcfce7"
-                                                data-color="#dcfce7"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 5"
-                                                style="background-color: #fef9c3"
-                                                data-color="#fef9c3"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 6"
-                                                style="background-color: #ffedd5"
-                                                data-color="#ffedd5"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 7"
-                                                style="background-color: #ffe4e6"
-                                                data-color="#ffe4e6"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 8"
-                                                style="background-color: #f3e8ff"
-                                                data-color="#f3e8ff"
-                                            ></span>
-                                            <span
-                                                class="color-swatch"
-                                                role="button"
-                                                tabindex="0"
-                                                aria-label="Color 9"
-                                                style="background-color: #0c316d"
-                                                data-color="#1e293b"
-                                            ></span>
-                                            <label
-                                                class="color-swatch custom-swatch"
-                                                aria-hidden="true"
-                                                title="Color personalizado"
-                                            >
-                                                ⚙️<input
-                                                    type="color"
-                                                    class="hidden-color-input"
-                                                    id="color-grid"
-                                                    value="#0c316d"
-                                                />
-                                            </label>
-                                        </div>
+                            </div>
+                            <!-- 5. Color Fondo General -->
+                            <div class="color-picker-wrapper">
+                                <span class="color-label">Fondo</span>
+                                <button
+                                    type="button"
+                                    class="color-trigger"
+                                    id="button-color-grid"
+                                    style="background-color: #eee"
+                                    title="Cambiar color de Fondo"
+                                ></button>
+                                <div class="color-dropdown" id="dropdown-grid">
+                                    <div class="color-grid">
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 1"
+                                            style="background-color: #eee"
+                                            data-color="#f1f5f9"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 2"
+                                            style="background-color: #e2e8f0"
+                                            data-color="#e2e8f0"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 3"
+                                            style="background-color: #dbeafe"
+                                            data-color="#dbeafe"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 4"
+                                            style="background-color: #dcfce7"
+                                            data-color="#dcfce7"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 5"
+                                            style="background-color: #fef9c3"
+                                            data-color="#fef9c3"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 6"
+                                            style="background-color: #ffedd5"
+                                            data-color="#ffedd5"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 7"
+                                            style="background-color: #ffe4e6"
+                                            data-color="#ffe4e6"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 8"
+                                            style="background-color: #f3e8ff"
+                                            data-color="#f3e8ff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Color 9"
+                                            style="background-color: #0c316d"
+                                            data-color="#1e293b"
+                                        ></span>
+                                        <label
+                                            class="color-swatch custom-swatch"
+                                            aria-hidden="true"
+                                            title="Color personalizado"
+                                        >
+                                            ⚙️<input
+                                                type="color"
+                                                class="hidden-color-input"
+                                                id="color-grid"
+                                                value="#0c316d"
+                                            />
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- 6. Color Texto Rótulo -->
+                            <div class="color-picker-wrapper">
+                                <span class="color-label">Título</span>
+                                <button
+                                    type="button"
+                                    class="color-trigger"
+                                    id="button-color-header-text"
+                                    style="background-color: #ffffff"
+                                    title="Cambiar color de texto de rótulo y días"
+                                ></button>
+                                <div class="color-dropdown" id="dropdown-header-text">
+                                    <div class="color-grid">
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Blanco"
+                                            style="background-color: #ffffff"
+                                            data-color="#ffffff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Celeste claro"
+                                            style="background-color: #a8e4fa"
+                                            data-color="#a8e4fa"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Amarillo"
+                                            style="background-color: #ffff00"
+                                            data-color="#ffff00"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Cian"
+                                            style="background-color: #00ffff"
+                                            data-color="#00ffff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Azul oscuro"
+                                            style="background-color: #000423"
+                                            data-color="#000423"
+                                        ></span>
+                                        <label
+                                            class="color-swatch custom-swatch"
+                                            aria-hidden="true"
+                                            title="Color personalizado"
+                                        >
+                                            ⚙️<input
+                                                type="color"
+                                                class="hidden-color-input"
+                                                id="color-header-text"
+                                                value="#ffffff"
+                                            />
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 7. Color Texto Celdas -->
+                            <div class="color-picker-wrapper">
+                                <span class="color-label">Texto</span>
+                                <button
+                                    type="button"
+                                    class="color-trigger"
+                                    id="button-color-cell-text"
+                                    style="background-color: #000423"
+                                    title="Cambiar color de texto de materias, horas y recreos"
+                                ></button>
+                                <div class="color-dropdown" id="dropdown-cell-text">
+                                    <div class="color-grid">
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Azul oscuro"
+                                            style="background-color: #000423"
+                                            data-color="#000423"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Gris oscuro"
+                                            style="background-color: #444444"
+                                            data-color="#444444"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Blanco"
+                                            style="background-color: #ffffff"
+                                            data-color="#ffffff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Celeste claro"
+                                            style="background-color: #a8e4fa"
+                                            data-color="#a8e4fa"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Amarillo"
+                                            style="background-color: #ffff00"
+                                            data-color="#ffff00"
+                                        ></span>
+                                        <label
+                                            class="color-swatch custom-swatch"
+                                            aria-hidden="true"
+                                            title="Color personalizado"
+                                        >
+                                            ⚙️<input
+                                                type="color"
+                                                class="hidden-color-input"
+                                                id="color-cell-text"
+                                                value="#000423"
+                                            />
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- 8. Color Borde Interno -->
+                            <div class="color-picker-wrapper">
+                                <span class="color-label">Borde</span>
+                                <button
+                                    type="button"
+                                    class="color-trigger"
+                                    id="button-color-cell-outline"
+                                    style="background-color: #000745"
+                                    title="Cambiar color de borde interno"
+                                ></button>
+                                <div class="color-dropdown" id="dropdown-cell-outline">
+                                    <div class="color-grid">
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Azul marino"
+                                            style="background-color: #000745"
+                                            data-color="#000745"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Azul"
+                                            style="background-color: #0088ff"
+                                            data-color="#0088ff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Cian"
+                                            style="background-color: #00ffff"
+                                            data-color="#00ffff"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Amarillo"
+                                            style="background-color: #ffff00"
+                                            data-color="#ffff00"
+                                        ></span>
+                                        <span
+                                            class="color-swatch"
+                                            role="button"
+                                            tabindex="0"
+                                            aria-label="Blanco"
+                                            style="background-color: #ffffff"
+                                            data-color="#ffffff"
+                                        ></span>
+                                        <label
+                                            class="color-swatch custom-swatch"
+                                            aria-hidden="true"
+                                            title="Color personalizado"
+                                        >
+                                            ⚙️<input
+                                                type="color"
+                                                class="hidden-color-input"
+                                                id="color-cell-outline"
+                                                value="#000745"
+                                            />
+                                        </label>
                                     </div>
                                 </div>
                             </div>
                         </div>
+                    </div>
+
+                    <div class="mobile-two-inputs">
                         <div class="control-group">
-                            <span class="font-size-label">Tamaño de Texto</span>
+                            <label for="select-cell-outline-width">Borde de celdas</label>
+                            <select class="select" id="select-cell-outline-width">
+                                <option value="none" selected>Ninguno</option>
+                                <option value="thin">Fino</option>
+                                <option value="thick">Ancho</option>
+                            </select>
+                        </div>
+
+                        <div class="control-group">
+                            <span class="font-size-label">Tamaño de texto</span>
                             <div class="font-size-control">
                                 <div class="font-size-buttons">
                                     <button
@@ -650,35 +883,28 @@
                                 </div>
                             </div>
                         </div>
+                    </div>
+                    <div class="mobile-two-inputs">
                         <div class="control-group">
                             <label for="toggle-teachers">Ocultar profesores</label>
                             <input type="checkbox" class="toggle-teachers" id="toggle-teachers" />
                         </div>
-                        <div class="control-group">
-                            <label for="select-cell-outline-width">Borde de celdas</label>
-                            <div class="two-inputs">
-                                <select class="select" id="select-cell-outline-width">
-                                    <option value="none" selected>Ninguno</option>
-                                    <option value="thin">Fino</option>
-                                    <option value="thick">Ancho</option>
-                                </select>
-                                <input type="color" id="color-cell-outline" class="input-color" value="#000745" />
-                            </div>
-                        </div>
+
                         <div class="control-group">
                             <label for="button-reset-styles">Restablecer estilos</label>
                             <button type="button" id="button-reset-styles" class="button">Restablecer ⟲</button>
                         </div>
                     </div>
                 </div>
-                <!-- CONTENEDOR DINÁMICO: Aquí es donde JavaScript dibujará el CSS Grid -->
-                <div id="schedule-container" class="schedule-container">
-                    <p class="placeholder-text">Seleccioná un curso arriba para ver su horario.</p>
-                </div>
+            </section>
+
+            <!-- 3. RESULTADO / GRILLA DE HORARIOS -->
+            <!-- CONTENEDOR DINÁMICO: Aquí es donde JavaScript dibujará el CSS Grid -->
+            <section id="schedule-container" class="schedule-container">
+                <p class="placeholder-text">Seleccioná un curso arriba para ver su horario.</p>
             </section>
         </main>
-        <!-- MENÚ DE NAVEGACIÓN FLOTANTE -->
-        <div id="flotaing-nav-container" class="flotaing-nav-container"></div>
+
         <!-- PIE DE PÁGINA -->
         <div id="footer-container" class="footer-container"></div>
         <!-- VENTANA MODAL DE ACEPTAR TÉRMINOS -->

@@ -48,8 +48,10 @@
     cursor: var(--pointer);
     transition: var(--transition-button);
 }
-.select:hover {
-    background-color: var(--bg-input-hover);
+.select:focus {
+    border-color: var(--border-input-focus);
+    outline: none;
+    box-shadow: var(--shadow-input-focus);
 }
 /* .select,
 .select::picker(select) {
@@ -114,6 +116,10 @@ input[type="file"]::file-selector-button {
     font-size: var(--fs-sm);
     cursor: var(--pointer);
     transition: var(--transition-button);
+    /*min-width: 0;
+    width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;*/
 }
 input[type="file"]::file-selector-button:hover {
     transform: scale(0.98) translateY(1px);
@@ -132,15 +138,19 @@ input[type="file"]::file-selector-button:active {
     align-items: center;
     width: 100%;
     margin: 0 auto;
-    padding: var(--space-sm);
+    padding: var(--space-xs);
     border: 2px solid var(--border-button);
     border-radius: var(--radius-md);
     background: var(--bg-button);
     text-align: center;
 }
-.sound-volume-control label {
-    margin-bottom: var(--space-xs);
+.sound-volume-label {
+    display: block;
+    margin-top: 0;
+    margin-bottom: 0;
     font-weight: bold;
+    text-align: center;
+    text-transform: none;
 }
 .sound-volume-slider {
     -webkit-appearance: none;
@@ -160,7 +170,7 @@ input[type="file"]::file-selector-button:active {
     align-items: center;
     width: 13rem;
     margin: 0 auto;
-    padding: var(--space-sm);
+    padding: var(--space-xs);
     border: 2px solid var(--border-button);
     border-radius: var(--radius-md);
     background: var(--bg-button);
@@ -171,6 +181,7 @@ input[type="file"]::file-selector-button:active {
     margin-top: 0;
     margin-bottom: 0;
     font-weight: bold;
+    text-align: center;
     text-transform: none;
 }
 .font-size-buttons {
