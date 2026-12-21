@@ -5,7 +5,7 @@
 /* ==========================================
     TOAST AUTOMÁTICO DE NUEVA VERSIÓN
 ========================================== */
-import { getVersion } from "/js/ui/version.js";
+import { getVersion } from "/js/general/version.js";
 
 const SESSION_VERSION_KEY = "tabInitialVersion";
 const CHECK_INTERVAL_MS = 5 * 60 * 1000; // cada 5 minutos

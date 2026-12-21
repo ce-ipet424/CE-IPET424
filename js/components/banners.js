@@ -1,7 +1,7 @@
 /* ==========================================
     BANNERS
 ========================================== */
-import { playSound } from "/js/utils/sound.js";
+import { playSound } from "/js/general/sound.js";
 
 export function initBanners() {
     // JS: Añade la clase .scrolled al pasar los 20px de scroll

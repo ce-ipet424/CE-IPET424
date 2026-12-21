@@ -47,6 +47,9 @@ h6 {
     AJUSTES DE TEXTO — PC (>= 1024px)
 ========================================== */
 @media (min-width: 1024px) {
+    h1 {
+        font-size: var(--fs-xl);
+    }
     .text {
         line-height: var(--lh-normal);
     }

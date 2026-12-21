@@ -267,64 +267,64 @@
 }
 
 /* Mismos íconos que en el header */
-.nav-aside-submenu .header-nav-link[href="index.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/index.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-inicio.svg");
 }
-.nav-aside-submenu .header-nav-link[href="noticias.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/noticias.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-noticias.svg");
 }
-.nav-aside-submenu .header-nav-link[href="escuela.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/escuela.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-escuela.svg");
 }
-.nav-aside-submenu .header-nav-link[href="tramites.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/tramites.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-tramites.svg");
 }
-.nav-aside-submenu .header-nav-link[href="examenes-coloquios.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/examenes-coloquios.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-examenes-coloquios.svg");
 }
-.nav-aside-submenu .header-nav-link[href="horarios.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/horarios.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-horarios.svg");
 }
-.nav-aside-submenu .header-nav-link[href="nosotros.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/nosotros.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-nosotros.svg");
 }
-.nav-aside-submenu .header-nav-link[href="proyectos.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/proyectos.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-proyectos.svg");
 }
-.nav-aside-submenu .header-nav-link[href="contacto.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/contacto.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-contacto.svg");
 }
-.nav-aside-submenu .header-nav-link[href="recursos.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/recursos.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-recursos.svg");
 }
-.nav-aside-submenu .header-nav-link[href="herramientas.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/herramientas.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-herramientas.svg");
 }
-.nav-aside-submenu .header-nav-link[href="feriados-y-efemerides.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/feriados-y-efemerides.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-feriados-y-efemerides.svg");
 }
-.nav-aside-submenu .header-nav-link[href="simbolos-patrios.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/simbolos-patrios.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-simbolos-nacionales.svg");
 }
-.nav-aside-submenu .header-nav-link[href="calendario.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/calendario.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-calendario.svg");
 }
-.nav-aside-submenu .header-nav-link[href="generador-qr.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/generador-qr.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-generador-qr.svg");
 }
-.nav-aside-submenu .header-nav-link[href="editor-texto.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/editor-texto.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-editor-texto.svg");
 }
-.nav-aside-submenu .header-nav-link[href="transcriptores.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/transcriptores.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-transcriptores.svg");
 }
-.nav-aside-submenu .header-nav-link[href="proyecto-web.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/proyecto-web.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-proyecto-web.svg");
 }
-.nav-aside-submenu .header-nav-link[href="creditos.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/creditos.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-creditos.svg");
 }
-.nav-aside-submenu .header-nav-link[href="aviso-legal.html"]::before {
+.nav-aside-submenu .header-nav-link[href="/aviso-legal.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-aviso-legal.svg");
 }
 

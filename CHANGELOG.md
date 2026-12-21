@@ -126,6 +126,18 @@ OTROS
 - El acordeón ya no tiene borde ni sombra
 - Los botones ahora tienen Capitalización en celular
 
+## v0.60.2-alpha (21/12/26)
+
+- Se reorganizó `main.js` para agrupar mejor las importaciones y cambiar la prioridad de arranque de funciones
+- La carpeta `js/ui` se renombró a `js/components`, y `js/utils` a `js/general`. Se actualizaron las rutas
+- `version.js` y `theme.js` fueron movidos a `general.js`
+- Se eliminó `scrollspy.js` y su importación. La función fue movida a `main.js`
+- Se movieron `initNavAside` y `updateLayout` fuera de `DOMContentLoaded`
+- Ahora todos los archivos html tienen rutas absolutas desde la raíz (comenzando con /) para las importaciones de js, css, librerías, los enlaces a otras páginas y archivos
+- Se aplicó el mismo cambio a enlaces de páginas dentro de componentes, y enlaces de iconos en `header.css` y `aside-nav.css`
+- El título en header volvió a su tamaño anterior en PC
+- Se actualizó `ARCHITECTURE.md`
+
 ---
 
 ## v0.59.0-alpha - Versión Principal (15/12/26)

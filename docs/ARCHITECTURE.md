@@ -50,9 +50,9 @@ CE-IPET424/
 │   ├── models/                                 # Reservado para modelos 3D (vacío)
 │   └── videos/                                 # Reservado para videos (vacío)
 ├── components/                             # Fragmentos HTML que se insertan en todas las páginas
+│   ├── _aside-nav.html                         # Barra flotante de navegación (mobile)
 │   ├── _aside-news.html                        # Panel de configuración: temas, accesibilidad y opciones
 │   ├── _aside-widgets.html                     # Panel de widgets: feriados, efemérides, frase, clima y vistas
-│   └── _floating-nav.html                      # Barra flotante de navegación (mobile)
 │   ├── _footer.html                            # Pie de página
 │   ├── _header.html                            # Encabezado, navegación y botones de herramientas
 │   ├── _modal-in-dev.html                      # Aviso de sitio en fase alpha
@@ -132,6 +132,16 @@ CE-IPET424/
 │       ├── auth.js                                 # Redirige a GitHub para autorizar el acceso
 │       └── callback.js                             # Recibe el código de GitHub y devuelve el token al CMS
 ├── js/                                     # Lógica del sitio (módulos ES)
+│   ├── components/                                     # Interfaz: componentes, widgets y temas
+│   │   ├── banners.js                              # Banners de aviso
+│   │   ├── buttons.js                              # Botones, paneles laterales y clima
+│   │   ├── components.js                           # Carga de los fragmentos HTML de header, footer y paneles
+│   │   ├── header.js                               # Menús del encabezado y buscador
+│   │   ├── modals.js                               # Modales: aviso, términos y novedades
+│   │   ├── pdf-reader.js                           # Visor de PDF en ventana modal
+│   │   ├── quick-nav.js                            # Navegación rápida entre subpáginas
+│   │   ├── toasts.js                               # Notificaciones flotantes
+│   │   └── widgets.js                              # Widgets: feriados, efemérides, frase, datos y vistas
 │   ├── extras/                                 # Easter eggs
 │   │   ├── extras.js                               # Inicializa los easter eggs
 │   │   ├── flip.js                                 # Giro de pantalla
@@ -141,6 +151,16 @@ CE-IPET424/
 │   │   ├── paint.js                                # Modo paint
 │   │   ├── party.js                                # Modo fiesta
 │   │   └── terminal.js                             # Terminal de consola
+│   ├── general/                                  # Utilidades transversales
+│   │   ├── accessibility.js                        # Fuente para dislexia y reducción de animaciones
+│   │   ├── animations.js                           # Animaciones al hacer scroll
+│   │   ├── changelog.js                            # Convierte el CHANGELOG en HTML para el modal
+│   │   ├── font-size.js                            # Ajuste del tamaño de texto
+│   │   ├── gradients.js                            # Gradientes aleatorios en tarjetas
+│   │   ├── shortcuts.js                            # Atajos de teclado Alt + letra
+│   │   ├── sound.js                                # Efectos de sonido y su interruptor
+│   │   ├── theme.js                                # Cambio de temas, temporadas y modos
+│   │   └── version.js                              # Muestra la versión leída de version.json
 │   ├── modules/                                # Lógica de subpáginas específicas
 │   │   ├── calendar.js                             # Calendario descargable
 │   │   ├── home.js                                 # Interactividad del index
@@ -149,27 +169,6 @@ CE-IPET424/
 │   │   ├── schedules.js                            # Horarios: filtros, colores y descarga
 │   │   ├── transcribers.js                         # Transcriptores morse y Braille
 │   │   └── text-tools.js                           # Editor y herramientas de texto
-│   ├── ui/                                     # Interfaz: componentes, widgets y temas
-│   │   ├── banners.js                              # Banners de aviso
-│   │   ├── buttons.js                              # Botones, paneles laterales y clima
-│   │   ├── components.js                           # Carga de los fragmentos HTML de header, footer y paneles
-│   │   ├── header.js                               # Menús del encabezado y buscador
-│   │   ├── modals.js                               # Modales: aviso, términos y novedades
-│   │   ├── pdf-reader.js                           # Visor de PDF en ventana modal
-│   │   ├── quick-nav.js                            # Navegación rápida entre subpáginas
-│   │   ├── theme.js                                # Cambio de temas, temporadas y modos
-│   │   ├── toasts.js                               # Notificaciones flotantes
-│   │   ├── version.js                              # Muestra la versión leída de version.json
-│   │   └── widgets.js                              # Widgets: feriados, efemérides, frase, datos y vistas
-│   ├── utils/                                  # Utilidades transversales
-│   │   ├── accessibility.js                        # Fuente para dislexia y reducción de animaciones
-│   │   ├── animations.js                           # Animaciones al hacer scroll
-│   │   ├── changelog.js                            # Convierte el CHANGELOG en HTML para el modal
-│   │   ├── font-size.js                            # Ajuste del tamaño de texto
-│   │   ├── gradients.js                            # Gradientes aleatorios en tarjetas
-│   │   ├── scrollspy.js                            # Sincronización del nav con el scroll
-│   │   ├── shortcuts.js                            # Atajos de teclado Alt + letra
-│   │   └── sound.js                                # Efectos de sonido y su interruptor
 │   └── main.js                                 # Punto de entrada: inicializa todos los módulos
 ├── .gitignore                              # Archivos que Git no sigue
 ├── .nojekyll                               # Evita que GitHub Pages ignore carpetas con guion bajo
@@ -207,14 +206,14 @@ CE-IPET424/
 
 ## Cómo se conectan las piezas
 
-Cada página carga `css/styles.css` y `js/main.js`, este último como módulo. `main.js` arranca primero los componentes y después el resto de los módulos de `js/ui/`, `js/utils/` y `js/extras/`.
+Cada página carga `css/styles.css` y `js/main.js`, este último como módulo. `main.js` arranca primero los componentes y después el resto de los módulos de `js/components/`, `js/general/` y `js/extras/`.
 
-Header, footer y paneles laterales no están escritos en cada página. Están en `components/` y `js/ui/components.js` los descarga con `fetch` y los inserta antes de iniciar los demás módulos.
+Header, footer y paneles laterales no están escritos en cada página. Están en `components/` y `js/components/components.js` los descarga con `fetch` y los inserta antes de iniciar los demás módulos.
 
 El contenido que cambia con frecuencia (frases, efemérides, feriados, integrantes) vive en `data/*.json`. Los widgets y el buscador leen esos archivos con `fetch`, y el panel de administración los edita desde el navegador.
 
 Las subpáginas con lógica propia (horarios, calendario, integrantes) importan sus módulos desde `js/modules/` y sus estilos desde `css/modules/`. Así no se cargan en todo el sitio.
 
-El clima se consulta a Open-Meteo desde `js/ui/buttons.js`, con coordenadas fijas de Villa Dolores.
+El clima se consulta a Open-Meteo desde `js/components/widgets.js`, con coordenadas fijas de Villa Dolores.
 
 El panel de administración usa `admin/` para cargar Decap CMS. El inicio de sesión con GitHub pasa por `functions/api/`, que son funciones de Cloudflare Pages. Por eso el panel no funciona abriendo los archivos directamente ni con un servidor local simple.

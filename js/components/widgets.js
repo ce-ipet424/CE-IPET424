@@ -332,3 +332,13 @@ export async function getVillaDoloresWeather() {
         return "☁️";
     }
 }
+
+export function initWidgets() {
+    initHolidaysWidget();
+    initDaysWidget();
+    initDailyQuoteWidget();
+    initFactsWidget();
+    initWeatherDateTimeWidget();
+    initViewsWidget();
+    getVillaDoloresWeather();
+}
