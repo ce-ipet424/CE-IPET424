@@ -117,6 +117,15 @@ OTROS
 - Se actualizó `README.md`, `sitemap.xml`, `ARCHITECTURE.md`, `search-index.json` y `humans.txt`
 - Se eliminó el campo `buttonText` de `themes.js` debido a que no se usaba
 
+## v0.60.1-alpha (21/12/26)
+
+- El título en header ahora es CE IPET 424 (sin puntos) y es un poco más pequeño
+- El modal de navegación ahora es más ancho, menos alto, sin separación a la derecha y con border-radius únicament ene las esquinas de la izquierda
+- Los modales y el acordeón ahora son más anchos y altos en celular
+- El modal de navegación y el acordeón ahora usa el mismo fondo oscuro que los modales
+- El acordeón ya no tiene borde ni sombra
+- Los botones ahora tienen Capitalización en celular
+
 ---
 
 ## v0.59.0-alpha - Versión Principal (15/12/26)

@@ -102,7 +102,6 @@
     width: 100%;
     margin: 0;
     overflow: hidden;
-    font-size: var(--fs-xl);
     letter-spacing: -0.03em;
     text-align: center;
     text-overflow: ellipsis;
@@ -643,15 +642,16 @@
 .mobile-settings-backdrop {
     position: absolute;
     inset: 0;
-    backdrop-filter: blur(2px);
-    background: rgba(0, 0, 0, 0.72);
+    background-color: var(--blur-modal-color);
 }
 .mobile-settings-stack {
     display: flex;
     z-index: 430;
     position: relative;
     flex-direction: column;
-    width: 95%;
+    width: 100%;
+    max-width: 95%;
+    height: 100%;
     min-height: 0;
     max-height: 90%;
     padding-top: var(--space-xl);
@@ -665,16 +665,14 @@
 .mobile-settings-close {
     top: 0;
     right: 0;
-    color: var(--blanco, #fff);
+    color: var(--blanco);
 }
 .mobile-accordion-card {
     flex-shrink: 0;
     min-width: 0;
     overflow: hidden;
-    border: 1px solid var(--border-widget);
     border-radius: var(--radius-lg);
     background: var(--bg-base);
-    box-shadow: var(--shadow-modal);
     transition: transform var(--transition-fast);
 }
 .mobile-accordion-trigger {
@@ -718,8 +716,7 @@
     background-color: var(--bg-widget);
 }
 .mobile-accordion-card.open .mobile-accordion-icon {
-    transform: scale(1.16) translateY(-1px) rotate(8deg);
-    background-color: var(--bg-header-icon-hover);
+    transform: scale(1.2) translateY(-1px) rotate(8deg);
 }
 .mobile-accordion-body {
     display: grid;
