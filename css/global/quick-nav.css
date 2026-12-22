@@ -19,7 +19,9 @@
 }
 .quick-nav-card {
     width: 100%;
-    max-width: 85% !important;
+    max-width: 95% !important;
+    height: 100%;
+    max-height: 80%;
 }
 .quick-nav-hint {
     margin: 0 0 var(--space-xs) 0;

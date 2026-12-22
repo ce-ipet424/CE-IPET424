@@ -49,7 +49,7 @@ a.button:focus {
     min-width: 2.4rem !important;
     margin: 0 !important;
     padding: var(--space-xs) !important;
-    font-size: 90% !important;
+    font-size: 80% !important;
 }
 .button-small:disabled {
     transform: none !important;
@@ -64,8 +64,8 @@ a.button:focus {
     position: fixed;
     right: var(--space-md);
     bottom: var(--space-md);
-    width: 50px;
-    height: 50px;
+    width: 3rem;
+    height: 3rem;
     border: none;
     background-color: var(--bg-scroll-button);
     color: var(--arrow-button-scroll);

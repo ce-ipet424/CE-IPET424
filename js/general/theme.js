@@ -178,7 +178,7 @@ export function initTheme() {
         }
         const pdfButtonRest = document.getElementById("pdf-reader-button-rest");
         if (pdfButtonRest) {
-            pdfButtonRest.textContent = enabled ? "Modo descanso: sí" : "Modo descanso: no";
+            pdfButtonRest.textContent = enabled ? "Descanso: sí" : "Descanso: no";
         }
     }
     function setGrayscaleMode(enabled) {
@@ -212,7 +212,7 @@ export function initTheme() {
         const pdfButtonRest = document.getElementById("pdf-reader-button-rest");
         if (pdfButtonRest) {
             const isRestActive = document.documentElement.classList.contains("rest-mode");
-            pdfButtonRest.textContent = isRestActive ? "Modo descanso: sí" : "Modo descanso: no";
+            pdfButtonRest.textContent = isRestActive ? "Descanso: sí" : "Descanso: no";
         }
     }
     function getCurrentTheme() {

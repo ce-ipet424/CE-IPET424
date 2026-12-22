@@ -442,9 +442,6 @@
     width: 100%;
     transition: border-color 0.2s ease;
 }
-.modal-search-input:focus {
-    border-color: var(--link);
-}
 .modal-search-results {
     display: flex;
     flex-direction: column;
@@ -716,7 +713,7 @@
     background-color: var(--bg-widget);
 }
 .mobile-accordion-card.open .mobile-accordion-icon {
-    transform: scale(1.2) translateY(-1px) rotate(8deg);
+    transform: scale(1.35) translateY(-1px) rotate(10deg);
 }
 .mobile-accordion-body {
     display: grid;

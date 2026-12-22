@@ -7,24 +7,31 @@ h3,
 h4,
 h5,
 h6 {
-    line-height: var(--lh-normal);
     font-family: var(--font-titles);
     text-align: center;
     text-wrap: balance;
 }
 h1 {
+
     font-size: var(--fs-big);
+    line-height: var(--lh-normal);
 }
 h2 {
+
     font-size: var(--fs-lg);
+    line-height: var(--lh-normal);
 }
 h3 {
+
     font-size: var(--fs-md);
+    line-height: var(--lh-tight);
 }
 h4,
 h5,
 h6 {
+
     font-size: var(--fs-base);
+    line-height: var(--lh-tight);
 }
 .text {
     font-size: var(--fs-base);
