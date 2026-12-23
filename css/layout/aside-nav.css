@@ -86,7 +86,7 @@
 
 .nav-aside-title {
     font-weight: bold;
-    font-size: var(--fs-lg);
+    font-size: var(--fs-md);
 }
 
 .nav-aside-close {
@@ -97,14 +97,11 @@
 .nav-aside-section {
     display: flex;
     flex-direction: column;
-    margin-top: var(--space-base);
-    margin-bottom: var(--space-base);
     gap: var(--space-sm);
 }
 
 .nav-aside-section-title {
     margin: 0;
-    margin-bottom: var(--space-xs);
     font-weight: bold;
     font-size: var(--fs-md);
     text-align: left;
@@ -175,7 +172,7 @@
     box-shadow: none;
     color: var(--link);
     font-weight: bold;
-    font-size: var(--fs-base);
+    font-size: var(--fs-sm);
     text-align: left;
     cursor: var(--pointer);
     transition: var(--transition-button);

@@ -138,6 +138,22 @@ OTROS
 - El título en header volvió a su tamaño anterior en PC
 - Se actualizó `ARCHITECTURE.md`
 
+## v0.60.3-alpha (22/12/26)
+
+- Los títulos y secciones del Aside Nav tienen menos margen y separación
+- Los botones de navegación entre páginas del Aside Nav tienen texto más pequeño
+- Se reorganizaron los estilos del lector de pdf para celular, ajustando el header, título y botones
+- El modal ahora mide 95% de ancho y alto en celular
+- El botón de descanso del lector de pdf ahora dice Descanso: Sí/No
+- Ahora únicamente el h1 y h2 tienen `lh-normal)`, los demás `lh-tight`
+- Los label del input de volumen y controlador de texto ahora son más pequeños
+- `button-small` ahora tiene fuente de texto al 80%
+- El botón de scroll ahora es más pequeño
+- El input de búsqueda ya no tiene el outline oscuro
+- El texto del copyright ahora tiene opacidad 0.9
+- Se eliminó el archivo `.nojekyll`
+- Se actualizó `humans.txt`
+
 ---
 
 ## v0.59.0-alpha - Versión Principal (15/12/26)
