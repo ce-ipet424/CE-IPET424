@@ -18,6 +18,7 @@ import { initComponents } from "/js/components/components.js";
 import { initHeader } from "/js/components/header.js";
 import { initModals } from "/js/components/modals.js";
 import { initPdfReader } from "/js/components/pdf-reader.js";
+import { initMediaViewer } from "/js/components/media-viewer.js";
 import { initQuickNav } from "/js/components/quick-nav.js";
 import { initUpdateToast } from "/js/components/toasts.js";
 import { initWidgets } from "/js/components/widgets.js";
@@ -249,6 +250,7 @@ document.addEventListener("DOMContentLoaded", async () => {
     initWidgets();
     initModals();
     initPdfReader();
+    initMediaViewer();
     initScrollAnimations();
     updateLayout();
 

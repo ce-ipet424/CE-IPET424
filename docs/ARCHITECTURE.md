@@ -45,6 +45,9 @@ CE-IPET424/
 │   │   │   └── ig/                                     # Logos para Instagram
 │   │   ├── mascot/                                 # Ilustraciones de la mascota en distintas variantes
 │   │   ├── resources/                              # Mapas, bandera, escudo y otros recursos gráficos
+│   │   │   ├── emblem/                                 # Símbolos y escudos
+│   │   │   ├── flags/                                  # Banderas
+│   │   │   └── maps/                                   # Mapas
 │   │   └── plano.jpg                               # Plano de las instalaciones
 │   ├── libs/                                   # Librerías de terceros incluidas en el repo (html2canvas, jsPDF)
 │   ├── models/                                 # Reservado para modelos 3D (vacío)
@@ -132,11 +135,12 @@ CE-IPET424/
 │       ├── auth.js                                 # Redirige a GitHub para autorizar el acceso
 │       └── callback.js                             # Recibe el código de GitHub y devuelve el token al CMS
 ├── js/                                     # Lógica del sitio (módulos ES)
-│   ├── components/                                     # Interfaz: componentes, widgets y temas
+│   ├── components/                             # Interfaz: componentes, widgets y elementos
 │   │   ├── banners.js                              # Banners de aviso
 │   │   ├── buttons.js                              # Botones, paneles laterales y clima
 │   │   ├── components.js                           # Carga de los fragmentos HTML de header, footer y paneles
 │   │   ├── header.js                               # Menús del encabezado y buscador
+│   │   ├── media-viewer.css                        # Visor de archivos multimedia en modal
 │   │   ├── modals.js                               # Modales: aviso, términos y novedades
 │   │   ├── pdf-reader.js                           # Visor de PDF en ventana modal
 │   │   ├── quick-nav.js                            # Navegación rápida entre subpáginas
@@ -151,7 +155,7 @@ CE-IPET424/
 │   │   ├── paint.js                                # Modo paint
 │   │   ├── party.js                                # Modo fiesta
 │   │   └── terminal.js                             # Terminal de consola
-│   ├── general/                                  # Utilidades transversales
+│   ├── general/                                # Utilidades transversales y generales
 │   │   ├── accessibility.js                        # Fuente para dislexia y reducción de animaciones
 │   │   ├── animations.js                           # Animaciones al hacer scroll
 │   │   ├── changelog.js                            # Convierte el CHANGELOG en HTML para el modal

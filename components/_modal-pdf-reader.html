@@ -1,5 +1,5 @@
-<div id="pdf-reader-overlay" class="pdf-reader-overlay hidden">
-    <div class="pdf-reader-card">
+<div id="pdf-reader-overlay" class="pdf-reader-overlay hidden" aria-hidden="true">
+    <div class="pdf-reader-card" role="dialog" aria-modal="true" aria-labelledby="pdf-reader-title">
         <div class="pdf-reader-header">
             <span id="pdf-reader-title" class="pdf-reader-title">Leyendo documento</span>
             <div id="pdf-reader-options">
@@ -19,6 +19,14 @@
                     aria-label="Copiar enlace del PDF"
                 >
                     Copiar enlace
+                </button>
+                <button
+                    type="button"
+                    id="pdf-reader-button-share"
+                    class="button button-pdf-reader button-small"
+                    aria-label="Compartir PDF"
+                >
+                    ↗ Compartir
                 </button>
                 <button
                     type="button"
