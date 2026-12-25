@@ -1,22 +1,74 @@
 {
-    "name": "Centro de Estudiantes IPET 424",
+    "id": "/",
+    "name": "Centro de Estudiantes IPET N° 424",
     "short_name": "CE IPET 424",
+    "description": "Sitio web oficial del Centro de Estudiantes del IPET N° 424 de Villa Dolores: trámites, horarios, calendario y herramientas.",
+    "lang": "es-AR",
+    "dir": "ltr",
+    "scope": "/",
     "start_url": "/index.html",
     "display": "standalone",
+    "display_override": ["standalone", "minimal-ui"],
+    "orientation": "portrait-primary",
     "background_color": "#000745",
-    "theme_color": "#000745",
+    "theme_color": "#0088FF",
+    "categories": ["education", "utilities"],
     "icons": [
         {
-            "src": "/assets/img/logos/app/light",
+            "src": "/assets/img/logos/app/light-192.png",
             "sizes": "192x192",
             "type": "image/png",
             "purpose": "any"
         },
         {
-            "src": "/assets/img/logos/app/light",
+            "src": "/assets/img/logos/app/light-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any"
+        },
+        {
+            "src": "/assets/img/logos/app/maskable-512.png",
             "sizes": "512x512",
             "type": "image/png",
             "purpose": "maskable"
+        }
+    ],
+    "shortcuts": [
+        {
+            "name": "Trámites y PDFs",
+            "short_name": "Trámites",
+            "url": "/tramites.html",
+            "icons": [
+                {
+                    "src": "/assets/img/logos/app/light-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Horarios",
+            "short_name": "Horarios",
+            "url": "/horarios.html",
+            "icons": [
+                {
+                    "src": "/assets/img/logos/app/light-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
+        },
+        {
+            "name": "Calendario",
+            "short_name": "Calendario",
+            "url": "/calendario.html",
+            "icons": [
+                {
+                    "src": "/assets/img/logos/app/light-192.png",
+                    "sizes": "192x192",
+                    "type": "image/png"
+                }
+            ]
         }
     ]
 }

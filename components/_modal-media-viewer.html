@@ -1,0 +1,46 @@
+<div id="media-viewer-overlay" class="media-viewer-overlay hidden" aria-hidden="true">
+    <div class="media-viewer-card is-landscape" role="dialog" aria-modal="true" aria-labelledby="media-viewer-title">
+        <div class="media-viewer-toolbar">
+            <span id="media-viewer-title" class="media-viewer-title">Imagen</span>
+            <div class="media-viewer-options">
+                <a
+                    id="media-viewer-download"
+                    class="button button-media-viewer button-small"
+                    href=""
+                    download
+                    aria-label="Descargar imagen"
+                >
+                    ⬇ Descargar
+                </a>
+                <button
+                    type="button"
+                    id="media-viewer-copy"
+                    class="button button-media-viewer button-small"
+                    aria-label="Copiar enlace de la imagen"
+                >
+                    Copiar enlace
+                </button>
+                <button
+                    type="button"
+                    id="media-viewer-share"
+                    class="button button-media-viewer button-small"
+                    aria-label="Compartir imagen"
+                >
+                    ↗ Compartir
+                </button>
+                <button
+                    type="button"
+                    id="media-viewer-close"
+                    class="button button-media-viewer button-small"
+                    aria-label="Cerrar visor"
+                >
+                    ✕ Cerrar
+                </button>
+            </div>
+        </div>
+
+        <div class="media-viewer-body">
+            <img id="media-viewer-img" src="" alt="" />
+        </div>
+    </div>
+</div>

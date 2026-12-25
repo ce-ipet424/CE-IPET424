@@ -1,6 +1,51 @@
 # Historial de Cambios (Changelog)
 
-Todos los cambios notables y parches de este proyecto son registrados en este archivo.
+## Todos los cambios notables y parches de este proyecto son registrados en este archivo.
+
+---
+
+## v0.61.0-alpha - Versión Principal (24/12/26)
+
+Actualización de Recursos, Multimedia y Manifest
+
+MANIFEST
+
+- Se reworkeó `manifest.json` para agregar más atributos, actualizar rutas y agregar atajos
+- Se enlazó el manifest a todos los html en el head
+- Se eliminaron todos los logos que estaban en `assets/img/logos/app`
+- Nuevos logos en esta carpeta, únicamente del logo en modo claro, dos con resolución 512x512 y uno de 192x192
+
+MEDIA VIEWER
+
+- Se agregó contenido a los archivos ya existentes para este nuevo componente
+- La estructura es muy similar al Pdf Reader, con el título del archivo, cinta de opciones (descargar, compartir, copiar link y cerrar) y el contenedor para el archivo
+- El header se ubica arriba en archivos horizontales, y a la derecha en archivos verticales
+- La url de la página se actualiza si se abre un archivo en el visor, y se guarda en el navegador
+- Nuevo archivo `media-viewer.js` para controlar el funcionamiento.
+- El componente está importado en `components.js`
+- El archivo `media-viewer.css` ahora está importado
+
+RECURSOS
+
+- La sección de mapas y banderas se separó en 3 seciones: Banderas, Escudos y Mapas
+- Ahora las tarjetas de archivo incluyen una vista previa del archivo
+- Esta vista previa es cliqueable y abre el modal de visor de multimedia, igual que el nuevo botón de Ver que se encuentra en estas tarjetas
+- La carpeta `assets/img/resources` ahora está dividida en `maps/`, `flags/` y `emblem`
+- Se eliminaron todas las banderas y escudos y se remplazaron con nuevos
+- Nuevos recursos: Bandera de Córdoba, Bandera de Villa Dolores, Escudo de Córdoba, Escudo de Villa Dolores
+
+OTROS
+
+- Nuevo botón de Compartir en el modal de lectura de pdf
+- La url de la página ahora se actualiza al abrir un pdf en el modal, y se guarda en el navegador
+- Ahora todos los elementos tienen un outline azul liso al hacer focus con tab (en lugar del outline por defecto)
+- Los botones y botones pequeños ahora tienen el mismo estilo que los input al hacer focus
+- En `schedules.json`, se unificaron filas que tenían las mismas materias en contraturnos del primer ciclo
+- La clase `sp-actions-row` ahora tiene dos columnas iguales que los botones de pdf
+- Los widget ahora tienen display flex y un poco más de separación interna
+- Se corrigió la clase del título en el widget de Próximo Feriado
+- Se corrigió la clase de `pdf-reader-buttons` en `nosotros.html` y `tramites.html`
+- Se actualizó `humans.txt` y el árbol de carpetas
 
 ---
 
@@ -117,7 +162,7 @@ OTROS
 - Se actualizó `README.md`, `sitemap.xml`, `ARCHITECTURE.md`, `search-index.json` y `humans.txt`
 - Se eliminó el campo `buttonText` de `themes.js` debido a que no se usaba
 
-## v0.60.1-alpha (21/12/26)
+### v0.60.1-alpha (21/12/26)
 
 - El título en header ahora es CE IPET 424 (sin puntos) y es un poco más pequeño
 - El modal de navegación ahora es más ancho, menos alto, sin separación a la derecha y con border-radius únicament ene las esquinas de la izquierda
@@ -126,7 +171,7 @@ OTROS
 - El acordeón ya no tiene borde ni sombra
 - Los botones ahora tienen Capitalización en celular
 
-## v0.60.2-alpha (21/12/26)
+### v0.60.2-alpha (21/12/26)
 
 - Se reorganizó `main.js` para agrupar mejor las importaciones y cambiar la prioridad de arranque de funciones
 - La carpeta `js/ui` se renombró a `js/components`, y `js/utils` a `js/general`. Se actualizaron las rutas
@@ -138,7 +183,7 @@ OTROS
 - El título en header volvió a su tamaño anterior en PC
 - Se actualizó `ARCHITECTURE.md`
 
-## v0.60.3-alpha (22/12/26)
+### v0.60.3-alpha (22/12/26)
 
 - Los títulos y secciones del Aside Nav tienen menos margen y separación
 - Los botones de navegación entre páginas del Aside Nav tienen texto más pequeño

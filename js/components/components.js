@@ -48,6 +48,7 @@ export async function initComponents() {
         loadComponent("modal-whats-new-container", "/components/_modal-whats-new.html"),
         loadComponent("modal-quick-nav-container", "/components/_modal-quick-nav.html"),
         loadComponent("modal-pdf-reader-container", "/components/_modal-pdf-reader.html"),
+        loadComponent("modal-media-viewer-container", "/components/_modal-media-viewer.html"),
     ]);
     // Una vez inyectado el HTML del aside en el DOM:
     await getVillaDoloresWeather();

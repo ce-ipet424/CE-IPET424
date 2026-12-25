@@ -116,22 +116,7 @@
             },
             {
                 "type": "subject",
-                "time": "14:30 a 15:10",
-                "monday": { "subject": "", "teacher": "" },
-                "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
-                    "teacher": ""
-                },
-                "thursday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
-                    "teacher": ""
-                },
-                "friday": { "subject": "", "teacher": "" }
-            },
-            {
-                "type": "subject",
-                "time": "15:10 a 15:50",
+                "time": "14:30 a 15:50",
                 "monday": { "subject": "", "teacher": "" },
                 "tuesday": { "subject": "", "teacher": "" },
                 "wednesday": {
@@ -167,22 +152,7 @@
             },
             {
                 "type": "subject",
-                "time": "11:00 a 11:40",
-                "monday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
-                    "teacher": "José Luis Albornoz / Lucas Comes"
-                },
-                "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (11:10 a 13:10)" },
-                "thursday": { "subject": "", "teacher": "" },
-                "friday": {
-                    "subject": "TALLER COMPUTACIÓN / DIBUJO TÉCNICO",
-                    "teacher": "José Luis Albornoz / Belén Quinteros"
-                }
-            },
-            {
-                "type": "subject",
-                "time": "11:40 a 12:20",
+                "time": "11:00 a 12:20",
                 "monday": {
                     "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
                     "teacher": "José Luis Albornoz / Lucas Comes"
@@ -385,31 +355,16 @@
             },
             {
                 "type": "subject",
-                "time": "13:00 A 13:40",
+                "time": "13:00 a 14:20",
                 "monday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER. / ED. TECNOLÓGICA",
                     "teacher": "Pablo Roveres / Gabriel Zelada / Mario Tomassini"
                 },
                 "tuesday": { "subject": "", "teacher": "" },
                 "wednesday": { "subject": "", "teacher": "" },
                 "thursday": { "subject": "", "teacher": "" },
                 "friday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
-                    "teacher": "Pablo Roveres / Gabriel Zelada"
-                }
-            },
-            {
-                "type": "subject",
-                "time": "13:40 a 14:20",
-                "monday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
-                    "teacher": "Pablo Roveres / Gabriel Zelada / Mario Tomassini"
-                },
-                "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": { "subject": "", "teacher": "" },
-                "thursday": { "subject": "", "teacher": "" },
-                "friday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
                     "teacher": "Pablo Roveres / Gabriel Zelada"
                 }
             },
@@ -419,30 +374,18 @@
             },
             {
                 "type": "subject",
-                "time": "14:20 a 15:00",
+                "time": "14:20 a 15:40",
                 "monday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER. / ED. TECNOLÓGICA",
                     "teacher": "Pablo Roveres / Gabriel Zelada / Mario Tomassini"
                 },
                 "tuesday": { "subject": "", "teacher": "" },
                 "wednesday": { "subject": "", "teacher": "" },
                 "thursday": { "subject": "", "teacher": "" },
                 "friday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD",
+                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
                     "teacher": "Pablo Roveres / Gabriel Zelada"
                 }
-            },
-            {
-                "type": "subject",
-                "time": "15:00 a 15:40",
-                "monday": {
-                    "subject": "TALLER COMPUTACIÓN / CARPINTERÍA / ELECTRICIDAD / ED. TECNOLÓGICA",
-                    "teacher": "Pablo Roveres / Gabriel Zelada / Mario Tomassini"
-                },
-                "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": { "subject": "", "teacher": "" },
-                "thursday": { "subject": "", "teacher": "" },
-                "friday": { "subject": "", "teacher": "" }
             }
         ]
     },
@@ -451,22 +394,7 @@
         "rows": [
             {
                 "type": "subject",
-                "time": "11:00 a 11:40",
-                "monday": { "subject": "", "teacher": "" },
-                "tuesday": {
-                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
-                    "teacher": "José Luis Albornoz / Lucas Comes"
-                },
-                "wednesday": { "subject": "", "teacher": "" },
-                "thursday": {
-                    "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
-                    "teacher": "José Luis Albornoz / Lucas Comes"
-                },
-                "friday": { "subject": "", "teacher": "" }
-            },
-            {
-                "type": "subject",
-                "time": "11:40 a 12:20",
+                "time": "11:00 a 12:20",
                 "monday": { "subject": "", "teacher": "" },
                 "tuesday": {
                     "subject": "TALLER COMPUTACIÓN / CARP. / ELECT. / HER.",
@@ -772,22 +700,7 @@
         "rows": [
             {
                 "type": "subject",
-                "time": "09:30 a 10:10",
-                "monday": {
-                    "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
-                    "teacher": "Pablo Pitetti / José Luis Albornoz"
-                },
-                "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": {
-                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
-                    "teacher": "Pablo Pitetti / José Luis Albornoz"
-                },
-                "thursday": { "subject": "", "teacher": "" },
-                "friday": { "subject": "", "teacher": "" }
-            },
-            {
-                "type": "subject",
-                "time": "10:10 a 10:50",
+                "time": "09:30 a 10:50",
                 "monday": {
                     "subject": "DIBUJO TÉCNICO / TALLER COMPUTACIÓN",
                     "teacher": "Pablo Pitetti / José Luis Albornoz"
@@ -806,19 +719,7 @@
             },
             {
                 "type": "subject",
-                "time": "11:00 a 11:40",
-                "monday": { "subject": "DIBUJO TÉCNICO", "teacher": "Pablo Pitetti" },
-                "tuesday": { "subject": "", "teacher": "" },
-                "wednesday": {
-                    "subject": "EDUCACIÓN TECNOLÓGICA / TALLER COMPUTACIÓN",
-                    "teacher": "Pablo Pitetti / José Luis Albornoz"
-                },
-                "thursday": { "subject": "ED. FÍSICA", "teacher": "Cynthia Barrionuevo (11:10 a 13:10)" },
-                "friday": { "subject": "", "teacher": "" }
-            },
-            {
-                "type": "subject",
-                "time": "11:40 a 12.20",
+                "time": "11:00 a 12:20",
                 "monday": { "subject": "DIBUJO TÉCNICO", "teacher": "Pablo Pitetti" },
                 "tuesday": { "subject": "", "teacher": "" },
                 "wednesday": {

@@ -32,6 +32,7 @@
         <!-- TITULO DE LA PESTAÑA Y FAVICON -->
         <title>Recursos Útiles | Centro de Estudiantes IPET N° 424</title>
         <link rel="icon" id="favicon" type="image/png" href="/assets/img/favicons/light.png" sizes="any" />
+        <link rel="manifest" href="/data/manifest.json" />
         <!-- CSS Y JAVASCRIPT -->
         <link rel="stylesheet" href="/css/styles.css" />
         <script type="module" src="/js/main.js"></script>
@@ -51,18 +52,12 @@
         <!-- BARRA DE NAVEGACIÓN POR SUBPÁGINA -->
         <nav id="nav-card" class="nav-card" data-random-gradient>
             <ul id="nav-menu" class="nav-menu">
-                <li>
-                    <a class="nav-menu-link" href="#himnos">Símbolos Patrios</a>
-                </li>
-                <li>
-                    <a class="nav-menu-link" href="#descargas-patrias">Mapas y Banderas</a>
-                </li>
-                <li>
-                    <a class="nav-menu-link" href="#emergencias">Contactos Útiles</a>
-                </li>
-                <li>
-                    <a class="nav-menu-link" href="#guias-estudiantiles">Guías Rápidas</a>
-                </li>
+                <li><a class="nav-menu-link" href="#himnos">Símbolos Patrios</a></li>
+                <li><a class="nav-menu-link" href="#banderas">Banderas</a></li>
+                <li><a class="nav-menu-link" href="#escudos">Escudos</a></li>
+                <li><a class="nav-menu-link" href="#mapas">Mapas</a></li>
+                <li><a class="nav-menu-link" href="#emergencias">Contactos Útiles</a></li>
+                <li><a class="nav-menu-link" href="#guias-estudiantiles">Guías Rápidas</a></li>
             </ul>
         </nav>
         <!-- PANEL LATERAL DE NAVEGACIÓN -->
@@ -171,110 +166,324 @@
                     </article>
                 </div>
             </section>
-            <!-- SECCIÓN: DESCARGA DE MAPAS, BANDERAS Y ESCUDOS -->
-            <section
-                id="descargas-patrias"
-                class="section-card descargas-patrias-section sp-hero-card"
-                data-random-gradient
-            >
-                <span class="sp-corner-badge">Alta Calidad</span>
-                <h2>Mapas, Escudos y Banderas</h2>
+
+            <!-- SECCIÓN: BANDERAS -->
+            <section id="banderas" class="section-card descargas-patrias-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Banderas</span>
+                <h2>Banderas</h2>
                 <p class="text paragraph">
-                    Archivos e imágenes vectoriales en alta calidad sin marcas de agua para maquetas, láminas y trabajos
-                    prácticos.
+                    Banderas oficiales en alta calidad para actos, láminas, carteleras y trabajos prácticos.
                 </p>
                 <div class="grid-cards">
                     <article class="subsection-card download-card sp-card" data-random-gradient>
-                        <span class="sp-corner-badge">PNG / SVG</span>
-                        <h3>Bandera Argentina (HD)</h3>
-                        <p class="text paragraph">Formato transparente PNG y SVG oficial.</p>
+                        <span class="sp-corner-badge">SVG</span>
                         <a
-                            href="/assets/img/resources/bandera-arg.png"
-                            download="Bandera Argentina.png"
-                            class="button download-button"
-                            >Descargar Bandera</a
+                            href="/assets/img/resources/flags/bandera-argentina.svg"
+                            data-media-viewer
+                            data-media-title="Bandera de la República Argentina"
+                            class="resource-preview"
                         >
+                            <img
+                                src="/assets/img/resources/flags/bandera-argentina.svg"
+                                alt="Bandera Argentina"
+                                loading="lazy"
+                            />
+                        </a>
+                        <h3>Bandera Argentina</h3>
+                        <p class="text paragraph">Diseño vectorial oficial para actos y trabajos prácticos.</p>
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/resources/flags/bandera-argentina.svg"
+                                data-media-viewer
+                                data-media-title="Bandera de la República Argentina"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/resources/flags/bandera-argentina.svg"
+                                download="Bandera de la República Argentina.svg"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
                     </article>
+
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">SVG</span>
+                        <a
+                            href="/assets/img/resources/flags/bandera-cordoba.svg"
+                            data-media-viewer
+                            data-media-title="Bandera de la provincia de Córdoba"
+                            class="resource-preview"
+                        >
+                            <img
+                                src="/assets/img/resources/flags/bandera-cordoba.svg"
+                                alt="Bandera de Córdoba"
+                                loading="lazy"
+                            />
+                        </a>
+                        <h3>Bandera de Córdoba</h3>
+                        <p class="text paragraph">Diseño oficial de la Provincia de Córdoba.</p>
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/resources/flags/bandera-cordoba.svg"
+                                data-media-viewer
+                                data-media-title="Bandera de la provincia de Córdoba"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/resources/flags/bandera-cordoba.svg"
+                                download="Bandera de la provincia de Córdoba.svg"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
+                    </article>
+
                     <article class="subsection-card download-card sp-card" data-random-gradient>
                         <span class="sp-corner-badge">PNG</span>
-                        <h3>Escudo Nacional Argentino</h3>
-                        <p class="text paragraph">Imagen vectorizada limpia para portadas.</p>
                         <a
-                            href="/assets/img/resources/escudo-arg.png"
-                            download="Escudo Nacional Argentino.png"
-                            class="button download-button"
-                            >Descargar Escudo</a
+                            href="/assets/img/resources/flags/bandera-vd.png"
+                            data-media-viewer
+                            data-media-title="Bandera de la ciudad de Villa Dolores"
+                            class="resource-preview"
                         >
-                    </article>
-                    <article class="subsection-card download-card sp-card" data-random-gradient>
-                        <span class="sp-corner-badge">SVG A4</span>
-                        <h3>Mapa Político de Argentina</h3>
-                        <p class="text paragraph">Mapa con división política en formato A4 listo para imprimir.</p>
-                        <a
-                            href="/assets/img/resources/mapa-arg.svg"
-                            download="Mapa Político Argentina.svg"
-                            class="button download-button"
-                            >Descargar Mapa</a
-                        >
-                    </article>
-                    <article class="subsection-card download-card sp-card" data-random-gradient>
-                        <span class="sp-corner-badge">SVG</span>
-                        <h3>Mapa de Córdoba (Provincial)</h3>
-                        <p class="text paragraph">Mapa de departamentos e hidrografía escolar.</p>
-                        <a
-                            href="/assets/img/resources/mapa-cordoba.svg"
-                            download="Mapa Político Cordoba.svg"
-                            class="button download-button"
-                            >Descargar Mapa</a
-                        >
-                    </article>
-                    <article class="subsection-card download-card sp-card" data-random-gradient>
-                        <span class="sp-corner-badge">SVG</span>
-                        <h3>Bandera de Córdoba</h3>
-                        <p class="text paragraph">
-                            Diseño oficial de la Provincia de Córdoba en alta resolución (PNG/SVG).
-                        </p>
-                        <a
-                            href="/assets/img/resources/bandera-cordoba.svg"
-                            download="Bandera_Provincia_de_Cordoba.png"
-                            class="button download-button"
-                            >Descargar Bandera</a
-                        >
-                    </article>
-                    <article class="subsection-card download-card sp-card" data-random-gradient>
-                        <span class="sp-corner-badge">Local</span>
+                            <img
+                                src="/assets/img/resources/flags/bandera-vd.png"
+                                alt="Bandera de Villa Dolores"
+                                loading="lazy"
+                            />
+                        </a>
                         <h3>Bandera de Villa Dolores</h3>
                         <p class="text paragraph">Símbolo oficial de nuestra ciudad sede escolar.</p>
-                        <a
-                            href="/assets/img/resources/bandera-villa-dolores.png"
-                            download="Bandera Villa Dolores.png"
-                            class="button download-button"
-                            >Descargar Bandera</a
-                        >
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/resources/flags/bandera-vd.png"
+                                data-media-viewer
+                                data-media-title="Bandera de la ciudad de Villa Dolores"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/resources/flags/bandera-vd.png"
+                                download="Bandera de la ciudad de Villa Dolores.png"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
                     </article>
+                </div>
+            </section>
+
+            <!-- SECCIÓN: ESCUDOS -->
+            <section id="escudos" class="section-card descargas-patrias-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Escudos</span>
+                <h2>Escudos</h2>
+                <p class="text paragraph">
+                    Emblemas nacionales, provinciales, municipales e institucionales para portadas y presentaciones.
+                </p>
+                <div class="grid-cards">
                     <article class="subsection-card download-card sp-card" data-random-gradient>
-                        <span class="sp-corner-badge">Mundial</span>
-                        <h3>Planisferio Mundial (Escolar)</h3>
-                        <p class="text paragraph">Mapa mundial político y físico en formato PDF listo para imprimir.</p>
+                        <span class="sp-corner-badge">SVG</span>
                         <a
-                            href="/assets/img/resources/planisferio.png"
-                            download="Planisferio Mundial.png"
-                            class="button download-button"
-                            >Descargar Mapa</a
+                            href="/assets/img/resources/emblem/escudo-argentina.svg"
+                            data-media-viewer
+                            data-media-title="Escudo Nacional Argentino"
+                            class="resource-preview"
                         >
+                            <img
+                                src="/assets/img/resources/emblem/escudo-argentina.svg"
+                                alt="Escudo Nacional Argentino"
+                                loading="lazy"
+                            />
+                        </a>
+                        <h3>Escudo Nacional Argentino</h3>
+                        <p class="text paragraph">Emblema vectorizado limpio para portadas y trabajos.</p>
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/resources/emblem/escudo-argentina.svg"
+                                data-media-viewer
+                                data-media-title="Escudo Nacional Argentino"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/resources/emblem/escudo-argentina.svg"
+                                download="Escudo Nacional Argentino.svg"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
                     </article>
+
                     <article class="subsection-card download-card sp-card" data-random-gradient>
-                        <span class="sp-corner-badge">Institucional</span>
-                        <h3>Escudo del IPET N° 424</h3>
-                        <p class="text paragraph">
-                            Logotipo institucional oficial en alta calidad para portadas de trabajos.
-                        </p>
+                        <span class="sp-corner-badge">SVG</span>
+                        <a
+                            href="/assets/img/resources/emblem/escudo-cordoba.svg"
+                            data-media-viewer
+                            data-media-title="Escudo de Córdoba"
+                            class="resource-preview"
+                        >
+                            <img
+                                src="/assets/img/resources/emblem/escudo-cordoba.svg"
+                                alt="Escudo de Córdoba"
+                                loading="lazy"
+                            />
+                        </a>
+                        <h3>Escudo de Córdoba</h3>
+                        <p class="text paragraph">Escudo provincial en formato vectorial.</p>
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/resources/emblem/escudo-cordoba.svg"
+                                data-media-viewer
+                                data-media-title="Escudo de Córdoba"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/resources/emblem/escudo-cordoba.svg"
+                                download="Escudo de Córdoba.svg"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
+                    </article>
+
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">PNG</span>
+                        <a
+                            href="/assets/img/resources/emblem/escudo-vd.png"
+                            data-media-viewer
+                            data-media-title="Escudo de Villa Dolores"
+                            class="resource-preview"
+                        >
+                            <img
+                                src="/assets/img/resources/emblem/escudo-vd.png"
+                                alt="Escudo de Villa Dolores"
+                                loading="lazy"
+                            />
+                        </a>
+                        <h3>Escudo de Villa Dolores</h3>
+                        <p class="text paragraph">Emblema municipal para consulta y presentaciones.</p>
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/resources/emblem/escudo-vd.png"
+                                data-media-viewer
+                                data-media-title="Escudo de Villa Dolores"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/resources/emblem/escudo-vd.png"
+                                download="Escudo de Villa Dolores.png"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
+                    </article>
+
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">PNG</span>
                         <a
                             href="/assets/img/logos/escudo.png"
-                            download="Escudo IPET 424.png"
-                            class="button download-button"
-                            >Descargar Escudo</a
+                            data-media-viewer
+                            data-media-title="Escudo del IPET N° 424"
+                            class="resource-preview"
                         >
+                            <img src="/assets/img/logos/escudo.png" alt="Escudo del IPET 424" loading="lazy" />
+                        </a>
+                        <h3>Escudo del IPET N° 424</h3>
+                        <p class="text paragraph">Logotipo institucional oficial para portadas de trabajos.</p>
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/logos/escudo.png"
+                                data-media-viewer
+                                data-media-title="Escudo del IPET N° 424"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/logos/escudo.png"
+                                download="Escudo del IPET N° 424.png"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SECCIÓN: MAPAS -->
+            <section id="mapas" class="section-card descargas-patrias-section sp-hero-card" data-random-gradient>
+                <span class="sp-corner-badge">Mapas</span>
+                <h2>Mapas</h2>
+                <p class="text paragraph">Mapas escolares para geografía, actividades áulicas e impresión.</p>
+                <div class="grid-cards">
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">SVG</span>
+                        <a
+                            href="/assets/img/resources/maps/mapa-arg.svg"
+                            data-media-viewer
+                            data-media-title="Mapa Político de la República Argentina"
+                            class="resource-preview"
+                        >
+                            <img
+                                src="/assets/img/resources/maps/mapa-arg.svg"
+                                alt="Mapa Político de Argentina"
+                                loading="lazy"
+                            />
+                        </a>
+                        <h3>Mapa de Argentina</h3>
+                        <p class="text paragraph">Mapa vectorial listo para imprimir o editar.</p>
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/resources/maps/mapa-arg.svg"
+                                data-media-viewer
+                                data-media-title="apa Político de la República Argentina"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/resources/maps/mapa-arg.svg"
+                                download="apa Político de la República Argentina.svg"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
+                    </article>
+
+                    <article class="subsection-card download-card sp-card" data-random-gradient>
+                        <span class="sp-corner-badge">SVG</span>
+                        <a
+                            href="/assets/img/resources/maps/mapa-cordoba.svg"
+                            data-media-viewer
+                            data-media-title="Mapa Político de la Provincia de Córdoba"
+                            class="resource-preview"
+                        >
+                            <img
+                                src="/assets/img/resources/maps/mapa-cordoba.svg"
+                                alt="Mapa Político de Córdoba"
+                                loading="lazy"
+                            />
+                        </a>
+                        <h3>Mapa de Córdoba</h3>
+                        <p class="text paragraph">Mapa provincial para geografía y actividades escolares.</p>
+                        <div class="media-buttons sp-action-row">
+                            <a
+                                href="/assets/img/resources/maps/mapa-cordoba.svg"
+                                data-media-viewer
+                                data-media-title="Mapa Político de la Provincia de Córdoba"
+                                class="button download-button"
+                                >Ver</a
+                            >
+                            <a
+                                href="/assets/img/resources/maps/mapa-cordoba.svg"
+                                download="Mapa Político de la Provincia de Córdoba.svg"
+                                class="button download-button"
+                                >Descargar</a
+                            >
+                        </div>
                     </article>
                 </div>
             </section>

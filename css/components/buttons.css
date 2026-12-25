@@ -40,18 +40,30 @@ a.button:visited {
 }
 .button:focus,
 a.button:focus {
-    outline: 2px solid var(--outline-button-focus);
+    border-color: var(--border-input-focus);
+    outline: none;
+    box-shadow: var(--shadow-input-focus);
 }
 
 /* --- Botón pequeño (Base) --- */
-.button-small {
+.button-small,
+a.button-small {
     width: auto !important;
     min-width: 2.4rem !important;
     margin: 0 !important;
     padding: var(--space-xs) !important;
     font-size: 80% !important;
 }
-.button-small:disabled {
+
+.button-small:focus,
+a.button-small:focus {
+    border-color: var(--border-input-focus);
+    outline: none;
+    box-shadow: var(--shadow-input-focus);
+}
+
+.button-small:disabled,
+a.button-small:disabled {
     transform: none !important;
     cursor: not-allowed !important;
     opacity: 0.4;
@@ -100,11 +112,23 @@ a.button:focus {
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-xs);
 }
-.button-pdf-reader {
+.button-pdf-reader,
+a.button-pdf-reader {
     border: 2px solid var(--bg-pdf-button);
     background-color: var(--bg-pdf-button);
 }
-.button-pdf-reader:hover {
+.button-pdf-reader:hover,
+a.button-pdf-reader:hover {
+    border: 2px solid var(--bg-pdf-button-hover);
+    background-color: var(--bg-pdf-button-hover);
+}
+.button-media-viewer,
+a.button-media-viewer {
+    border: 2px solid var(--bg-pdf-button);
+    background-color: var(--bg-pdf-button);
+}
+.button-media-viewer:hover,
+a.button-media-viewer:hover {
     border: 2px solid var(--bg-pdf-button-hover);
     background-color: var(--bg-pdf-button-hover);
 }
