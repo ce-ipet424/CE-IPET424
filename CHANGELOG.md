@@ -4,6 +4,48 @@
 
 ---
 
+## v0.62.0-alpha - Versión Principal (26/12/26)
+
+Actualización de Exámenes, Coloquios y Fondo
+
+EXÁMENES Y COLOQUIOS
+
+- La subpágina Exámenes y Coloquios ahora contiene un selector entre dos opciones: Exámenes y Coloquios, y visualizador
+- Coloquios despliega una tabla por curso (con un selector para elegir el curso) y la tabla muestra días, horarios, materias y profesores. Se cargan desde `coloquios.json`.
+- Exámenes despliega una única tabla de todas las materias y profesores, agrupadas entre materias similares, relacionadas o de la misma área. Muestra fecha, hora, turno, materias y docentes. También un selector para filtrar por turno, día y para buscar materias o profesores. También se muestra la cantidad de mesas visibles. Se cargan desde `exams.json`.
+- Nuevos archivos `exams.css` y `exams.js` para controlar este módulo
+
+DISEÑO
+
+- Ahora el body en celular tiene un elemento ::before para simular un fondo estático, con una imagen azul tecnológica en `assets/img/bg/bg_7.jpg`
+- El fondo en pc ahora es un tono de celeste más oscuro
+- El footer ahora mide 97% en pc, igual que el header
+- El texto, links, copyright y logo del footer ahora es más pequeño en celular
+- El gradiente del footer tiene un ángulo de 135° en modo claro, oscuro y rosa
+- Se cambió el orden de los colores de este gradient en modo rosa
+- En modo claro, rosa y oscuro, los gradientes aleatorios tienen una variable más
+- Los gradientes base fijos ahora son un poco más intensos
+- Se cambiaron algunos colores del modo rosa: botones, inputs y widget ya no tienen colores rosas sino los mismos que el modo claro
+- El modo oscuro ahora usa los mismos colores de widget que el modo claro
+- El botón de scroll ahora es oscuro en modo claro y claro en modo oscuro
+- El color de la barra de scroll es más oscuro
+- El input del buscador ya no tiene box-shadow al hacer focus
+- El hover de los botones del header es más claro que los botones
+- El padding del contenido del loader ahora es menor
+
+OTROS
+
+- Nuevas opciones de búsuqeda en el `search-index`, para los nuevos recursos añadidos en la versión anterior y las vistas de exámenes / coloquios
+- Los botones del widget de dato ahora tienen el contenedor `pdf-buttons`
+- Se arreglaron las funciones de `theme.js` para renderizar el logo del header y la mascota (habían dejado de funcionar)
+- Se eliminaron las variables de color de la barra de progreso
+- Se arregló el subrayado de los enlaces en el aside-nav (ahora tienen el ancho del link)
+- Se renombraron algunas variables, de btn a button, en `header.js`, `qr-code.js` y `calendar.js`
+- Se renombraron las clases con sp- a subpage-
+- Se actualizó `humans.txt`
+
+---
+
 ## v0.61.0-alpha - Versión Principal (24/12/26)
 
 Actualización de Recursos, Multimedia y Manifest

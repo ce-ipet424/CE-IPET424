@@ -14,7 +14,7 @@
 }
 .footer-logo {
     width: auto;
-    height: 3rem;
+    height: 2.5rem;
     object-fit: contain;
     transition:
         transform 0.32s cubic-bezier(0.22, 1, 0.36, 1),
@@ -35,10 +35,10 @@
 }
 .footer-ce-text {
     margin: var(--space-xs) 0;
-    font-size: var(--fs-xs);
+    font-size: var(--fs-2xs);
 }
 .footer-ce-sub {
-    font-size: var(--fs-xs);
+    font-size: var(--fs-2xs);
     opacity: 0.8;
 }
 .footer-ce-sub span {
@@ -47,7 +47,7 @@
 .footer-links {
     display: grid;
     grid-template-columns: 1fr;
-    gap: var(--space-md);
+    gap: var(--space-sm);
 }
 .footer-column-title {
     display: none;
@@ -69,6 +69,7 @@
     margin: var(--space-xs) 0;
     gap: var(--space-xs);
     color: var(--text-footer) !important;
+    font-size: var(--fs-xs);
     transition: var(--transition-fast);
 }
 .footer-link:hover,
@@ -132,7 +133,7 @@
     padding-top: var(--space-md);
     border-top: 1px solid rgba(255, 255, 255, 0.15);
     color: var(--text-footer);
-    font-size: var(--fs-sm);
+    font-size: var(--fs-2xs);
     text-align: center;
     opacity: 0.9;
 }
@@ -142,8 +143,11 @@
 ========================================================================== */
 @media (min-width: 1024px) {
     .footer-card {
-        max-width: 82%;
         overflow: visible;
+        border-radius: var(--radius-2xl);
+    }
+    .footer-logo {
+        height: 3rem;
     }
     .footer-ce-text {
         font-size: var(--fs-base);
@@ -158,8 +162,16 @@
         grid-template-columns: repeat(4, 1fr);
         gap: var(--space-sm);
     }
+    .footer-link,
+    .footer-link:visited {
+        margin: var(--space-xs) 0;
+        font-size: var(--fs-base);
+    }
     .footer-link::before {
         width: 20px;
         height: 20px;
+    }
+    .footer-copyright {
+        font-size: var(--fs-sm);
     }
 }

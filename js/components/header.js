@@ -271,12 +271,12 @@ function initAdminAccessModal(onClose) {
 }
 
 export function initMobileSettingsModal() {
-    const openBtn = document.getElementById("header-mobile-button-settings");
+    const openButton = document.getElementById("header-mobile-button-settings");
     const modal = document.getElementById("mobile-settings-modal");
     const backdrop = document.getElementById("mobile-settings-backdrop");
-    const closeBtn = document.getElementById("mobile-settings-close");
+    const closeButton = document.getElementById("mobile-settings-close");
 
-    if (!openBtn || !modal) return;
+    if (!openButton || !modal) return;
 
     const cards = Array.from(modal.querySelectorAll(".mobile-accordion-card"));
 
@@ -305,7 +305,7 @@ export function initMobileSettingsModal() {
         const activeEl = document.activeElement;
         if (activeEl && modal.contains(activeEl)) {
             if (typeof activeEl.blur === "function") activeEl.blur();
-            if (openBtn && typeof openBtn.focus === "function") openBtn.focus();
+            if (openButton && typeof openButton.focus === "function") openButton.focus();
         }
 
         closeAllCards();
@@ -322,7 +322,7 @@ export function initMobileSettingsModal() {
         document.body.classList.add("mobile-settings-open");
     };
 
-    openBtn.addEventListener("click", (e) => {
+    openButton.addEventListener("click", (e) => {
         e.stopPropagation();
         if (modal.classList.contains("hidden")) {
             openModal();
@@ -331,7 +331,7 @@ export function initMobileSettingsModal() {
         }
     });
 
-    if (closeBtn) closeBtn.addEventListener("click", closeModal);
+    if (closeButton) closeButton.addEventListener("click", closeModal);
     if (backdrop) backdrop.addEventListener("click", closeModal);
 
     cards.forEach((card) => {

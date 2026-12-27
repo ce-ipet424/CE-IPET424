@@ -72,32 +72,32 @@ export function initTheme() {
     const DARK_VARIANT_THEMES = new Set(["dark", "high-contrast", "code"]);
     const FULL_LOGO_THEMES = new Set(["dark", "mistery", "holidays", "summer", "pink", "arg"]);
 
+    const HEADER_LOGO_PATHS = {
+        dark: "/assets/img/logos/ce/dark.png",
+        mistery: "/assets/img/logos/ce/mistery.png",
+        holidays: "/assets/img/logos/ce/holidays.png",
+        summer: "/assets/img/logos/ce/summer.png",
+        pink: "/assets/img/logos/ce/pink.png",
+        arg: "/assets/img/logos/ce/arg.png",
+        light: "/assets/img/logos/ce/light.png",
+    };
+
     function updateLogos(themeKey) {
-        const logoHeader = document.getElementById("header-logo-centro");
+        const headerLogos = document.querySelectorAll(".header-logo-centro");
         const logoFooter = document.getElementById("footer-logo");
         const normalizedTheme = DARK_VARIANT_THEMES.has(themeKey) ? "dark" : themeKey;
+        const headerSrc = HEADER_LOGO_PATHS[normalizedTheme] || HEADER_LOGO_PATHS.light;
         const footerVariant = FULL_LOGO_THEMES.has(normalizedTheme) ? normalizedTheme : "light";
-        if (logoHeader) {
-            if (normalizedTheme === "dark") {
-                logoHeader.src = "/assets/img/logos/ce/dark.png";
-            } else if (normalizedTheme === "mistery") {
-                logoHeader.src = "/assets/img/logos/ce/mistery.png";
-            } else if (normalizedTheme === "holidays") {
-                logoHeader.src = "/assets/img/logos/ce/holidays.png";
-            } else if (normalizedTheme === "summer") {
-                logoHeader.src = "/assets/img/logos/ce/summer.png";
-            } else if (normalizedTheme === "pink") {
-                logoHeader.src = "/assets/img/logos/ce/pink.png";
-            } else if (normalizedTheme === "arg") {
-                logoHeader.src = "/assets/img/logos/ce/arg.png";
-            } else {
-                logoHeader.src = "/assets/img/logos/ce/light.png";
-            }
-        }
+
+        headerLogos.forEach((img) => {
+            img.src = headerSrc;
+        });
+
         if (logoFooter) {
             logoFooter.src = `/assets/img/logos/full/${footerVariant}.png`;
         }
     }
+
     function getMascotSuffix(themeKey) {
         if (themeKey === "dark" || themeKey === "high-contrast" || themeKey === "code") {
             return "-dark";
@@ -116,14 +116,15 @@ export function initTheme() {
     }
     function updateMascots(themeKey) {
         const suffix = getMascotSuffix(themeKey);
-        const mascotImages = document.querySelectorAll('img[src*="/assets/img/mascot/"]');
+        const mascotImages = document.querySelectorAll(
+            'img[src*="/assets/img/mascot/"], img[src*="assets/img/mascot/"]',
+        );
         mascotImages.forEach((img) => {
-            const currentSrc = img.getAttribute("src");
-            // Extrae el nombre base (happy, hello, normal, wow) quitando cualquier sufijo previo
-            const match = currentSrc.match(/assets\/img\/mascot\/(happy|hello|normal|wow)(?:-[a-z0-9]+)?\.svg$/i);
+            const currentSrc = img.getAttribute("src") || "";
+            const match = currentSrc.match(/assets\/img\/mascot\/(happy|hello|normal|wow)(?:-[a-z0-9]+)?\.svg/i);
             if (match) {
                 const baseName = match[1];
-                img.src = `assets/img/mascot/${baseName}${suffix}.svg`;
+                img.src = `/assets/img/mascot/${baseName}${suffix}.svg`;
             }
         });
     }

@@ -161,10 +161,10 @@ export function initCalendar() {
     function getCurrentColors() {
         const colors = {};
         COLOR_PICKERS_CONFIG.forEach((item) => {
-            const btn = document.getElementById(item.buttonId);
+            const button = document.getElementById(item.buttonId);
             const input = document.getElementById(item.id);
             const cssVal = calendarContainer.style.getPropertyValue(item.cssVar).trim();
-            colors[item.id] = cssVal || btn?.style.backgroundColor || input?.value || DEFAULT_COLORS[item.id];
+            colors[item.id] = cssVal || button?.style.backgroundColor || input?.value || DEFAULT_COLORS[item.id];
         });
         return colors;
     }

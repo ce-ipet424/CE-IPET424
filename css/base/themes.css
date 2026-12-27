@@ -22,9 +22,6 @@ body.dark-mode {
     /* LINK */
     --link: var(--celeste2);
     --link-hover: var(--blanco);
-    --bg-link-hover: rgba(0, 7, 69, 0.4);
-    /* BARRA DE PROGRESO */
-    --progress-bar: var(--celeste2);
     /* TARJETAS */
     --bg-section-card: linear-gradient(90deg, var(--celeste1) 0%, var(--azul4) 100%);
     --text-section-card: var(--celeste6);
@@ -45,9 +42,9 @@ body.dark-mode {
     --bg-button-close: rgba(129, 129, 129, 0.3);
     --bg-aside-button-hover: rgba(0, 0, 0, 0.15);
     --aside-button-icon: rgba(0, 0, 0, 0.3);
-    --bg-scroll-button: var(--azul4);
-    --bg-scroll-button-hover: var(--azul3);
-    --arrow-button-scroll: var(--celeste6);
+    --bg-scroll-button: var(--celeste3);
+    --bg-scroll-button-hover: var(--celeste2);
+    --arrow-button-scroll: var(--azul4);
     /* LECTOR PDF */
     --bg-pdf-reader: var(--azul2);
     --bg-pdf-button: var(--celeste2);
@@ -59,7 +56,7 @@ body.dark-mode {
     --border-input-focus: var(--azul3);
     /* FOOOTER */
     --bg-footer: linear-gradient(
-        90deg,
+        135deg,
         var(--azul1) 0%,
         var(--azul2) 20%,
         var(--azul3) 50%,
@@ -80,9 +77,10 @@ body.dark-mode {
     --scrollbar-thumb: var(--azul4);
     --scrollbar-thumb-hover: var(--azul3);
     /* WIDGET */
-    --bg-widget: rgba(255, 255, 255, 0.15);
+    --bg-widget: rgba(129, 129, 129, 0.15);
+    --bg-widget-hover: rgba(129, 129, 129, 0.3);
     --text-widget: var(--blanco);
-    --border-widget: rgba(255, 255, 255, 0.2);
+    --border-widget: rgba(129, 129, 129, 0.2);
     /* MÓDULOS */
     --bg-editor-info: var(--azul2);
     /* PATRÓN DE FONDO */
@@ -121,8 +119,6 @@ body.high-contrast-mode {
     /* LINK */
     --link: var(--cian);
     --link-hover: var(--amarillo);
-    /* BARRA DE PROGRESO */
-    --progress-bar: var(--amarillo);
     /* TARJETAS */
     --bg-section-card: var(--negro);
     --text-section-card: var(--blanco);
@@ -240,8 +236,6 @@ body.code-mode {
     /* LINK */
     --link: var(--verde-terminal);
     --link-hover: var(--cian-terminal);
-    /* BARRA DE PROGRESO */
-    --progress-bar: var(--verde-terminal);
     /* TARJETAS */
     --bg-section-card: var(--negro2-terminal);
     --text-section-card: var(--blanco-terminal);

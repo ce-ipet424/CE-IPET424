@@ -1,0 +1,170 @@
+{
+    "periodo": "Mesas de Exámenes Generales - 25 y 26 de febrero de 2027",
+    "mesas": [
+        {
+            "espacios": ["Lengua y Literatura"],
+            "turno": "MAÑANA",
+            "mesa": "",
+            "fecha": "Jueves 25",
+            "hora": "08:00",
+            "docentes": ["Silvia Ligorria", "Rocío Dambolena", "Carreras Valentina", "Sappia Marisa"]
+        },
+        {
+            "espacios": [
+                "Matemática 1° ciclo",
+                "Matemática 2° ciclo",
+                "Matemática",
+                "Estadística",
+                "Análisis Matemático",
+                "Lógica Matemática"
+            ],
+            "turno": "MAÑANA",
+            "mesa": "",
+            "fecha": "Jueves 25",
+            "hora": "09:00",
+            "docentes": [
+                "Gloria Gazzia",
+                "Facundo Sosena",
+                "Laura Gómez",
+                "Romina Sosa",
+                "Fátima Escudero",
+                "Lucas Oviedo",
+                "Paola Ramírez",
+                "Santillán Javier"
+            ]
+        },
+        {
+            "espacios": ["Biología", "Química"],
+            "turno": "MAÑANA",
+            "mesa": "",
+            "fecha": "Jueves 25",
+            "hora": "09:30",
+            "docentes": ["Sandra Altamirano", "Lourdes Torres", "Pablo Rinaldi", "Candela Villarreal", "Lorena Bequis"]
+        },
+        {
+            "espacios": ["Educación Física"],
+            "turno": "MAÑANA",
+            "mesa": "",
+            "fecha": "Jueves 25",
+            "hora": "10:30",
+            "docentes": ["María de los A. Molfa", "Cynthia Barrionuevo", "Natalia Gómez", "Contreras Pablo"]
+        },
+        {
+            "espacios": ["Cs. Ss. Geografía", "Geografía"],
+            "turno": "TARDE",
+            "mesa": "",
+            "fecha": "Jueves 25",
+            "hora": "13:30",
+            "docentes": ["Valeria Altamirano", "Yamilé Garay", "Jorge González", "Mariana Gómez", "Ceballes Andrea"]
+        },
+        {
+            "espacios": ["Psicología", "Filosofía"],
+            "turno": "TARDE",
+            "mesa": "",
+            "fecha": "Jueves 25",
+            "hora": "15:00",
+            "docentes": ["Rosana Urquiza", "Martin Formini", "Palacios Lucero Belén"]
+        },
+        {
+            "espacios": [
+                "Laboratorio de Sistemas Operativos",
+                "Informática Aplicada I y II",
+                "Laboratorio de Aplicaciones I y II",
+                "MHM y S - FAT",
+                "Laboratorio de Programación",
+                "Programación I y II",
+                "Introducción a la Programación",
+                "Gestión de Datos",
+                "Laboratorio de Hardware",
+                "Base de Datos",
+                "Sistemas de Información",
+                "Conexión de Redes Extendidas",
+                "I y M Redes Locales",
+                "Economía y Gest. De la Prod. Indust."
+            ],
+            "turno": "MAÑANA",
+            "mesa": "",
+            "fecha": "Viernes 26",
+            "hora": "8:30",
+            "docentes": [
+                "Franco Prigent",
+                "Miguel Berezosky",
+                "Ozan Anahi",
+                "Ivana Guzmán",
+                "Melián Walter",
+                "Aldana Cruceño",
+                "Pedro Rojo",
+                "Luciano Gigena",
+                "Marcelo Ramírez",
+                "Santillan Javier",
+                "Myriam Ribba",
+                "Carreras Romina",
+                "Emiliano Romero"
+            ]
+        },
+        {
+            "espacios": ["Física"],
+            "turno": "MAÑANA",
+            "mesa": "",
+            "fecha": "Viernes 26",
+            "hora": "9:30",
+            "docentes": ["Gloria Gazzia", "Maldonado Evelyn", "Paola Ramírez", "Villarreal Candela", "Aguirre Darío"]
+        },
+        {
+            "espacios": ["Educación Artística:", "Artes Visuales", "Música", "Teatro"],
+            "turno": "MAÑANA",
+            "mesa": "",
+            "fecha": "Viernes 26",
+            "hora": "10:30",
+            "docentes": ["Mariela Nievas", "Melisa Ochoa", "Vanesa Oliva", "Emanuel Pérez", "Bonel María Elena"]
+        },
+        {
+            "espacios": [
+                "Cs. SS. Historia",
+                "Historia",
+                "Formación Para La Vida y el Trabajo",
+                "Ciudadanía y Participación",
+                "Recursos Humanos",
+                "Ciudadanía y Política"
+            ],
+            "turno": "MAÑANA",
+            "mesa": "",
+            "fecha": "Viernes 26",
+            "hora": "10:30",
+            "docentes": [
+                "Melisa Sosa",
+                "Olga Bonino",
+                "Myriam Ribba",
+                "Yanina Heredia",
+                "Marisa Sappia",
+                "Sosa Melisa",
+                "Farías Luciana",
+                "Oviedo Victoria"
+            ]
+        },
+        {
+            "espacios": ["Lengua Extranjera Inglés", "Inglés", "Inglés Técnico"],
+            "turno": "TARDE",
+            "mesa": "",
+            "fecha": "Viernes 26",
+            "hora": "13:30",
+            "docentes": ["Bustos Carlos", "Elizabeth Suarez", "Agustín Karim", "Bibiana Trescher"]
+        },
+        {
+            "espacios": ["Dibujo Técnico", "Taller Laboratorio", "Educación Tecnológica"],
+            "turno": "TARDE",
+            "mesa": "",
+            "fecha": "Viernes 26",
+            "hora": "15:00",
+            "docentes": [
+                "Quinteros Belén",
+                "Mario Tomassini",
+                "Lucas Comes Penalva",
+                "Gabriel Zelada",
+                "Pablo Roveres",
+                "Pitetti Pablo",
+                "Sappia Javier"
+            ]
+        }
+    ]
+}

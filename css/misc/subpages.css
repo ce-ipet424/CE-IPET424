@@ -3,21 +3,21 @@
 ========================================================================== */
 
 :root {
-    --fs-sp-hero: clamp(var(--fs-xl), 4vw, 2.85rem);
-    --fs-sp-title: clamp(1.35rem, 2.5vw, 1.9rem);
-    --space-sp-card-y: 1.25rem;
-    --space-sp-card-x: 1.35rem;
-    --radius-sp-pill: 999px;
+    --fs-subpage-hero: clamp(var(--fs-xl), 4vw, 2.85rem);
+    --fs-subpage-title: clamp(1.35rem, 2.5vw, 1.9rem);
+    --space-subpage-card-y: 1.25rem;
+    --space-subpage-card-x: 1.35rem;
+    --radius-subpage-pill: 999px;
 }
 
-.sp-main {
+.subpage-main {
     display: flex;
     flex-direction: column;
     gap: var(--space-md);
 }
 
 /* --- Pills y encabezados (Base) --- */
-.sp-corner-badge {
+.subpage-corner-badge {
     display: inline-flex;
     position: absolute;
     top: var(--space-sm);
@@ -26,7 +26,7 @@
     padding: var(--space-2xs) var(--space-xs);
     gap: var(--space-2xs);
     border: 1px solid var(--border-widget);
-    border-radius: var(--radius-sp-pill);
+    border-radius: var(--radius-subpage-pill);
     backdrop-filter: blur(6px);
     background: var(--bg-widget);
     color: var(--text-widget);
@@ -36,13 +36,13 @@
     text-transform: uppercase;
 }
 
-.sp-inline-pill {
+.subpage-inline-pill {
     display: inline-flex;
     align-items: center;
     padding: var(--space-2xs) var(--space-xs);
     gap: var(--space-2xs);
     border: 1px solid var(--border-widget);
-    border-radius: var(--radius-sp-pill);
+    border-radius: var(--radius-subpage-pill);
     background: var(--bg-widget);
     color: var(--text-widget);
     font-weight: 700;
@@ -51,27 +51,27 @@
     text-transform: uppercase;
 }
 
-.sp-hero-card {
+.subpage-hero-card {
     position: relative;
 }
 
-.sp-hero-title {
+.subpage-hero-title {
     margin: 0;
     margin-top: var(--space-sm);
-    font-size: var(--fs-sp-hero);
+    font-size: var(--fs-subpage-hero);
     line-height: var(--lh-tight);
     letter-spacing: -0.02em;
 }
 
-.sp-block-title {
+.subpage-block-title {
     margin: 0;
     margin-top: var(--space-xs);
-    font-size: var(--fs-sp-title);
+    font-size: var(--fs-subpage-title);
     line-height: var(--lh-tight);
 }
 
 /* --- Mascota flotante e inline (Base) --- */
-.sp-mascot-float {
+.subpage-mascot-float {
     display: block;
     width: clamp(88px, 12vw, 130px);
     height: auto;
@@ -80,7 +80,7 @@
 }
 
 @media (hover: hover) {
-    .sp-mascot-float:hover {
+    .subpage-mascot-float:hover {
         transform: scale(1.08) rotate(-4deg);
     }
 }
@@ -95,7 +95,7 @@
     }
 }
 
-.sp-mascot-inline {
+.subpage-mascot-inline {
     display: inline-flex;
     align-items: center;
     padding: var(--space-xs) var(--space-sm);
@@ -106,7 +106,7 @@
 }
 
 /* --- Tarjeta base de subpáginas (Base) --- */
-.sp-card {
+.subpage-card {
     display: flex;
     position: relative;
     flex-direction: column;
@@ -118,16 +118,16 @@
 }
 
 @media (hover: hover) {
-    .sp-card:hover {
+    .subpage-card:hover {
         transform: translateY(-4px);
     }
 }
 
 /* --- Filas, contenedores y utilidades (Base) --- */
-.sp-hero-split,
-.sp-news-hero-row,
-.sp-dates-hero,
-.sp-legal-top-row {
+.subpage-hero-split,
+.subpage-news-hero-row,
+.subpage-dates-hero,
+.subpage-legal-top-row {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -135,31 +135,31 @@
     gap: var(--space-md);
 }
 
-.sp-frame-box {
+.subpage-frame-box {
     margin-top: var(--space-sm);
     overflow: hidden;
     border-radius: var(--radius-sm);
 }
 
-.sp-action-row,
-.sp-stack-tags {
+.subpage-action-row,
+.subpage-stack-tags {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: var(--space-xs);
 }
 
-.sp-wide-card,
-.sp-legal-wide {
+.subpage-wide-card,
+.subpage-legal-wide {
     grid-column: 1 / -1;
 }
 
-.sp-date-pill-big {
+.subpage-date-pill-big {
     font-weight: 800;
     font-size: var(--fs-lg);
     line-height: var(--lh-tight);
 }
 
-.sp-lab-mascot-bar {
+.subpage-lab-mascot-bar {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -173,18 +173,18 @@
 }
 
 /* --- Grillas de secciones (Base en 1 columna para móvil/base) --- */
-.sp-news-grid,
-.sp-dates-strip,
-.sp-legal-grid,
-.sp-lab-grid,
-.sp-compact-grid {
+.subpage-news-grid,
+.subpage-dates-strip,
+.subpage-legal-grid,
+.subpage-lab-grid,
+.subpage-compact-grid {
     display: grid;
     grid-template-columns: 1fr;
     margin-top: var(--space-sm);
     gap: var(--space-sm);
 }
 
-.sp-news-featured {
+.subpage-news-featured {
     grid-row: auto;
     justify-content: flex-start;
     gap: var(--space-sm);
@@ -216,52 +216,51 @@
     SUBPÁGINAS MODERNAS COMPARTIDAS — PC (>= 1024px)
 ========================================================================== */
 @media (min-width: 1024px) {
-    .sp-hero-split,
-    .sp-news-hero-row,
-    .sp-dates-hero {
+    .subpage-hero-split,
+    .subpage-news-hero-row,
+    .subpage-dates-hero {
         flex-direction: row;
         align-items: center;
     }
-    .sp-legal-top-row {
+    .subpage-legal-top-row {
         flex-direction: row;
         align-items: flex-start;
     }
-    .sp-news-grid {
+    .subpage-news-grid {
         grid-template-columns: 1.4fr 1fr;
     }
-    .sp-news-featured {
+    .subpage-news-featured {
         grid-row: span 2;
     }
-    .sp-dates-strip {
+    .subpage-dates-strip {
         grid-template-columns: 1.2fr 0.9fr 0.9fr;
     }
-    .sp-legal-grid {
+    .subpage-legal-grid {
         grid-template-columns: 0.9fr 1.1fr;
     }
-    .sp-lab-grid {
+    .subpage-lab-grid {
         grid-template-columns: 1fr 1.2fr;
     }
-    .sp-compact-grid {
+    .subpage-compact-grid {
         grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
     }
 }
 
 /* Evita que una tarjeta en CSS Grid/Flex se ensanche por su hijo */
 .grid-cards > .subsection-card,
-.download-card.sp-card {
+.download-card.subpage-card {
     display: flex;
     flex-direction: column;
     min-width: 0;
-    min-height: 290px;
     overflow: hidden;
 }
 
-.download-card.sp-card > h3 {
+.download-card.subpage-card > h3 {
     margin-top: 0;
 }
 
-.download-card.sp-card > .media-buttons,
-.download-card.sp-card > .download-button {
+.download-card.subpage-card > .media-buttons,
+.download-card.subpage-card > .download-button {
     margin-top: auto;
 }
 .resource-preview {

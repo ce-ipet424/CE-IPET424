@@ -67,8 +67,6 @@ body.colorblind-mode {
     /* LINK */
     --link: var(--naranja1-dalt);
     --link-hover: var(--blanco-dalt);
-    /* BARRA DE PROGRESO */
-    --progress-bar: var(--naranja1-dalt);
     /* TARJETAS */
     --bg-section-card: linear-gradient(90deg, var(--negro5-dalt) 0%, var(--negro2-dalt) 100%);
     --text-section-card: var(--blanco-dalt);
