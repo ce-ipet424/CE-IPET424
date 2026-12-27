@@ -44,7 +44,7 @@ OTROS
 - Se renombraron las clases con sp- a subpage-
 - Se actualizó `humans.txt`
 
-## v0.62.1-alpha (26/12/26)
+### v0.62.1-alpha (27/12/26)
 
 - Nuevo archivo `docs/CHANGELOG-ALPHA.md` el cual de momento contiene todas las versiones anteriores a la 0.40 (movidas desde aquí), y que en un futuro contendrá todas las versiones de la fase Alpha, una vez terminada.
 - Nuevo archivo `docs/CHANGELOG-BETA.md`, vacío de momento (para la futura fase Beta)
@@ -52,6 +52,13 @@ OTROS
 - Además, se actualizó el link a Decap CMS para inlcuir todas las versiones a partir de la 3.0.0 en lugar de una versión fija
 - Se actualizó `ARCHITECTURE.md` y `MILESTONES.md`
 - Se actualizó la fecha de `sitemap.xml` a 2026-12-27
+
+### v0.62.2-alpha (27/12/26)
+
+- Se amplió y actualizó el `README.md` con los cambios y funciones más recientes (desde la 0.50-alpha aprox)
+- Se corrigieron las rutas de la fuente de texto Lora en `fonts.css`
+- Se corrigió la fecha provisional de lanzamiento en `ROADMAP.md`
+- Se actualizó `humans.txt`
 
 ---
 
