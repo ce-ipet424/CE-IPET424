@@ -442,6 +442,9 @@
     width: 100%;
     transition: border-color 0.2s ease;
 }
+.modal-search-input:focus {
+    box-shadow: none !important;
+}
 .modal-search-results {
     display: flex;
     flex-direction: column;

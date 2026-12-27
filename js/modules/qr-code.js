@@ -195,8 +195,8 @@ export function initQr() {
     }
 
     function applyColorButton(buttonId, color) {
-        const btn = document.getElementById(buttonId);
-        if (btn) btn.style.backgroundColor = color;
+        const button = document.getElementById(buttonId);
+        if (button) button.style.backgroundColor = color;
     }
 
     function applyPrefsToControls(prefs) {

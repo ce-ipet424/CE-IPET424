@@ -21,7 +21,7 @@
     opacity: 0;
 }
 .loader-screen-content {
-    padding: var(--space-xl);
+    padding: var(--space-md);
     color: var(--text-loader-screen);
     text-align: center;
 }

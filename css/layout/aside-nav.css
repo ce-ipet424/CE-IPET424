@@ -130,7 +130,8 @@
 }
 
 .nav-aside-subpage-list .nav-menu-link {
-    display: block;
+    display: inline-block;
+    width: fit-content;
     background: transparent;
     text-align: left;
 }

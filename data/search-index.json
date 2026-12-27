@@ -62,15 +62,52 @@
             "profesores",
             "docentes",
             "fechas",
-            "previas"
+            "previas",
+            "cronograma"
+        ]
+    },
+    {
+        "title": "Coloquios (por curso)",
+        "type": "Sección",
+        "url": "/examenes-coloquios.html?vista=coloquios",
+        "description": "Grilla de coloquios organizada por curso, día, horario, materia y docente.",
+        "keywords": [
+            "coloquios",
+            "coloquio",
+            "curso",
+            "cursos",
+            "grilla",
+            "febrero",
+            "examenes",
+            "materias",
+            "profes",
+            "docentes"
+        ]
+    },
+    {
+        "title": "Exámenes Generales",
+        "type": "Sección",
+        "url": "/examenes-coloquios.html?vista=examenes",
+        "description": "Tabla general de mesas de exámenes filtrable por turno, fecha, materia o docente.",
+        "keywords": [
+            "examenes",
+            "examenes generales",
+            "mesas",
+            "mesa",
+            "turno",
+            "previas",
+            "libres",
+            "febrero",
+            "docentes",
+            "profes"
         ]
     },
     {
         "title": "Recursos Útiles",
         "type": "Página",
         "url": "/recursos.html",
-        "description": "Mapas, archivos y documentos descargables.",
-        "keywords": ["recursos", "mapas", "archivos", "descargas", "banderas"]
+        "description": "Mapas, escudos, banderas, audios y documentos descargables.",
+        "keywords": ["recursos", "mapas", "escudos", "archivos", "descargas", "banderas", "himnos"]
     },
     {
         "title": "Herramientas Estudiantiles",
@@ -199,6 +236,123 @@
         "isPdf": true,
         "description": "Formulario de solicitud de matrícula escolar (disponible en Trámites).",
         "keywords": ["solicitud", "matricula", "inscripcion", "ingreso", "pdf", "tramites"]
+    },
+    {
+        "title": "Himno Nacional Argentino (Letra)",
+        "type": "PDF / Patria",
+        "url": "/assets/docs/patria/himno-nacional-letra.pdf",
+        "isPdf": true,
+        "description": "Letra oficial del Himno Nacional Argentino en PDF.",
+        "keywords": ["himno", "nacional", "argentino", "letra", "patria", "pdf", "recursos"]
+    },
+    {
+        "title": "Marcha de San Lorenzo (Letra)",
+        "type": "PDF / Patria",
+        "url": "/assets/docs/patria/marcha-san-lorenzo-letra.pdf",
+        "isPdf": true,
+        "description": "Letra de la Marcha de San Lorenzo en PDF.",
+        "keywords": ["marcha", "san lorenzo", "san martin", "letra", "patria", "pdf", "recursos"]
+    },
+    {
+        "title": "Canción a la Bandera - Aurora (Letra)",
+        "type": "PDF / Patria",
+        "url": "/assets/docs/patria/aurora-letra.pdf",
+        "isPdf": true,
+        "description": "Letra de Aurora para actos e izamiento en PDF.",
+        "keywords": ["aurora", "cancion a la bandera", "izamiento", "letra", "patria", "pdf", "recursos"]
+    },
+    {
+        "title": "Himno Nacional Argentino (Audio)",
+        "type": "Audio / Patria",
+        "url": "/assets/audio/music/himno-nacional.mp3",
+        "description": "Versión oficial completa en MP3 (disponible en Recursos).",
+        "keywords": ["himno", "audio", "mp3", "musica", "patria", "recursos"]
+    },
+    {
+        "title": "Marcha de San Lorenzo (Audio)",
+        "type": "Audio / Patria",
+        "url": "/assets/audio/music/marcha-san-lorenzo.mp3",
+        "description": "Pista de audio de la Marcha de San Lorenzo (disponible en Recursos).",
+        "keywords": ["marcha", "san lorenzo", "audio", "mp3", "musica", "recursos"]
+    },
+    {
+        "title": "Canción a la Bandera - Aurora (Audio)",
+        "type": "Audio / Patria",
+        "url": "/assets/audio/music/aurora.mp3",
+        "description": "Interpretación para izamiento en MP3 (disponible en Recursos).",
+        "keywords": ["aurora", "bandera", "audio", "mp3", "musica", "recursos"]
+    },
+    {
+        "title": "Bandera de la República Argentina",
+        "type": "Imagen / Bandera",
+        "url": "/assets/img/resources/flags/bandera-argentina.svg",
+        "isMedia": true,
+        "description": "Diseño vectorial oficial para actos y trabajos prácticos.",
+        "keywords": ["bandera", "argentina", "svg", "patria", "recursos", "imagen"]
+    },
+    {
+        "title": "Bandera de la Provincia de Córdoba",
+        "type": "Imagen / Bandera",
+        "url": "/assets/img/resources/flags/bandera-cordoba.svg",
+        "isMedia": true,
+        "description": "Diseño oficial de la Provincia de Córdoba.",
+        "keywords": ["bandera", "cordoba", "provincia", "svg", "recursos", "imagen"]
+    },
+    {
+        "title": "Bandera de la Ciudad de Villa Dolores",
+        "type": "Imagen / Bandera",
+        "url": "/assets/img/resources/flags/bandera-vd.png",
+        "isMedia": true,
+        "description": "Símbolo oficial de Villa Dolores.",
+        "keywords": ["bandera", "villa dolores", "vd", "ciudad", "png", "recursos", "imagen"]
+    },
+    {
+        "title": "Escudo Nacional Argentino",
+        "type": "Imagen / Escudo",
+        "url": "/assets/img/resources/emblem/escudo-argentina.svg",
+        "isMedia": true,
+        "description": "Emblema vectorizado limpio para portadas y trabajos.",
+        "keywords": ["escudo", "argentina", "nacional", "svg", "recursos", "imagen"]
+    },
+    {
+        "title": "Escudo de Córdoba",
+        "type": "Imagen / Escudo",
+        "url": "/assets/img/resources/emblem/escudo-cordoba.svg",
+        "isMedia": true,
+        "description": "Escudo provincial en formato vectorial.",
+        "keywords": ["escudo", "cordoba", "provincia", "svg", "recursos", "imagen"]
+    },
+    {
+        "title": "Escudo de Villa Dolores",
+        "type": "Imagen / Escudo",
+        "url": "/assets/img/resources/emblem/escudo-vd.png",
+        "isMedia": true,
+        "description": "Emblema municipal para consulta y presentaciones.",
+        "keywords": ["escudo", "villa dolores", "vd", "municipal", "png", "recursos", "imagen"]
+    },
+    {
+        "title": "Escudo del IPET N° 424",
+        "type": "Imagen / Escudo",
+        "url": "/assets/img/logos/escudo.png",
+        "isMedia": true,
+        "description": "Logotipo institucional oficial para portadas de trabajos.",
+        "keywords": ["escudo", "ipet", "ipet 424", "institucional", "png", "recursos", "imagen"]
+    },
+    {
+        "title": "Mapa Político de la República Argentina",
+        "type": "Imagen / Mapa",
+        "url": "/assets/img/resources/maps/mapa-arg.svg",
+        "isMedia": true,
+        "description": "Mapa vectorial listo para imprimir o editar.",
+        "keywords": ["mapa", "argentina", "politico", "geografia", "svg", "recursos", "imagen"]
+    },
+    {
+        "title": "Mapa Político de la Provincia de Córdoba",
+        "type": "Imagen / Mapa",
+        "url": "/assets/img/resources/maps/mapa-cordoba.svg",
+        "isMedia": true,
+        "description": "Mapa provincial para geografía y actividades escolares.",
+        "keywords": ["mapa", "cordoba", "provincia", "geografia", "svg", "recursos", "imagen"]
     },
     {
         "title": "Términos y Condiciones",

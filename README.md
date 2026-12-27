@@ -28,7 +28,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                 |
 | :-------------------------- | :---------------------- |
-| Versión actual              | 0.61-alpha (24/12/2026) |
+| Versión actual              | 0.62-alpha (26/12/2026) |
 | Inicio del desarrollo       | 7 de agosto de 2026     |
 | Lanzamiento previsto (v1.0) | 23 de marzo de 2027     |
 | Fase                        | Alpha                   |
@@ -142,7 +142,7 @@ El árbol completo, con la función de cada archivo, está en [docs/ARCHITECTURE
 
 El número de versión sigue un esquema semántico adaptado a la fase alpha. Un cambio grande sube el número del medio (0.47.0 a 0.48.0) y un arreglo sube el último número (0.48.2 a 0.48.3). La versión vigente se lee desde `data/version.json`, y el historial completo está en [CHANGELOG.md](/CHANGELOG.md).
 
-La última versión, 0.61-alpha, agregó un visor multimedia, agregó recursos útiles y un manifest.json.
+La última versión, 0.62-alpha, agregó un módulo para visualizar exámenes y coloquios, cambió el fondo del body en celular, oscureció el fondo del body en pc e hizo cambios en los gradientes.
 
 ## Datos personales
 

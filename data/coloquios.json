@@ -1,0 +1,592 @@
+{
+    "periodo": "Coloquios Febrero 2027 (22 al 26 de febrero de 2027)",
+    "cursos": {
+        "1_A": {
+            "year": "1° Año \"A\" (1° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22/02/27",
+                    "materias": [
+                        { "materia": "Lengua", "horario": "9:30", "profesor": "SAPPIA MARISA" },
+                        { "materia": "Inglés", "horario": "11:00", "profesor": "AGUSTIN KARIM" },
+                        { "materia": "Ed. Física", "horario": "13:30", "profesor": "BARRIONUEVO C." }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23/02/27",
+                    "materias": [
+                        { "materia": "Artes visuales", "horario": "8:00", "profesor": "OCHOA MELISA" },
+                        { "materia": "Geografía", "horario": "10:10", "profesor": "GONZALEZ JORGE" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24/02/27",
+                    "materias": [{ "materia": "Matemática", "horario": "8:00", "profesor": "SOSA ROMINA" }]
+                },
+                {
+                    "dia": "JUEVES 25/02/27",
+                    "materias": [{ "materia": "Física", "horario": "8:40", "profesor": "GAZZIA GLORIA" }]
+                },
+                {
+                    "dia": "VIERNES 26/02/27",
+                    "materias": [
+                        { "materia": "Biología", "horario": "8:00", "profesor": "ALTAMIRANO SANDRA" },
+                        { "materia": "Ciudadanía Y Participación", "horario": "11:00", "profesor": "BONINO OLGA" }
+                    ]
+                }
+            ]
+        },
+        "1_B": {
+            "year": "1° Año \"B\" (1° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22/02/27",
+                    "materias": [
+                        { "materia": "Geografía", "horario": "13:30", "profesor": "GARAY YAMILE" },
+                        { "materia": "Lengua", "horario": "15:40", "profesor": "CARRERAS VALENTINA" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23/02/27",
+                    "materias": [
+                        { "materia": "Artes visuales", "horario": "13:30", "profesor": "NIEVAS MARIELA" },
+                        { "materia": "Matemática", "horario": "15:40", "profesor": "GAZZIA G." }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24/02/27",
+                    "materias": [
+                        { "materia": "Ed. Física", "horario": "11:10", "profesor": "BARRIONUEVO CYNTHIA" },
+                        { "materia": "Biología", "horario": "16:30", "profesor": "ALTAMIRANO S." }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25/02/27",
+                    "materias": [
+                        { "materia": "Inglés", "horario": "13:30", "profesor": "ZARATE VIVIANA" },
+                        {
+                            "materia": "Ciudadanía Y Participación",
+                            "horario": "16:30",
+                            "profesor": "OVIEDO VICTORIA"
+                        }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26/02/27",
+                    "materias": [{ "materia": "Física", "horario": "16:30", "profesor": "AGUIRRE DARIO" }]
+                }
+            ]
+        },
+        "2_A": {
+            "year": "2° Año \"A\" (1° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22/02/27",
+                    "materias": [
+                        { "materia": "Ciudadanía y Participación", "horario": "8:00", "profesor": "Bonino Olga" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23/02/27",
+                    "materias": [
+                        { "materia": "Historia", "horario": "8:00", "profesor": "Sosa Melisa" },
+                        { "materia": "Inglés", "horario": "9:30", "profesor": "Suarez Elizabeth" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24/02/27",
+                    "materias": [
+                        { "materia": "Química", "horario": "8:00", "profesor": "Torres Lourdes" },
+                        { "materia": "Matemática", "horario": "10:10", "profesor": "Sosa Romina" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25/02/27",
+                    "materias": [{ "materia": "Lengua", "horario": "9:30", "profesor": "Ligorria Silvia" }]
+                },
+                {
+                    "dia": "VIERNES 26/02/27",
+                    "materias": [
+                        { "materia": "Biología", "horario": "8:00", "profesor": "Torres Lourdes" },
+                        {
+                            "materia": "Música / Ed. Física",
+                            "horario": "10:10",
+                            "profesor": "Oliva Vanesa / Molfa Marita"
+                        }
+                    ]
+                }
+            ]
+        },
+        "2_B": {
+            "year": "2° Año \"B\" (1° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22/02/27",
+                    "materias": [
+                        { "materia": "Ed. Física", "horario": "11:00", "profesor": "CONTRERA PABLO" },
+                        { "materia": "Biología", "horario": "13:30", "profesor": "ALTAMIRANO SANDRA" },
+                        { "materia": "Matemática", "horario": "15:00", "profesor": "SOSENA FACUNDO" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23/02/27",
+                    "materias": [
+                        { "materia": "Inglés", "horario": "13:30", "profesor": "ZARATE VIVIANA" },
+                        { "materia": "Lengua", "horario": "15:40", "profesor": "DAMBOLENA ROCIO" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24/02/27",
+                    "materias": [
+                        { "materia": "Historia", "horario": "15:40", "profesor": "OVIEDO VICTORIA" },
+                        { "materia": "Química", "horario": "17:10", "profesor": "BEQUIS LORENA" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25/02/27",
+                    "materias": [
+                        { "materia": "Música", "horario": "13:30", "profesor": "PEREZ EMANUEL" },
+                        { "materia": "Ciudadanía Y Participación", "horario": "17:10", "profesor": "SAPPIA MARISA" }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26/02/27",
+                    "materias": [{ "materia": "-", "horario": "-", "profesor": "-" }]
+                }
+            ]
+        },
+        "3_A": {
+            "year": "3° Año \"A\" (1° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22/02/27",
+                    "materias": [
+                        { "materia": "Matemática", "horario": "10:10", "profesor": "GÓMEZ LAURA" },
+                        { "materia": "UTP", "horario": "14:10", "profesor": "SAPPIA JAVIER / TOMASSINI M." }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23/02/27",
+                    "materias": [
+                        {
+                            "materia": "Formación para la Vida y el Trabajo",
+                            "horario": "8:00",
+                            "profesor": "RIBBA MIRIAM"
+                        },
+                        { "materia": "Geografía", "horario": "9:30", "profesor": "CEBALLES ANDREA" },
+                        { "materia": "Artes visuales", "horario": "11:00", "profesor": "NIEVAS V." }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24/02/27",
+                    "materias": [
+                        { "materia": "Lengua", "horario": "8:00", "profesor": "LIGORRIA SILVIA" },
+                        { "materia": "Química", "horario": "11:00", "profesor": "VILLARREAL C." }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25/02/27",
+                    "materias": [
+                        { "materia": "Inglés", "horario": "8:00", "profesor": "ALASSIA L." },
+                        { "materia": "Física", "horario": "11:00", "profesor": "VILLARREAL CANDELA" }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26/02/27",
+                    "materias": [{ "materia": "Historia", "horario": "10:10 a 11:40", "profesor": "SOSA MELISA" }]
+                }
+            ]
+        },
+        "3_B": {
+            "year": "3° Año \"B\" (1° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22/02/27",
+                    "materias": [
+                        { "materia": "UTP", "horario": "10:10", "profesor": "PITETTI P. / ALBORNOZ LAURA" },
+                        { "materia": "Inglés", "horario": "15:40", "profesor": "ESCUDERO R." },
+                        { "materia": "Química", "horario": "17:10", "profesor": "BEQUIS L." }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23/02/27",
+                    "materias": [
+                        { "materia": "Matemática", "horario": "13:30", "profesor": "GOMEZ LAURA" },
+                        { "materia": "Geografía", "horario": "15:00", "profesor": "ALTAMIRANO" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24/02/27",
+                    "materias": [
+                        { "materia": "FVT", "horario": "13:30", "profesor": "SOSA MELISA" },
+                        { "materia": "Física", "horario": "15:00", "profesor": "MALDONADO EVELYN" },
+                        { "materia": "Historia", "horario": "16:30", "profesor": "SOSA M." }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25/02/27",
+                    "materias": [
+                        { "materia": "Ed. Art. Artes Visuales", "horario": "13:30", "profesor": "NIEVAS M." },
+                        { "materia": "Lengua", "horario": "16:30", "profesor": "DAMBOLENA R." }
+                    ]
+                }
+            ]
+        },
+        "4_A": {
+            "year": "4° Año \"A\" (2° Ciclo)",
+            "turno": "Mañana / Tarde",
+            "dias": [
+                {
+                    "dia": "LUNES 22",
+                    "materias": [
+                        { "materia": "LENGUA Y LITERATURA", "horario": "8:00", "profesor": "Sappia Marisa" },
+                        { "materia": "MATEMÁTICA", "horario": "9:30", "profesor": "Ramírez Paola" },
+                        { "materia": "INGLÉS", "horario": "13:30", "profesor": "Zárate Viviana" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23",
+                    "materias": [
+                        { "materia": "GEOGRAFÍA", "horario": "9:30", "profesor": "Garay Yamile" },
+                        { "materia": "QUÍMICA", "horario": "15:00", "profesor": "Villarreal Candela" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24",
+                    "materias": [
+                        { "materia": "HISTORIA", "horario": "8:00", "profesor": "Sosa Melisa" },
+                        { "materia": "FÍSICA", "horario": "11:00", "profesor": "Ramírez Paola" },
+                        { "materia": "LAB. SIST. OPERATIVOS", "horario": "13:30", "profesor": "Prigent Franco" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25",
+                    "materias": [
+                        { "materia": "LAB. APLIC. I", "horario": "8:00", "profesor": "Guzmán Ivana" },
+                        { "materia": "INTROD. A LA PROGRAMACIÓN", "horario": "11:00", "profesor": "Gigena Luciano" },
+                        { "materia": "EDUC. FÍSICA", "horario": "13:30", "profesor": "Barrionuevo Cynthia" }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26",
+                    "materias": [
+                        { "materia": "ARTES VISUALES", "horario": "9:30", "profesor": "Ochoa Melisa" },
+                        { "materia": "BIOLOGÍA", "horario": "11:00", "profesor": "Bequis Lorena" }
+                    ]
+                }
+            ]
+        },
+        "4_B": {
+            "year": "4° Año \"B\" (2° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22",
+                    "materias": [
+                        { "materia": "BIOLOGÍA", "horario": "11:00", "profesor": "Altamirano Sandra" },
+                        { "materia": "INGLÉS", "horario": "14:20", "profesor": "Bustos Carlos" },
+                        { "materia": "FÍSICA", "horario": "15:50", "profesor": "Gazzia Gloria" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23",
+                    "materias": [
+                        { "materia": "LÓGICA MATEMÁTICA", "horario": "11:00", "profesor": "Escudero Fátima" },
+                        { "materia": "LENGUA", "horario": "13:00", "profesor": "Dambolena Rocío" },
+                        { "materia": "QUÍMICA", "horario": "15:10", "profesor": "Rinaldi Pablo" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24",
+                    "materias": [
+                        { "materia": "PROGRAMACIÓN I", "horario": "9:30", "profesor": "Melián Walter" },
+                        { "materia": "GEOGRAFÍA", "horario": "15:10", "profesor": "Gómez Mariana" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25",
+                    "materias": [
+                        { "materia": "INF. APLICADA I", "horario": "11:00", "profesor": "Prigent Franco" },
+                        { "materia": "MATEMÁTICA", "horario": "13:00", "profesor": "Escudero Fátima" },
+                        { "materia": "ED. ARTÍSTICA: ARTES VISUALES", "horario": "15:10", "profesor": "Ochoa Melisa" }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26",
+                    "materias": [{ "materia": "HISTORIA", "horario": "14:20", "profesor": "Oviedo Victoria" }]
+                }
+            ]
+        },
+        "5_A": {
+            "year": "5° Año \"A\" (2° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22",
+                    "materias": [
+                        { "materia": "SIST. Y ORGANIZACIONES", "horario": "9:30", "profesor": "Carreras Romina" },
+                        { "materia": "FÍSICA", "horario": "13:30", "profesor": "Gazzia Gloria" },
+                        { "materia": "LENGUA", "horario": "15:40", "profesor": "Ligorria Silvia" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23",
+                    "materias": [
+                        { "materia": "HISTORIA", "horario": "8:00", "profesor": "Sappia Marisa" },
+                        { "materia": "LAB. DE HARDWARE", "horario": "10:10", "profesor": "Ozan Anahí" },
+                        { "materia": "GEOGRAFÍA", "horario": "13:30", "profesor": "Altamirano Valeria" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24",
+                    "materias": [
+                        { "materia": "GESTIÓN DE DATOS", "horario": "9:30", "profesor": "Cruceño Aldana" },
+                        { "materia": "EDUC. FÍSICA", "horario": "13:30", "profesor": "Gómez Natalia" },
+                        { "materia": "INGLÉS", "horario": "15:40", "profesor": "Trescher Bibiana" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25",
+                    "materias": [
+                        { "materia": "MATEMÁTICA", "horario": "11:00", "profesor": "Sosa Romina" },
+                        { "materia": "QUÍMICA", "horario": "13:30", "profesor": "Bequis Lorena" }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26",
+                    "materias": [
+                        { "materia": "EDUC. ARTÍSTICA: MÚSICA", "horario": "13:30", "profesor": "Oliva Vanesa" },
+                        { "materia": "PSICOLOGÍA", "horario": "15:00", "profesor": "Urquiza Rosana" }
+                    ]
+                }
+            ]
+        },
+        "5_B": {
+            "year": "5° Año \"B\" (2° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22",
+                    "materias": [
+                        { "materia": "INFORMÁTICA II", "horario": "9:30", "profesor": "Prigent Franco" },
+                        { "materia": "MATEMÁTICA", "horario": "13:00", "profesor": "Sosa Romina" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23",
+                    "materias": [
+                        { "materia": "PROGRAMACIÓN II", "horario": "9:30", "profesor": "Berezosky Miguel" },
+                        { "materia": "PSICOLOGÍA", "horario": "11:40", "profesor": "Palacios Lucero Belén" },
+                        { "materia": "GEOGRAFÍA", "horario": "14:20", "profesor": "González Jorge" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24",
+                    "materias": [
+                        { "materia": "SIST. DE INFORMACIÓN", "horario": "10:10", "profesor": "Gigena Luciano" },
+                        { "materia": "LENGUA", "horario": "11:40", "profesor": "Dambolena Rocío" },
+                        { "materia": "QUÍMICA", "horario": "14:20", "profesor": "Rinaldi Pablo" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25",
+                    "materias": [
+                        { "materia": "FÍSICA", "horario": "14:20", "profesor": "Caldarelli Joana" },
+                        { "materia": "EDUC. ARTÍSTICA: MÚSICA", "horario": "15:50", "profesor": "Pérez Emanuel" }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26",
+                    "materias": [
+                        { "materia": "HISTORIA", "horario": "11:40", "profesor": "Oviedo Victoria" },
+                        { "materia": "INGLÉS", "horario": "14:20", "profesor": "Bustos Carlos" }
+                    ]
+                }
+            ]
+        },
+        "6_A": {
+            "year": "6° Año \"A\" (2° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22",
+                    "materias": [
+                        { "materia": "RECURSOS HUMANOS", "horario": "8:00", "profesor": "Farías Luciana" },
+                        { "materia": "CIUDADANÍA Y POLÍTICA", "horario": "13:30", "profesor": "Bonino Olga" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23",
+                    "materias": [
+                        { "materia": "LAB. DE PROGRAMACIÓN", "horario": "8:00", "profesor": "Cruceño Aldana" },
+                        { "materia": "LAB. DE APLICACIONES II", "horario": "11:00", "profesor": "Prigent Franco" },
+                        { "materia": "ED. ARTÍSTICA: TEATRO", "horario": "14:10", "profesor": "Bonel María Elena" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24",
+                    "materias": [
+                        { "materia": "ANÁLISIS MATEMÁTICO", "horario": "8:00", "profesor": "Oviedo Lucas" },
+                        { "materia": "FILOSOFÍA", "horario": "13:30", "profesor": "Formini Martín" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25",
+                    "materias": [
+                        {
+                            "materia": "ECONOMÍA Y GEST. DE LA PROD. INDUST.",
+                            "horario": "9:30",
+                            "profesor": "Ribba Myriam"
+                        },
+                        { "materia": "BASE DE DATOS", "horario": "12:20", "profesor": "Guzmán Ivana" }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26",
+                    "materias": [
+                        { "materia": "LENGUA", "horario": "8:00", "profesor": "Sappia Marisa" },
+                        { "materia": "ESTADÍSTICA", "horario": "10:10", "profesor": "Sosa Romina" },
+                        { "materia": "INGLÉS", "horario": "12:20", "profesor": "Trescher Bibiana" },
+                        { "materia": "EDUC. FÍSICA", "horario": "14:10", "profesor": "Contrera Pablo" }
+                    ]
+                }
+            ]
+        },
+        "6_B": {
+            "year": "6° Año \"B\" (2° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22",
+                    "materias": [
+                        { "materia": "BASE DE DATOS I", "horario": "9:30", "profesor": "Gigena Luciano" },
+                        { "materia": "LENGUA", "horario": "13:00", "profesor": "Dambolena Rocío" },
+                        {
+                            "materia": "ECON. Y GEST. DE LA PROD. INDUST.",
+                            "horario": "15:10",
+                            "profesor": "Martínez Florencia"
+                        }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23",
+                    "materias": [
+                        { "materia": "SIST. Y TELECOMUNICACIONES", "horario": "9:30", "profesor": "Rojo Pedro" },
+                        { "materia": "ANÁLISIS MATEMÁTICO", "horario": "13:00", "profesor": "Ramírez Paola" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24",
+                    "materias": [
+                        { "materia": "PROGRAMACIÓN III", "horario": "13:00", "profesor": "Ramirez Marcelo" },
+                        { "materia": "ESTADÍSTICA", "horario": "14:20", "profesor": "Sosa Romina" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25",
+                    "materias": [
+                        {
+                            "materia": "ECON. Y GEST. DE LA PROD. INDUST.",
+                            "horario": "11:00",
+                            "profesor": "Martínez Florencia"
+                        },
+                        { "materia": "RECURSOS HUMANOS", "horario": "13:30", "profesor": "Farías Luciana" },
+                        { "materia": "INGLÉS", "horario": "15:10", "profesor": "Trescher Bibiana" }
+                    ]
+                },
+                {
+                    "dia": "VIERNES 26",
+                    "materias": [
+                        { "materia": "FILOSOFÍA", "horario": "11:40", "profesor": "Formini Martín" },
+                        {
+                            "materia": "EDUC. ARTÍSTICA: TEATRO",
+                            "horario": "14:20",
+                            "profesor": "Bonel María Elena"
+                        },
+                        { "materia": "CIUDADANÍA Y POLÍTICA", "horario": "15:50", "profesor": "Heredia Yanina" }
+                    ]
+                }
+            ]
+        },
+        "7_A": {
+            "year": "7° Año \"A\" (2° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22",
+                    "materias": [
+                        { "materia": "MARCO JURÍDICO", "horario": "13:30", "profesor": "Farías Luciana" },
+                        { "materia": "INST. Y MANT. DE REDES LOCALES", "horario": "15:40", "profesor": "Rojo Pedro" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23",
+                    "materias": [{ "materia": "MHMYS", "horario": "13:30", "profesor": "Prigent Franco" }]
+                },
+                {
+                    "dia": "MIÉRCOLES 24",
+                    "materias": [
+                        { "materia": "F.A.T.", "horario": "8:40", "profesor": "Ramírez Marcelo" },
+                        { "materia": "HIGIENE Y SEGURIDAD", "horario": "13:30", "profesor": "Romero Emiliano" },
+                        { "materia": "CONEXIÓN A REDES EXT.", "horario": "15:40", "profesor": "Rojo Pedro" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25",
+                    "materias": [{ "materia": "EMPRENDIMIENTO", "horario": "13:30", "profesor": "Martínez Florencia" }]
+                },
+                {
+                    "dia": "VIERNES 26",
+                    "materias": [{ "materia": "INGLÉS TÉCNICO", "horario": "15:00", "profesor": "Trescher Bibiana" }]
+                }
+            ]
+        },
+        "7_B": {
+            "year": "7° Año \"B\" (2° Ciclo)",
+            "turno": "A confirmar",
+            "dias": [
+                {
+                    "dia": "LUNES 22",
+                    "materias": [
+                        { "materia": "INGLÉS TÉCNICO", "horario": "13:30", "profesor": "Trescher Bibiana" },
+                        { "materia": "BASE DE DATOS II", "horario": "16:30", "profesor": "Ozan Anahí" }
+                    ]
+                },
+                {
+                    "dia": "MARTES 23",
+                    "materias": [
+                        { "materia": "LAB. DE INFORMÁTICA", "horario": "13:30", "profesor": "Berezosky Miguel" },
+                        { "materia": "MARCO JURÍDICO", "horario": "16:30", "profesor": "Ribba Myriam" }
+                    ]
+                },
+                {
+                    "dia": "MIÉRCOLES 24",
+                    "materias": [
+                        {
+                            "materia": "APP. DE NUEVAS TECNOLOGÍAS",
+                            "horario": "13:30",
+                            "profesor": "Docente a asignar."
+                        },
+                        { "materia": "EMPRENDIMIENTO", "horario": "15:40", "profesor": "Ribba Myriam" }
+                    ]
+                },
+                {
+                    "dia": "JUEVES 25",
+                    "materias": [{ "materia": "F.A.T.", "horario": "8:40", "profesor": "Ramírez Marcelo" }]
+                },
+                {
+                    "dia": "VIERNES 26",
+                    "materias": [
+                        { "materia": "HIGIENE Y SEGURIDAD", "horario": "13:30", "profesor": "Romero Emiliano" }
+                    ]
+                }
+            ]
+        }
+    }
+}
