@@ -104,6 +104,7 @@ CE-IPET424/
 │   ├── modules/                                # Estilos de subpáginas con lógica propia
 │   │   ├── calendar.css                            # Calendario
 │   │   ├── controls.css                            # Paneles de personalización
+│   │   ├── exams.css                               # Panel de exámenes y coloquios
 │   │   ├── home.css                                # Página principal, index
 │   │   ├── members.css                             # Grilla de integrantes
 │   │   ├── qr-code.css                             # Estilos del código QR
@@ -112,8 +113,10 @@ CE-IPET424/
 │   │   └── transcribers.js                         # Transcriptores
 │   └── styles.css                              # Punto de entrada: importa el resto de las hojas
 ├── data/                                   # Contenido del sitio en JSON
+│   ├── coloquios.json                          # Coloquios de febrero
 │   ├── days.json                               # Efemérides
 │   ├── events.json                             # Eventos (vacío)
+│   ├── exams.json                              # Exámenes generales
 │   ├── facts.json                              # Datos curiosos
 │   ├── faqs.json                               # Preguntas frecuentes (vacío)
 │   ├── holidays.json                           # Feriados
@@ -127,6 +130,8 @@ CE-IPET424/
 │   └── version.json                            # Versión y fecha, leídas por el footer
 ├── docs/                                   # Documentación del proyecto
 │   ├── ARCHITECTURE.md                         # Este archivo: estructura del proyecto
+│   ├── CHANGELOG-ALPHA.md                      # Historial de cambios (fase Alpha)
+│   ├── CHANGELOG-BETA.md                       # Historial de cambios (fase Beta)
 │   ├── CONTRIBUTING.md                         # Guía de contribución y convenciones
 │   ├── MILESTONES.md                           # Hitos en el desarrollo
 │   └── ROADMAP.md                              # Plan de versiones hasta la 1.0
@@ -167,6 +172,7 @@ CE-IPET424/
 │   │   └── version.js                              # Muestra la versión leída de version.json
 │   ├── modules/                                # Lógica de subpáginas específicas
 │   │   ├── calendar.js                             # Calendario descargable
+│   │   ├── exams.css                               # Exámenes y coloquios
 │   │   ├── home.js                                 # Interactividad del index
 │   │   ├── members.js                              # Carga y muestra a los integrantes
 │   │   ├── qr-code.js                              # Lógica del generador de QR

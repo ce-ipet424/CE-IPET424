@@ -38,19 +38,20 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 
 ## Línea de tiempo
 
-| Fecha       | Hito                                                                                                                          | Categoría   | Versión     | Verificado        |
-| :---------- | :---------------------------------------------------------------------------------------------------------------------------- | :---------- | :---------- | :---------------- |
-| 07/08/2026  | Inicio del desarrollo                                                                                                         | Versión     | 0.1-alfa    | Sí (CHANGELOG)    |
-| [PENDIENTE] | Creación del repositorio                                                                                                      | Repositorio | -           | No                |
-| 09/08/2026  | Primera versión con contenido completo                                                                                        | Versión     | 0.6-alfa    | Sí (CHANGELOG)    |
-| 11/08/2026  | Primer alojamiento en Cloudflare, con el dominio `ceipet424.juanmarodribizon.workers.dev`                                     | Hosting     | 0.7-alfa    | Sí (autor, panel) |
-| 16/08/2026  | Migración del sitio de Workers a Cloudflare Pages (`ceipet424.pages.dev`), que es la dirección actual                         | Hosting     | -           | Sí (autor, panel) |
-| 23/08/2026  | Incorporación de la licencia                                                                                                  | Licencia    | 0.17-alfa   | Sí (CHANGELOG)    |
-| 30/08/2026  | Versión principal mayor. Enlaces al repositorio y a la licencia en el footer, y primer flujo de despliegue con GitHub Actions | Versión     | 0.20-alfa   | Sí (CHANGELOG)    |
-| 04/10/2026  | Versión principal mayor. Se fija la fecha provisional de lanzamiento                                                          | Versión     | 0.30        | Sí (CHANGELOG)    |
-| 07/11/2026  | Versión principal mayor                                                                                                       | Versión     | 0.40        | Sí (CHANGELOG)    |
-| 21/11/2026  | El repositorio pasa a la organización del C.E. IPET 424                                                                       | Repositorio | 0.48.0-alfa | Sí (CHANGELOG)    |
-| 26/11/2026  | Versión principal mayor                                                                                                       | Repositorio | 0.50.0-alfa | Sí (CHANGELOG)    |
+| Fecha       | Hito                                                                                                                          | Categoría   | Versión      | Verificado        |
+| :---------- | :---------------------------------------------------------------------------------------------------------------------------- | :---------- | :----------- | :---------------- |
+| 07/08/2026  | Inicio del desarrollo                                                                                                         | Versión     | 0.1-alfa     | Sí (CHANGELOG)    |
+| [PENDIENTE] | Creación del repositorio                                                                                                      | Repositorio | -            | No                |
+| 09/08/2026  | Primera versión con contenido completo                                                                                        | Versión     | 0.6-alfa     | Sí (CHANGELOG)    |
+| 11/08/2026  | Primer alojamiento en Cloudflare, con el dominio `ceipet424.juanmarodribizon.workers.dev`                                     | Hosting     | 0.7-alfa     | Sí (autor, panel) |
+| 16/08/2026  | Migración del sitio de Workers a Cloudflare Pages (`ceipet424.pages.dev`), que es la dirección actual                         | Hosting     | -            | Sí (autor, panel) |
+| 23/08/2026  | Incorporación de la licencia                                                                                                  | Licencia    | 0.17-alfa    | Sí (CHANGELOG)    |
+| 30/08/2026  | Versión principal mayor. Enlaces al repositorio y a la licencia en el footer, y primer flujo de despliegue con GitHub Actions | Versión     | 0.20-alfa    | Sí (CHANGELOG)    |
+| 04/10/2026  | Versión principal mayor. Se fija la fecha provisional de lanzamiento                                                          | Versión     | 0.30.0-alpha | Sí (CHANGELOG)    |
+| 07/11/2026  | Versión principal mayor                                                                                                       | Versión     | 0.40.0-alpha | Sí (CHANGELOG)    |
+| 21/11/2026  | El repositorio pasa a la organización del C.E. IPET 424                                                                       | Repositorio | 0.48.0-alpha | Sí (CHANGELOG)    |
+| 26/11/2026  | Versión principal mayor                                                                                                       | Repositorio | 0.50.0-alpha | Sí (CHANGELOG)    |
+| 21/12/2026  | Versión principal mayor                                                                                                       | Repositorio | 0.60.0-alpha | Sí (CHANGELOG)    |
 
 ---
 
@@ -104,7 +105,7 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 ### 04/10/2026: Versión 0.30 y fecha provisional de lanzamiento
 
 - **Categoría:** Versión
-- **Versión:** 0.30 (Versión Principal Mayor)
+- **Versión:** 0.30.0-alpha (Versión Principal Mayor)
 - **Qué pasó:** Se fija como fecha provisional de lanzamiento el 9 de marzo de 2027.
 - **Por qué importó:** Es la referencia para planificar la versión 1.0.
 - **Fuente:** [CHANGELOG, entrada 0.30](/CHANGELOG.md)
@@ -113,28 +114,37 @@ Lo que no entra: correcciones menores, cambios visuales puntuales, actualizacion
 ### 07/11/2026: Versión 0.40
 
 - **Categoría:** Versión
-- **Versión:** 0.40.0-alfa (Versión Principal Mayor)
+- **Versión:** 0.40.0-alpha (Versión Principal Mayor)
 - **Qué pasó:** Se publica la versión 0.40 como versión principal mayor.
-- **Por qué importó:** Es una de las tres versiones principales mayores del ciclo alfa hasta la fecha.
+- **Por qué importó:** Es una de las tres versiones principales mayores del ciclo alpha hasta la fecha.
 - **Fuente:** [CHANGELOG, entrada 0.40.0-alfa](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ### 21/11/2026: El repositorio pasa a la organización del C.E.
 
 - **Categoría:** Repositorio
-- **Versión:** 0.48.0-alfa
+- **Versión:** 0.48.0-alpha
 - **Qué pasó:** El repositorio se mueve a una organización a nombre del C.E. IPET 424. Se actualizan los enlaces del README y del índice de búsqueda a la nueva ubicación.
 - **Por qué importó:** El repositorio queda bajo la institución y no bajo una cuenta personal.
-- **Fuente:** [CHANGELOG, entrada 0.48.0-alfa](/CHANGELOG.md)
+- **Fuente:** [CHANGELOG, entrada 0.48.0-alpha](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ### 26/11/2026: Versión 0.50
 
 - **Categoría:** Versión
-- **Versión:** 0.50.0-alfa (Versión Principal Mayor)
+- **Versión:** 0.50.0-alpha (Versión Principal Mayor)
 - **Qué pasó:** Se publica la versión 0.50 como versión principal mayor.
-- **Por qué importó:** Es una de las tres versiones principales mayores del ciclo alfa hasta la fecha.
-- **Fuente:** [CHANGELOG, entrada 0.50.0-alfa](/CHANGELOG.md)
+- **Por qué importó:** Es una de las tres versiones principales mayores del ciclo alpha hasta la fecha.
+- **Fuente:** [CHANGELOG, entrada 0.50.0-alpha](/CHANGELOG.md)
+- **Verificado:** Sí (CHANGELOG).
+
+### 21/12/2026: Versión 0.60
+
+- **Categoría:** Versión
+- **Versión:** 0.60.0-alpha (Versión Principal Mayor)
+- **Qué pasó:** Se publica la versión 0.60 como versión principal mayor.
+- **Por qué importó:** Es una de las tres versiones principales mayores del ciclo alpha hasta la fecha.
+- **Fuente:** [CHANGELOG, entrada 0.50.0-alpha](/CHANGELOG.md)
 - **Verificado:** Sí (CHANGELOG).
 
 ---
