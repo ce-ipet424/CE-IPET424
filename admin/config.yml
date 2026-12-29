@@ -22,7 +22,7 @@ collections:
       files:
           - name: frases
             label: Frases del día
-            file: data/quotes.json
+            file: /data/quotes.json
             format: json
             fields:
                 - label: Frases
@@ -34,17 +34,22 @@ collections:
 
           - name: datos-curiosos
             label: Datos curiosos
-            file: data/facts.json
+            file: /data/facts.json
             format: json
             fields:
                 - label: Datos
                   name: items
                   widget: list
-                  field: { label: Dato, name: dato, widget: text }
+                  fields:
+                      - label: Temática
+                        name: category
+                        widget: select
+                        options: [Historia, Redes, Cultura Tech, Datos, Programación, Hardware, Lenguajes, Curiosidades]
+                      - { label: Dato, name: fact, widget: text }
 
           - name: efemerides
             label: Efemérides
-            file: data/days.json
+            file: /data/days.json
             format: json
             fields:
                 - label: Efemérides
@@ -63,7 +68,7 @@ collections:
 
           - name: feriados
             label: Feriados
-            file: data/holidays.json
+            file: /data/holidays.json
             format: json
             fields:
                 - label: Feriados
@@ -81,7 +86,7 @@ collections:
 
           - name: integrantes
             label: Integrantes del Centro
-            file: data/members.json
+            file: /data/members.json
             format: json
             fields:
                 - {

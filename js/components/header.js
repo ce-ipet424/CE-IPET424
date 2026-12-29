@@ -254,7 +254,7 @@ function initSiteShareQr() {
 function initAdminAccessModal(onClose) {
     const form = document.getElementById("modal-admin-access-form");
     const input = document.getElementById("input-admin-password");
-    const errorMsg = document.getElementById("admin-error-msg");
+    const errorMsg = document.getElementById("modal-admin-error-msg");
     if (!form || !input) return;
     if (errorMsg) errorMsg.hidden = true;
     input.value = "";
