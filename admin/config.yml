@@ -41,11 +41,11 @@ collections:
                   name: items
                   widget: list
                   fields:
+                      - { label: Dato, name: fact, widget: text }
                       - label: Temática
                         name: category
                         widget: select
                         options: [Historia, Redes, Cultura Tech, Datos, Programación, Hardware, Lenguajes, Curiosidades]
-                      - { label: Dato, name: fact, widget: text }
 
           - name: efemerides
             label: Efemérides

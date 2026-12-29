@@ -86,6 +86,14 @@ OTROS
 - Se agregó mayor seguridad y robustez a `auth.js` y `callback.js` en `functions/`
 - Se corrigió la clase del mensaje de error en `header.js`
 
+### v0.62.6-alpha (29/12/26)
+
+- El contenido de `transcriptores.html` y `editor-texto.html` ya no se encuentra en una única tarjeta con subsecciones, sino que está separado en las subtarjetas
+- La url del navegador ahora muestra si el transcriptor está en modo Braille o Morse, y el navegador guarda esta preferencia
+- Ahora el dato curioso de muestra antes que la temática en el panel de admin
+- Se agregó un mensaje de error en `callback.js`
+- Se eliminaron los feriados de 2026 de `holidays.json`
+
 ---
 
 ## v0.61.0-alpha - Versión Principal (24/12/26)
