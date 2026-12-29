@@ -248,8 +248,8 @@ body.pink-mode {
     --bg-whats-new-version: var(--rosa1);
     --text-whats-new-version: var(--blanco);
     /* CONTENIDO */
-    --bg-base: linear-gradient(90deg, var(--rosa4) 0%, var(--blanco) 50%, var(--celeste4) 100%);
-    --bg-base-inverted: linear-gradient(-90deg, var(--ros4) 0%, var(--blanco) 50%, var(--celeste4) 100%);
+    --bg-base: linear-gradient(135deg, var(--rosa4) 0%, var(--blanco) 50%, var(--celeste4) 100%);
+    --bg-base-inverted: linear-gradient(-135deg, var(--rosa4) 0%, var(--blanco) 50%, var(--celeste4) 100%);
     /* LINK */
     --link: var(--azul1);
     --link-hover: var(--rosa1);

@@ -5,7 +5,7 @@ let isOpen = false;
 let currentIndex = 0;
 
 export function initQuickNav() {
-    const cols = 4; // Coincide con grid-template-columns: repeat(4, auto) en quick-nav.css
+    const cols = 5; // Coincide con grid-template-columns quick-nav.css
     const overlay = document.getElementById("quick-nav-overlay");
     if (!overlay) return;
     const items = Array.from(overlay.querySelectorAll(".quick-nav-item"));

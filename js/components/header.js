@@ -1,6 +1,8 @@
 /* ==========================================
     VENTANAS MODALES DEL HEADER
 ========================================== */
+import { initWebSettingsControls } from "/js/general/pwa-install.js";
+
 // Variable global en el archivo para guardar el índice una vez descargado
 let searchIndexCache = null;
 const ADMIN_PASSKEY = "CE2027";
@@ -83,6 +85,7 @@ export function initHeader() {
             closeModal();
         }
     });
+    initWebSettingsControls();
     initMobileSettingsModal();
 }
 

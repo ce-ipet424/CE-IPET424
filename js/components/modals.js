@@ -4,6 +4,16 @@
 import { getVersion } from "/js/general/version.js";
 import { extractLatestVersionChanges } from "/js/general/changelog.js";
 
+const WHATS_NEW_DISABLED_KEY = "ceipet424_disable_whats_new";
+
+export function isWhatsNewDisabled() {
+    return localStorage.getItem(WHATS_NEW_DISABLED_KEY) === "true";
+}
+
+export function setWhatsNewDisabled(disabled) {
+    localStorage.setItem(WHATS_NEW_DISABLED_KEY, disabled ? "true" : "false");
+}
+
 export async function initModals() {
     let CURRENT_VERSION;
     try {
@@ -12,15 +22,19 @@ export async function initModals() {
         console.warn("No se pudo leer la versión. No se muestran los modales.", error);
         return;
     }
+
     const hasSeenInDev = localStorage.getItem("inDevWarningSeen");
     const savedVersion = localStorage.getItem("siteVersion");
     const termsAccepted = localStorage.getItem("ceipet424_terms_accepted");
+
+    const shouldShowWhatsNew = () => savedVersion !== CURRENT_VERSION && !isWhatsNewDisabled();
+
     // 1. COMPROBACIÓN INICIAL AL CARGAR
     if (!termsAccepted) {
         showTermsModal();
     } else if (!hasSeenInDev) {
         showInDevModal();
-    } else if (savedVersion !== CURRENT_VERSION) {
+    } else if (shouldShowWhatsNew()) {
         checkAndShowWhatsNew();
     }
 
@@ -37,7 +51,7 @@ export async function initModals() {
                 modal.classList.add("hidden");
                 if (!hasSeenInDev) {
                     showInDevModal();
-                } else if (savedVersion !== CURRENT_VERSION) {
+                } else if (shouldShowWhatsNew()) {
                     checkAndShowWhatsNew();
                 }
             },
@@ -57,7 +71,7 @@ export async function initModals() {
             () => {
                 modal.classList.add("hidden");
                 localStorage.setItem("inDevWarningSeen", "true");
-                if (savedVersion !== CURRENT_VERSION) {
+                if (shouldShowWhatsNew()) {
                     checkAndShowWhatsNew();
                 }
             },
@@ -67,10 +81,13 @@ export async function initModals() {
 
     // MODAL: NOVEDADES (WHATS NEW)
     async function checkAndShowWhatsNew() {
+        if (isWhatsNewDisabled()) return;
+
         const modal = document.getElementById("modal-whats-new");
         const contentBox = document.getElementById("modal-whats-new-body");
         const closeButton = document.getElementById("button-close-whats-new");
         if (!modal || !contentBox) return;
+
         try {
             const response = await fetch("CHANGELOG.md");
             if (!response.ok) throw new Error("No se pudo cargar el changelog");
@@ -80,6 +97,7 @@ export async function initModals() {
             console.warn("Error al cargar novedades:", error);
             contentBox.innerHTML = `<p>¡Bienvenido a la versión ${CURRENT_VERSION}!</p>`;
         }
+
         modal.classList.remove("hidden");
         if (closeButton) {
             closeButton.addEventListener(

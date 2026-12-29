@@ -1,8 +1,296 @@
 # Historial de Cambios de la Fase Alpha
 
-## Versiones anteriores a la 0.40.0 del proyecto.
+## Versiones anteriores a la 0.50.0 del proyecto.
 
 Este archivo guarda el historial de las versiones alfa previas a la 0.40.0. Cuando termine la fase alpha, pasará a contener todas las versiones alpha del proyecto. Las versiones más actuales están en [CHANGELOG.md](/CHANGELOG.md).
+
+--
+
+## v0.49.0-alpha - Versión Principal (24/11/26)
+
+- Nuevo modal del header: Información, para conocer atajos de teclado e info general
+- Se reworkeó toda la documentación del proyecto:
+    - `ARCHITECTURE.md` actualizado
+    - `CHANGELOG.md` todas las versiones incluyen fecha
+    - `README.md` más completo, sin emojis y con más secciones
+    - `CONTRIBUTING.md` más claro y simplificado
+    - `ROADMAP.md` actualizado y mejorado
+    - `CODE_OF_CONDUCT.md` mejorado y completado
+    - `PULL_REQUEST_TEMPLATE.md` simplificado
+    - `MILESTONES.md` nuevo archivo con hitos en el desarrollo
+- Nuevas subpáginas `aviso-legal.html` y `proyecto-web.html`, vacías de momento
+- Nuevo botón de navegación en el header, PROYECTO, para acceder a créditos, proyecto web y aviso legal del sitio
+- El botón de Expandir en el lector de pdf ahora está junto al de Cerrar
+- Los botones de navegación del Header ahora tienen un sutil color de fondo
+- Nuevo atajo de teclado para el panel de Info
+- Nueva opción de búsqueda para acceder a `MILESTONES.md`
+- Se corrigieron muchos enlaces al repositorio en la documentación
+- Los estilos del TOAST de actualizar ahora están en `toasts.css`
+
+---
+
+## v0.48.0-alpha - Versión Principal (21/11/26)
+
+- Nuevo panel de Administración del sitio (en proceso todavía)
+- Se accede desde un nuevo botón en el header
+- Nuevo botón de Info en el header (sin función aún)
+- Nuevos archivos en `admin` para controlar la administración de archivos json del sitio
+- Nuevo formato en algunos archivos json
+- Se movió el repositorio a una organización a nombre del C.E. IPET 424
+- Se actualizaron los enlaces del `README.md` y `search-index.json` a la nueva ubicación del respositorio
+- Se arregló un enlace del README
+
+### v0.48.1-alpha (21/11/26)
+
+- Versión de DecapCMS corregida
+
+### v0.48.2-alpha (21/11/26)
+
+- Correción: se agregaron más campos a `admin/config.yml`
+- Se agregó meta-description, favicon y se cambió el título de pestaña a `admin.html`
+- Se actualizaron los enlaces a Github en el footer
+- Se redujo el contenido de `PULL_REQUEST_TEMPLATE-md`
+
+### v0.48.3-alpha (21/11/26)
+
+- Se agregó una Media Library en `admin/config.yml`, conectándose con la nueva cuenta de Cloudinary
+
+---
+
+## v0.47.0-alpha - Versión Principal (15/11/26)
+
+- Se personalizó la meta tag de Description para todas las subpáginas
+- Los archivos `schedules.css`, `calendar.css`, `controls.css` y `members.css` se movieron a `css/modules/` y se quitaron de la importación de `styles.css`
+- Ahora se importan únicamente en las páginas donde se utilizan
+- Los archivos `schedules.js`, `calendar.js` y `members.js` se movieron a `js/modules/` y se quitaron de la importación de `styles.css`
+- Ahora se importan únicamente en las páginas donde se utilizan
+- Se renombró `secret.css` a `extras.css`
+- Se reworkeó la función para subir los asides al llegar al footer
+- Se actualizó `humans.txt` y el `ARCHITECTURE.md`
+
+### v0.47.1-alpha (21/11/26)
+
+- Ahora `404.html` no tiene header ni footer
+- Encima del título de 404 Error, ahora hay una nueva ilustración de la mascota
+    - Esta es la primera vez que aparece la mascota oficialmente en el sitio web
+- El título de 404 Error ahora es más pequeño
+
+---
+
+## v0.46.0-alpha - Versión Principal (15/11/26)
+
+- Se reworkeó la función de los atajos de teclado
+- Se cambiaron todos los atajos de teclado y se eliminaron otros
+    - Eliminados: modo código, escala de grises, alto contraste, desactivar sonido y animaciones
+    - Mantenidos: modo oscuro, modo descanso, copiar link, abrir asides (todos modificados)
+    - Nuevos: abrir panel de configuración, temas, búsqueda, accesibilidad y compartir
+- Nueva sección en `nosotros.html` con los integrantes del C.E. (nombre, curso y cargo)
+- Archivos `members.css` para las tarjetas, `members.js` y `members.json` para guardar y mostrar los nombres
+- El título de pestaña de `404.html` ahora no incluye el sufijo de Centro[...]
+- El título de `404.html` ahora es 404 Error
+- Carpeta `assets/img/gallery/members` con imágenes placeholder de los miembros del C.E.
+- Carpetas vacías futuras `assets/img/gallery/school` y `/icons/buttons`
+- Se corrigió el nombre de los mapas svg
+- ID de `button-theme` ahora es `button-dark` en todas las funciones
+
+---
+
+## v0.45.0-alpha - Versión Principal (11/11/26)
+
+- Nuevo modal de búsqueda, accesible desde un nuevo botón del Header
+    - Se pueden buscar subpáginas, pdfs, herramientas y documentación
+- Nueva función en `header.js` para manejar el buscador
+- Archivo `data/search-index.json` para guardar las búsquedas y palabras clave
+- Ahora los botones tienen `display: inline-block` y se pueden separar mejor
+- Se agregó la clase de `section-card` a la tarjeta de `404.html`
+- Se quitó la animación de Scroll Reveal de los botones
+- Se agrandó el tamaño de fuente de la hora de los horarios
+
+### v0.45.1-alpha (11/11/26)
+
+- Se eliminó la tarjeta de navegación de todos los html (la última)
+- Se actualizó el `ARCHITECTURE.md`
+
+### v0.45.2-alpha (13/11/26)
+
+- Ahora los input tienen el mismo `border-radius` que los botones
+- Se arregló la tarjeta del Calendario agregando nuevos estilos
+
+---
+
+## v0.44.0-alpha - Versión Principal (11/11/26)
+
+- Nueva función de lectura nativa de pdfs dentro del sitio
+    - Las tarjetas de pdf ahora tienen un botón de LEER PDF junto al de DESCARGAR
+    - Abre un modal con el nombre del pdf, botón de cerrar, expandir y modo descanso y opciones nativas del lector de pdf
+- Ahora más secciones de pdfs se muestran como `grid-cards`
+- Los botones ahora tienen también la animación de Scroll Reveal
+- El formulario de Google ahora tiene un botón para abrir en una pestaña nueva
+- Se modificó el autor y título de todos los pdf (en los metadatos)
+- Archivo `js/ui/pdf-reader.js` para controlar la lectura de pdf
+
+---
+
+## v0.43.0-alpha - Versión Principal (10/11/26)
+
+- Nueva animación de "Scroll Reveal" para las tarjetas del sitio
+- Nuevos efectos para el botón de cerrar modal (header)
+- Se agregaron las efemérides más importantes nacionales / mundiales a `days.json`, visibles desde el widget de efemérides
+- Nuevo campo en `days.json`: TIPO, para separar entre Nacionales y Mundiales
+- Nueva carpeta `docs/` en la raíz, la cual contiene los archivos ARCHITECTURE, CONTRIBUTING y ROADMAP
+- Archivo `js/utils/animations.js` para manejar las animaciones de Scroll Reveal
+- `ARCHITECTURE.md` actualizado
+
+---
+
+## v0.42.0-alpha - Versión Principal (08/11/26)
+
+- El número de versión ahora se maneja desde `version.json`
+    - Los archivos de README, footer y modals ahora tienen automatizado el numerado de versión
+- La función para extrar los cambios del `CHANGELOG.md` fue movida a `js/utils/changelog.js` y se rescribió gran parte de la función
+- Los estilos del modal de novedades ahora se encuentran en `modals.js`
+- Se agregó el atributo `defer` a la importación de librerías en calendario y horarios
+- Se corrigió el contenedor de los aside en calendario y horarios
+- Los easter eggs ahora se encuentran en archivos individuales dentro de `js/extras/` y se exportan desde `extras.js`
+- La carpeta `data/` ahora se encuentra en la raíz del proyecto
+- Se actualizaron las rutas
+- La clase `content-card` se renombró a `main-content`
+- Se actualizó el `ARCHITECTURE.md`
+
+### v0.42.1-alpha (08/11/26)
+
+- Se cambió el color de hover de los links del nav y el footer
+- Se cambió el color y la altura de línea de algunos elementos del modal de novedades
+- Se corrigió el término Beta por Alpha en este modal
+
+### v0.42.2-alpha (09/11/26)
+
+- Se renombraron la mayoría de svg de la mascota
+- Se agregaron app icons temáticos
+
+### v0.42.3-alpha (09/11/26)
+
+- Nuevo toast para reiniciar la página si hay una nueva versión disponible
+- Archivo `toasts.js` para controlar su funcionamiento
+- Se actualizó el README
+
+### v0.42.4-alpha (09/11/26)
+
+- Se cambiaron algunos estilos del nuevo toast
+- Se cambiaron los colores de los botones
+
+### v0.42.5-alpha (09/11/26)
+
+- Se arregló el color de fondo del toast
+
+### v0.42.6-alpha (10/11/26)
+
+- Nuevo link al Código de Conducta del sitio en la columna LEGAL del footer
+- El footer es un 2% más ancho
+- Se cambió de nuevo el color de los botones y el borde del input
+- Se actualizaron todos los archivos de logos e iconos (sin casi cambios visuales)
+- Se renombraron algunos archivos de logos
+- Nueva carpeta `assets/img/logos/channel` con los logos del canal de WhatsApp
+
+### v0.42.7-alpha (10/11/26)
+
+- Se cambiaron unos estilos del toast
+
+---
+
+## v0.41.0-alpha - Versión Principal (08/11/26)
+
+- Se actualizaron completamente los Términos y Condiciones
+- Se agregó la subpágina `noticias.html` (vacía de momento) para evitar los enlaces rotos
+- En el `CHANGELOG.md`, los números de versiones ya no incluyen corchetes
+- Corregidos muchos errores de ortografía en varios archivos
+- Se actulizó el `ARCHITECTURE.md`
+
+---
+
+## v0.40.0-alpha - Versión Principal Mayor (07/11/26)
+
+HEADER Y NAVEGACIÓN
+
+- Estructura del header renovada: logos juntos, título más hacia la izquierda, nuevas columnas con menús y botones.
+- El header ahora es más bajo y más ancho.
+- Se achicó el tamaño de los logos e iconos del header.
+- Se agregaron modales con opciones a los botones del header (son los mismos que el aside-config pero divididos).
+- La barra de progreso de lectura es más fina.
+- Se agregó el archivo `header.js` para renderizar los modales.
+- Se unificó el color de fondo de los modales nuevos y ya existentes
+- El fondo de los modales ya no tiene blur.
+- Se movió el botón de Modo Daltónico a Accesibilidad.
+- Se cambió la clase del botón de Modo daltónico.
+- Se agregó una pequeña animación de hover a los enlaces del nav.
+- Se quitó el padding del nav de subpágina y ahora tiene position sticky al hacer scroll.
+- Iconos en `assets/icons/header`.
+- Svg de lupa para un botón futuro
+
+ESTRUCTURA
+
+- Ahora la etiqueta MAIN tiene la clase e ID de `content-card` en lugar de un `div` fuera de main.
+- Se eliminó el color, padding y sombra de la `content-card`. Ahora actúa solo como contenedor invisible.
+- Se renombró el `aside-config` a `aside-news` y el `aside-news` a `aside-widgets`.
+- Se renombraron las respectivas clases, IDs y rutas.
+- Se cambió el padding del aside, y ahora son más altos.
+
+FONDO Y TEMAS
+
+- Se cambió el fondo liso del sitio por una textura tecnológica infinita, en el modo Claro, Oscuro, Daltónico, Código y Alto Contraste.
+    - El modo rosa usa el del modo claro y el de los demás temas aún no cambió.
+- Se cambiaron varios colores en modo claro.
+- Se actualizaron los celestes del modo rosa para ir acorde con el nuevo modo claro.
+- Se cambiaron algunos colores y se arreglaron los border-radius del modo código.
+- Se cambió cómo se maneja la fuente de texto en el modo código.
+- El botón del aside ya no está redondeado en modo código.
+- Ahora los colores del modo código, daltónico y alto contraste se manejan con variables.
+- Se eliminaron los favicon temáticos, dejando únicamente el de modo claro y oscuro.
+- Los favicon de modo claro / oscuro están más simplificados.
+- Se actualizacon las rutas.
+
+CURSORES
+
+- Ahora el sitio usa nuevos cursores en formato `.cur` y son los mismos para modo claro / oscuro
+- Se eliminaron los cursores svg antiguos y se actualizaron las rutas y variables de cursores
+
+CAMBIOS VARIADOS
+
+- Las tarjetas de descarga de la primer sección del Inicio ahora están organizadas en un grid de 2 columnas
+- Los párrafos ahora tienen `text-wrap: pretty` y los encabezados `text-wrap: balance`
+- Las tarjetas y los widgets tienen más `border-radius`
+- Se actualizó la función de `sounds.js` para incluir nuevos elementos y botones.
+- Se intentó corregir el iframe de la subpágina escuela.html.
+- Se arregló el enlace del Google Maps en escuela.html.
+- La página `terminos.html` ya no incluye los asides.
+- Se eliminó el modal de aceptar términos en `terminos.html`.
+- Se eliminaron muchos comentarios / Se modificaron otros.
+- Se cambió el título del widget de datos.
+- Se cambió la puntuación de unos datos de `facts.json`.
+- Se cambió el nombre de una función.
+- Se eliminó la función de `initPageTitle` ya que daba muchos problemas.
+- Se corrigió una badge del README.
+
+### v0.40.1-alpha (08/11/26)
+
+- El título de pestaña del index ya no incluye "Inicio"
+- La clase `grid-tarjetas` se renombró a `grid-cards` y está mejor trabajda desde css
+- Se agregó este estilo de tarjetas cuadradas a varias secciones en subpáginas
+- Se cambió el gradiente de fondo del footer, haciéndolo más oscuro
+- El spinner de carga es más grande y ancho
+- Se actualizó el `ARCHITECTURE.md` y archivos
+
+### v0.40.2-alpha (08/11/26)
+
+- Se eliminó la función `renderLoader` debido a problemas con la carga de estilos
+- Ahora cada archivo html tiene su propio loader con contenido personalizado
+- Se cambiaron muchos comentarios
+- Se agregó la fuente Lora a la personalización del horario y calendario
+- Se renombraron algunos ids en js
+- Se agruparon las funciones de `dyslexia.js` y `animations.js` en `accessibility.js`, ahora se exportan/importan desde ahí
+- Estos archivos fueron eliminados
+- Se corrigió el div con clase content-card en `horarios.html` y `calendario.html`
+- Se actualizó `humans.txt`
 
 ---
 
