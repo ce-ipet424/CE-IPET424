@@ -80,6 +80,12 @@ OTROS
 - Se corrigió una variable de color y se cambió la orientación de los gradientes base a 135° en el tema rosa
 - Se actualizó `ARCHITECTURE.md`
 
+### v0.62.5-alpha (29/12/26)
+
+- Se actualizó `admin/config.yml` para agregar rutas absolutas (/) y corregir los campos del json de datos curiosos (estaban desactualizados)
+- Se agregó mayor seguridad y robustez a `auth.js` y `callback.js` en `functions/`
+- Se corrigió la clase del mensaje de error en `header.js`
+
 ---
 
 ## v0.61.0-alpha - Versión Principal (24/12/26)
