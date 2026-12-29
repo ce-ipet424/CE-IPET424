@@ -427,8 +427,14 @@
 }
 .modal-config-columns {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
+    grid-template-columns: 1fr;
     gap: var(--space-sm);
+}
+
+@media (min-width: 640px) {
+    .modal-config-columns {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
 }
 
 /* --- 5. Modal de búsqueda --- */

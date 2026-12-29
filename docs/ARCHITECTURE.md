@@ -152,20 +152,13 @@ CE-IPET424/
 │   │   ├── toasts.js                               # Notificaciones flotantes
 │   │   └── widgets.js                              # Widgets: feriados, efemérides, frase, datos y vistas
 │   ├── extras/                                 # Easter eggs
-│   │   ├── extras.js                               # Inicializa los easter eggs
-│   │   ├── flip.js                                 # Giro de pantalla
-│   │   ├── konami.js                               # Código Konami
-│   │   ├── matrix.js                               # Efecto Matrix
-│   │   ├── menu.js                                 # Toast secreto
-│   │   ├── paint.js                                # Modo paint
-│   │   ├── party.js                                # Modo fiesta
-│   │   └── terminal.js                             # Terminal de consola
 │   ├── general/                                # Utilidades transversales y generales
 │   │   ├── accessibility.js                        # Fuente para dislexia y reducción de animaciones
 │   │   ├── animations.js                           # Animaciones al hacer scroll
 │   │   ├── changelog.js                            # Convierte el CHANGELOG en HTML para el modal
 │   │   ├── font-size.js                            # Ajuste del tamaño de texto
 │   │   ├── gradients.js                            # Gradientes aleatorios en tarjetas
+│   │   ├── pwa-install.js                          # Instalación de app web
 │   │   ├── shortcuts.js                            # Atajos de teclado Alt + letra
 │   │   ├── sound.js                                # Efectos de sonido y su interruptor
 │   │   ├── theme.js                                # Cambio de temas, temporadas y modos
@@ -208,6 +201,7 @@ CE-IPET424/
 ├── robots.txt                              # Indicaciones para buscadores
 ├── simbolos-nacionales.html                # Cultura: símbolos patrios y elementos nacionales
 ├── sitemap.xml                             # Árbol de páginas, para buscadores
+├── sw.js                                   # Service Worker
 ├── terminos.html                           # Términos y condiciones de uso
 ├── tramites.html                           # Trámites y formularios en PDF
 └── transcriptores.html                     # Transcriptores de texto a Morse o Braille
