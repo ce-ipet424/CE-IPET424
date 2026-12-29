@@ -61,64 +61,60 @@
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
         <main id="main-content" class="main-content">
-            <!-- SECCIÓN: CONTADOR Y LIMPIADOR DE TEXTO -->
-            <section id="text-tools" class="text-tools-section section-card" data-random-gradient>
+            <!-- HERO -->
+            <section id="text-tools-hero" class="section-card" data-random-gradient>
                 <h2>Contador y Limpiador de Texto</h2>
                 <p class="subtitle-section paragraph text">
                     Contá palabras y caracteres al instante, estimá tiempos de lectura y limpiá o transformá tu texto.
                 </p>
+            </section>
 
-                <!-- Panel de Controles y Acciones -->
-                <div class="controls-panel" data-random-gradient>
-                    <div class="control-group">
-                        <label for="input-text-editor">Texto de trabajo</label>
-                        <textarea
-                            id="input-text-editor"
-                            class="text-editor-textarea textarea"
-                            rows="9"
-                            placeholder="Escribí o pegá acá tu texto, borrador o fragmento copiado de un PDF..."
-                        ></textarea>
-                    </div>
-
-                    <div class="text-actions-panel" data-random-gradient="">
-                        <div class="control-group text-actions-group">
-                            <span class="text-actions-title">Limpieza</span>
-                            <button type="button" id="button-clean-pdf-breaks" class="button button-small">
-                                Unir saltos de PDF
-                            </button>
-                            <button type="button" id="button-clean-spaces" class="button button-small">
-                                Quitar espacios extra
-                            </button>
-                            <button type="button" id="button-clean-empty-lines" class="button button-small">
-                                Quitar líneas vacías
-                            </button>
-                        </div>
-
-                        <div class="control-group text-actions-group">
-                            <span class="text-actions-title">Mayúsculas y minúsculas</span>
-                            <button type="button" id="button-case-upper" class="button button-small">MAYÚSCULAS</button>
-                            <button type="button" id="button-case-lower" class="button button-small">minúsculas</button>
-                            <button type="button" id="button-case-sentence" class="button button-small">
-                                Tipo oración
-                            </button>
-                            <button type="button" id="button-case-title" class="button button-small">
-                                Capitalizar
-                            </button>
-                        </div>
-
-                        <div class="control-group text-actions-group">
-                            <span class="text-actions-title">Portapapeles</span>
-                            <button type="button" id="button-copy-text" class="button button-small">
-                                Copiar texto
-                            </button>
-                            <button type="button" id="button-clear-text" class="button button-small">
-                                Limpiar todo
-                            </button>
-                        </div>
-                    </div>
+            <!-- PANEL DE CONTROLES Y ACCIONES -->
+            <div class="controls-panel" data-random-gradient>
+                <div class="control-group">
+                    <label for="input-text-editor">Texto de trabajo</label>
+                    <textarea
+                        id="input-text-editor"
+                        class="text-editor-textarea textarea"
+                        rows="9"
+                        placeholder="Escribí o pegá acá tu texto, borrador o fragmento copiado de un PDF..."
+                    ></textarea>
                 </div>
 
-                <!-- CONTENEDOR DINÁMICO DE ESTADÍSTICAS -->
+                <div class="text-actions-panel" data-random-gradient="">
+                    <div class="control-group text-actions-group">
+                        <span class="text-actions-title">Limpieza</span>
+                        <button type="button" id="button-clean-pdf-breaks" class="button button-small">
+                            Unir saltos de línea
+                        </button>
+                        <button type="button" id="button-clean-spaces" class="button button-small">
+                            Quitar espacios extra
+                        </button>
+                        <button type="button" id="button-clean-empty-lines" class="button button-small">
+                            Quitar líneas vacías
+                        </button>
+                    </div>
+
+                    <div class="control-group text-actions-group">
+                        <span class="text-actions-title">Mayúsculas y minúsculas</span>
+                        <button type="button" id="button-case-upper" class="button button-small">MAYÚSCULAS</button>
+                        <button type="button" id="button-case-lower" class="button button-small">minúsculas</button>
+                        <button type="button" id="button-case-sentence" class="button button-small">
+                            Tipo oración
+                        </button>
+                        <button type="button" id="button-case-title" class="button button-small">Capitalizar</button>
+                    </div>
+
+                    <div class="control-group text-actions-group">
+                        <span class="text-actions-title">Portapapeles</span>
+                        <button type="button" id="button-copy-text" class="button button-small">Copiar texto</button>
+                        <button type="button" id="button-clear-text" class="button button-small">Limpiar todo</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TARJETA DE ESTADÍSTICAS -->
+            <section class="section-card" data-random-gradient>
                 <div id="text-stats-container" class="text-stats-container" aria-live="polite">
                     <div class="text-stats-grid">
                         <div class="text-stat-card">

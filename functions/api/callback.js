@@ -15,12 +15,24 @@ function toScriptString(value) {
     return JSON.stringify(value).replace(/</g, "\\u003c").replace(/>/g, "\\u003e").replace(/&/g, "\\u0026");
 }
 
+function escapeHtml(text) {
+    return String(text).replace(
+        /[&<>"']/g,
+        (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c],
+    );
+}
+
 function renderPage(status, content) {
     const message = `authorization:github:${status}:${JSON.stringify(content)}`;
+    const text =
+        status === "error"
+            ? escapeHtml(content.error_description || "Error de autenticación.")
+            : "Autenticación completada. Podés cerrar esta ventana.";
     return `<!doctype html>
 <html lang="es">
 <head><meta charset="UTF-8"><title>Autenticación</title></head>
 <body>
+<p style="font-family: sans-serif; padding: 2rem;">${text}</p>
 <script>
     (function () {
         var message = ${toScriptString(message)};

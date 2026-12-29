@@ -334,9 +334,44 @@ export function initTranscribers() {
     const brailleOutput = document.getElementById("braille-output-container");
 
     if (!modeSelect || !panelMorse || !panelBraille) return;
+
+    const MODE_STORAGE_KEY = "ce_transcriber_mode";
+    const VALID_MODES = new Set(["morse", "braille"]);
+
     let audioCtx = null;
     let playbackTimers = [];
     let isPlaying = false;
+
+    function getInitialMode() {
+        const params = new URLSearchParams(window.location.search);
+        const urlMode = params.get("modo");
+        if (urlMode && VALID_MODES.has(urlMode)) {
+            return urlMode;
+        }
+        try {
+            const savedMode = localStorage.getItem(MODE_STORAGE_KEY);
+            if (savedMode && VALID_MODES.has(savedMode)) {
+                return savedMode;
+            }
+        } catch {
+            // Ignorar si localStorage no está disponible
+        }
+        return "morse";
+    }
+
+    function persistMode(mode) {
+        if (!VALID_MODES.has(mode)) return;
+        try {
+            localStorage.setItem(MODE_STORAGE_KEY, mode);
+        } catch {
+            // Ignorar si localStorage no está disponible
+        }
+        const url = new URL(window.location.href);
+        if (url.searchParams.get("modo") !== mode) {
+            url.searchParams.set("modo", mode);
+            window.history.replaceState({}, "", url);
+        }
+    }
 
     function stopMorseAudio() {
         playbackTimers.forEach((id) => clearTimeout(id));
@@ -514,15 +549,23 @@ export function initTranscribers() {
 
     function updateModeView() {
         stopMorseAudio();
-        const isMorse = modeSelect.value === "morse";
+        const mode = VALID_MODES.has(modeSelect.value) ? modeSelect.value : "morse";
+        const isMorse = mode === "morse";
         panelMorse.classList.toggle("is-active", isMorse);
         panelMorse.hidden = !isMorse;
         panelBraille.classList.toggle("is-active", !isMorse);
         panelBraille.hidden = isMorse;
+        persistMode(mode);
         updateMorseTranslation();
         renderBrailleOutput();
     }
+
     modeSelect.addEventListener("change", updateModeView);
+    window.addEventListener("popstate", () => {
+        modeSelect.value = getInitialMode();
+        updateModeView();
+    });
+
     directionSelect?.addEventListener("change", () => {
         stopMorseAudio();
         updateMorseTranslation();
@@ -563,6 +606,8 @@ export function initTranscribers() {
         if (morseOutput) morseOutput.value = "";
         morseInput?.focus();
     });
+
+    modeSelect.value = getInitialMode();
     updateModeView();
 }
 

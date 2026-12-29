@@ -61,102 +61,103 @@
         <div id="aside-widgets-container" class="aside-widgets-container"></div>
         <!-- CONTENEDOR PRINCIPAL -->
         <main id="main-content" class="main-content">
-            <section id="transcriptores" class="transcriptores-section section-card" data-random-gradient>
+            <!-- HERO -->
+            <section id="transcriptores-hero" class="section-card" data-random-gradient>
                 <h2>Transcriptores: Código Morse y Braille</h2>
                 <p class="subtitle-section paragraph text">
                     Convertí texto a código Morse (con reproducción de sonido) o prepará transcripciones a Braille.
                 </p>
+            </section>
 
-                <!-- SELECTOR DE MODO Y DIRECCIÓN (MORSE / BRAILLE) -->
+            <!-- SELECTOR DE MODO Y DIRECCIÓN -->
+            <div class="controls-panel" data-random-gradient>
+                <div class="controls-top-row" id="controls-top-row">
+                    <div class="control-group">
+                        <label for="select-transcriber-mode">Modo de transcripción</label>
+                        <select class="select" id="select-transcriber-mode">
+                            <option value="morse" selected>Código Morse</option>
+                            <option value="braille">Braille</option>
+                        </select>
+                    </div>
+                    <div class="control-group">
+                        <label for="select-transcriber-direction">Dirección</label>
+                        <select class="select" id="select-transcriber-direction">
+                            <option value="to-code" selected>Texto → Transcripción</option>
+                            <option value="from-code">Transcripción → Texto</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PANEL ACTIVO: CÓDIGO MORSE -->
+            <div id="panel-morse" class="transcriber-panel is-active">
                 <div class="controls-panel" data-random-gradient>
-                    <div class="controls-top-row" id="controls-top-row">
-                        <div class="control-group">
-                            <label for="select-transcriber-mode">Modo de transcripción</label>
-                            <select class="select" id="select-transcriber-mode">
-                                <option value="morse" selected>Código Morse</option>
-                                <option value="braille">Braille</option>
-                            </select>
-                        </div>
-                        <div class="control-group">
-                            <label for="select-transcriber-direction">Dirección</label>
-                            <select class="select" id="select-transcriber-direction">
-                                <option value="to-code" selected>Texto → Transcripción</option>
-                                <option value="from-code">Transcripción → Texto</option>
-                            </select>
-                        </div>
+                    <div class="control-group">
+                        <label for="input-morse-source">Entrada</label>
+                        <textarea
+                            id="input-morse-source"
+                            class="transcriber-textarea textarea"
+                            rows="5"
+                            placeholder="Escribí un mensaje (ej: Hola IPET 424) o pegá código Morse (ej: .... --- .-.. .- / .. .--. . - / ....- ..--- ....-)..."
+                        ></textarea>
+                    </div>
+
+                    <div class="control-group">
+                        <label for="output-morse-result">Resultado</label>
+                        <textarea
+                            id="output-morse-result"
+                            class="transcriber-textarea transcriber-output textarea"
+                            rows="5"
+                            readonly
+                            placeholder="Acá aparecerá la transcripción..."
+                        ></textarea>
+                    </div>
+
+                    <div class="transcriber-actions-row">
+                        <button type="button" id="button-morse-play" class="button button-small">
+                            <span aria-hidden="true">▶</span> Reproducir audio
+                        </button>
+                        <button type="button" id="button-morse-stop" class="button button-small">
+                            <span aria-hidden="true">■</span> Detener
+                        </button>
+                        <button type="button" id="button-morse-copy" class="button button-small">
+                            Copiar resultado
+                        </button>
+                        <button type="button" id="button-morse-clear" class="button button-small">Limpiar</button>
                     </div>
                 </div>
 
-                <!-- PANEL ACTIVO: CÓDIGO MORSE -->
-                <div id="panel-morse" class="transcriber-panel is-active">
-                    <div class="controls-panel" data-random-gradient>
-                        <div class="control-group">
-                            <label for="input-morse-source">Entrada</label>
-                            <textarea
-                                id="input-morse-source"
-                                class="transcriber-textarea textarea"
-                                rows="5"
-                                placeholder="Escribí un mensaje (ej: Hola IPET 424) o pegá código Morse (ej: .... --- .-.. .- / .. .--. . - / ....- ..--- ....-)..."
-                            ></textarea>
-                        </div>
+                <!-- GUÍA RÁPIDA DE MORSE -->
+                <div class="transcriber-guide-card">
+                    <h3>Guía rápida de Código Morse</h3>
+                    <p class="transcriber-hint">
+                        Separar letras con un espacio y palabras con <code>/</code> (ej:
+                        <code>.--. .- / .--. . -</code>). El audio se genera en el navegador con Web Audio API sin
+                        archivos externos.
+                    </p>
+                </div>
+            </div>
 
-                        <div class="control-group">
-                            <label for="output-morse-result">Resultado</label>
-                            <textarea
-                                id="output-morse-result"
-                                class="transcriber-textarea transcriber-output textarea"
-                                rows="5"
-                                readonly
-                                placeholder="Acá aparecerá la transcripción..."
-                            ></textarea>
-                        </div>
-
-                        <div class="transcriber-actions-row">
-                            <button type="button" id="button-morse-play" class="button button-small">
-                                <span aria-hidden="true">▶</span> Reproducir audio
-                            </button>
-                            <button type="button" id="button-morse-stop" class="button button-small">
-                                <span aria-hidden="true">■</span> Detener
-                            </button>
-                            <button type="button" id="button-morse-copy" class="button button-small">
-                                Copiar resultado
-                            </button>
-                            <button type="button" id="button-morse-clear" class="button button-small">Limpiar</button>
-                        </div>
+            <!-- PANEL BRAILLE BIDIRECCIONAL -->
+            <div id="panel-braille" class="transcriber-panel" hidden>
+                <div class="controls-panel" data-random-gradient>
+                    <div class="control-group">
+                        <label for="input-braille-source">Entrada</label>
+                        <textarea
+                            id="input-braille-source"
+                            class="transcriber-textarea textarea"
+                            rows="5"
+                            placeholder="Escribí un texto (ej: Hola 123) o pegá Braille Unicode (ej: ⠓⠕⠇⠁) o puntos (ej: 1,2,5 1,3,5 1,2,3 1)..."
+                        ></textarea>
                     </div>
 
-                    <!-- GUÍA RÁPIDA DE MORSE -->
-                    <div class="transcriber-guide-card">
-                        <h3>Guía rápida de Código Morse</h3>
-                        <p class="transcriber-hint">
-                            Separar letras con un espacio y palabras con <code>/</code> (ej:
-                            <code>.--. .- / .--. . -</code>). El audio se genera en el navegador con Web Audio API sin
-                            archivos externos.
+                    <div id="braille-output-container" class="braille-output-container">
+                        <p class="placeholder-text">
+                            Escribí un texto o pegá Braille arriba para ver la transcripción.
                         </p>
                     </div>
                 </div>
-
-                <!-- PANEL BRAILLE BIDIRECCIONAL -->
-                <div id="panel-braille" class="transcriber-panel" hidden>
-                    <div class="controls-panel" data-random-gradient>
-                        <div class="control-group">
-                            <label for="input-braille-source">Entrada</label>
-                            <textarea
-                                id="input-braille-source"
-                                class="transcriber-textarea textarea"
-                                rows="5"
-                                placeholder="Escribí un texto (ej: Hola 123) o pegá Braille Unicode (ej: ⠓⠕⠇⠁) o puntos (ej: 1,2,5 1,3,5 1,2,3 1)..."
-                            ></textarea>
-                        </div>
-
-                        <div id="braille-output-container" class="braille-output-container">
-                            <p class="placeholder-text">
-                                Escribí un texto o pegá Braille arriba para ver la transcripción.
-                            </p>
-                        </div>
-                    </div>
-                </div>
-            </section>
+            </div>
         </main>
 
         <!-- PIE DE PÁGINA -->
