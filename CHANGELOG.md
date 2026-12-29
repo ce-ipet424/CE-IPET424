@@ -60,6 +60,16 @@ OTROS
 - Se corrigió la fecha provisional de lanzamiento en `ROADMAP.md`
 - Se actualizó `humans.txt`
 
+### v0.62.3-alpha (29/12/26)
+
+- Se actualizó la función de `theme.js` para incluir los disfraces de verano y halloween, unificar los diccionarios en uno solo y permitir tanto extensión .svg como .png en los disfraces
+- Se actualizaron los logos de verano y los logos patrios (los cuales eran duplicados del modo claro)
+- Se agregaron disfraces de verano para la mascota
+- Los disfraces de Navidad ahora son archivos .png
+- El disfraz del fantasma ahora tiene el mismo formato de nombre que los demás disfraces y sus variantes correspondientes (duplicados de momento)
+- Ahora el hover de la scrollbar, los focus y hover de inputs y botones son color rosa en el modo rosa, y se actualizaron algunos gradientes de modo rosa
+- Se actualizó `humans.txt` y `README.md`
+
 ---
 
 ## v0.61.0-alpha - Versión Principal (24/12/26)

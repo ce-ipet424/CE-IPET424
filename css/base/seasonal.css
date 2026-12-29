@@ -248,21 +248,21 @@ body.pink-mode {
     --bg-whats-new-version: var(--rosa1);
     --text-whats-new-version: var(--blanco);
     /* CONTENIDO */
-    --bg-base: linear-gradient(90deg, var(--rosa4) 0%, var(--blanco) 50%, var(--celeste6) 100%);
-    --bg-base-inverted: linear-gradient(-90deg, var(--rosa4) 0%, var(--blanco) 50%, var(--celeste6) 100%);
+    --bg-base: linear-gradient(90deg, var(--rosa4) 0%, var(--blanco) 50%, var(--celeste4) 100%);
+    --bg-base-inverted: linear-gradient(-90deg, var(--ros4) 0%, var(--blanco) 50%, var(--celeste4) 100%);
     /* LINK */
     --link: var(--azul1);
     --link-hover: var(--rosa1);
     /* TARJETAS */
     --bg-section-card: linear-gradient(90deg, var(--celeste6) 0%, var(--rosa4) 100%);
     --text-section-card: var(--azul2);
-    --bg-subsection-card: linear-gradient(-90deg, var(--celeste6) 0%, var(--rosa3) 100%);
+    --bg-subsection-card: linear-gradient(-90deg, var(--celeste5) 0%, var(--rosa3) 100%);
     --text-subsection-card: var(--azul1);
     /* TITULOS */
     --text-titles: var(--azul1);
     /* BOTONES */
     --bg-button: var(--blanco);
-    --bg-button-hover: var(--lila2);
+    --bg-button-hover: var(--rosa2);
     --text-button: var(--azul1);
     --text-button-hover: var(--azul1);
     --border-button: var(--lila1);
@@ -271,19 +271,19 @@ body.pink-mode {
     --aside-button-icon: rgba(0, 0, 0, 0.2);
     /* BOTONES: VOLVER ARRIBA */
     --bg-scroll-button: var(--azul4);
-    --bg-scroll-button-hover: var(--celeste1);
+    --bg-scroll-button-hover: var(--rosa1);
     --arrow-button-scroll: var(--celeste7);
     /* LECTOR PDF */
     --bg-pdf-reader: var(--azul2);
     --bg-pdf-button: var(--celeste2);
-    --bg-pdf-button-hover: var(--lila1);
+    --bg-pdf-button-hover: var(--rosa1);
     /* INPUTS */
     --bg-input: var(--blanco);
     --text-input: var(--azul1);
     --border-input: var(--lila1);
-    --border-input-focus: var(--celeste1);
+    --border-input-focus: var(--rosa1);
     /* FOOTER */
-    --bg-footer: linear-gradient(135deg, var(--rosa3) 0%, var(--celeste3) 50%, var(--celeste1) 100%);
+    --bg-footer: linear-gradient(135deg, var(--celeste3) 0%, var(--rosa3) 50%, var(--celeste1) 100%);
     --text-footer: var(--azul1);
     --text-footer-hover: var(--azul4);
     --text-copy: var(--gris1);
@@ -296,7 +296,7 @@ body.pink-mode {
     --text-selection: var(--blanco);
     /* SCROLLBAR */
     --scrollbar-thumb: var(--celeste3);
-    --scrollbar-thumb-hover: var(--celeste2);
+    --scrollbar-thumb-hover: var(--rosa2);
     /* WIDGET */
     --bg-widget: rgba(129, 129, 129, 0.15);
     --bg-widget-hover: rgba(129, 129, 129, 0.3);

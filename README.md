@@ -28,7 +28,7 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 | Dato                        | Detalle                 |
 | :-------------------------- | :---------------------- |
-| Versión actual              | 0.62-alpha (27/12/2026) |
+| Versión actual              | 0.62-alpha (29/12/2026) |
 | Inicio del desarrollo       | 7 de agosto de 2026     |
 | Lanzamiento previsto (v1.0) | 23 de marzo de 2027     |
 | Fase                        | Alpha                   |
