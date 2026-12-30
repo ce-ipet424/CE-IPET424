@@ -230,3 +230,8 @@ export async function initNews() {
         mostrarNoticia(hash);
     }
 }
+
+// EJECUCIÓN AUTOMÁTICA AL CARGAR LA PÁGINA
+document.addEventListener("DOMContentLoaded", () => {
+    initNews();
+});

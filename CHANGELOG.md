@@ -33,6 +33,10 @@ OTROS
 - Se eliminó `team.json`
 - Se actualizó `humans.txt`, `ARCHITECTURE.md`, `README.md` y las fechas de `sitemap.xml`
 
+### v0.63.1-alpha (30/12/26)
+
+- La función de `initNews` ahora se inicializa al final del archivo `news.js` (anteriormente no se iniciaba)
+
 ---
 
 ## v0.62.0-alpha - Versión Principal (26/12/26)
