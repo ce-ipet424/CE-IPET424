@@ -1,22 +1,13 @@
 {
-    "items": [
-        {
-            "titulo": "[PLACEHOLDER] Título de noticia de ejemplo",
-            "subtitulo": "[PLACEHOLDER] Subtítulo de ejemplo",
-            "descripcion": "[PLACEHOLDER] Texto de ejemplo para la noticia. Se reemplaza desde el panel.",
-            "fecha": "2026-12-01",
-            "categoria": "Comunicado",
-            "imagen": "",
-            "id": 1
-        },
-        {
-            "titulo": "[PLACEHOLDER] Segunda noticia de ejemplo",
-            "subtitulo": "[PLACEHOLDER] Subtítulo de ejemplo",
-            "descripcion": "[PLACEHOLDER] Otro texto de ejemplo.",
-            "fecha": "2026-12-15",
-            "categoria": "Institucional",
-            "imagen": "",
-            "id": 2
-        }
-    ]
+  "items": [
+    {
+      "titulo": "Inicio de Clases",
+      "subtitulo": "Vuelven las clases este 2027",
+      "descripcion": "Los alumnos, ansiosos de rencontrarse, vuelven a cruzar la entrada del IPET 424. Nos espera un hermoso año de alegría.",
+      "fecha": "2027-03-01",
+      "categoria": "Institucional",
+      "imagen": "https://res.cloudinary.com/nlsvmf4o/image/upload/v1798584302/ipet424.jpg",
+      "id": 1
+    }
+  ]
 }
