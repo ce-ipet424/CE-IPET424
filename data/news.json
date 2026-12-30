@@ -1,13 +1,13 @@
 {
-  "items": [
-    {
-      "titulo": "Inicio de Clases",
-      "subtitulo": "Vuelven las clases este 2027",
-      "descripcion": "Los alumnos, ansiosos de rencontrarse, vuelven a cruzar la entrada del IPET 424. Nos espera un hermoso año de alegría.",
-      "fecha": "2027-03-01",
-      "categoria": "Institucional",
-      "imagen": "https://res.cloudinary.com/nlsvmf4o/image/upload/v1798584302/ipet424.jpg",
-      "id": 1
-    }
-  ]
+    "items": [
+        {
+            "titulo": "Inicio de Clases",
+            "subtitulo": "Vuelven las clases este 2027",
+            "descripcion": "Los alumnos, ansiosos de rencontrarse, vuelven a cruzar la entrada del IPET 424. Nos espera un hermoso año de alegría.",
+            "fecha": "2027-03-01",
+            "categoria": "Institucional",
+            "imagen": "https://res.cloudinary.com/nlsvmf4o/image/upload/v1798584302/ipet424.jpg",
+            "id": 1
+        }
+    ]
 }
