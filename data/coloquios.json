@@ -3,7 +3,7 @@
     "cursos": {
         "1_A": {
             "year": "1° Año \"A\" (1° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22/02/27",
@@ -39,7 +39,7 @@
         },
         "1_B": {
             "year": "1° Año \"B\" (1° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22/02/27",
@@ -81,7 +81,7 @@
         },
         "2_A": {
             "year": "2° Año \"A\" (1° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22/02/27",
@@ -122,7 +122,7 @@
         },
         "2_B": {
             "year": "2° Año \"B\" (1° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22/02/27",
@@ -161,7 +161,7 @@
         },
         "3_A": {
             "year": "3° Año \"A\" (1° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22/02/27",
@@ -204,7 +204,7 @@
         },
         "3_B": {
             "year": "3° Año \"B\" (1° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22/02/27",
@@ -284,7 +284,7 @@
         },
         "4_B": {
             "year": "4° Año \"B\" (2° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22",
@@ -325,7 +325,7 @@
         },
         "5_A": {
             "year": "5° Año \"A\" (2° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22",
@@ -369,7 +369,7 @@
         },
         "5_B": {
             "year": "5° Año \"B\" (2° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22",
@@ -412,7 +412,7 @@
         },
         "6_A": {
             "year": "6° Año \"A\" (2° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22",
@@ -460,7 +460,7 @@
         },
         "6_B": {
             "year": "6° Año \"B\" (2° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22",
@@ -516,7 +516,7 @@
         },
         "7_A": {
             "year": "7° Año \"A\" (2° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22",
@@ -549,7 +549,7 @@
         },
         "7_B": {
             "year": "7° Año \"B\" (2° Ciclo)",
-            "turno": "A confirmar",
+            "turno": "Mañana / Tarde",
             "dias": [
                 {
                     "dia": "LUNES 22",

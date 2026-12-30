@@ -114,3 +114,41 @@ Estas extensiones son recomendadas, pero no obligatorias:
 - **Code Spell Checker:** avisa de errores de ortografía en comentarios y nombres.
 
 Para revisar los PDF de trámites desde el editor, también sirve cualquier visor de PDF, aunque no sea una extensión de VS Code.
+
+---
+
+## 6. Índice del buscador
+
+El buscador del encabezado lee `data/search-index.json`. Cada página o recurso que se pueda encontrar tiene que estar en ese índice con esta forma:
+
+```json
+{
+    "title": "Título visible en el resultado",
+    "type": "Página",
+    "url": "noticias.html",
+    "description": "Una frase que explica qué hay en la página.",
+    "keywords": ["palabra", "otra palabra"]
+}
+```
+
+Reglas:
+
+- **Al crear una página nueva, sumala al índice en el mismo pull request.** Si no está, el buscador no la encuentra.
+- **El `type` tiene que ser uno de los valores del panel de administración.** Si necesitás un tipo nuevo, agregalo también en el bloque `buscador` de `admin/config.yml`. Si no, el panel no lo deja guardar.
+- **Los PDF llevan `"isPdf": true`** y las imágenes o audios, `"isMedia": true`. El resto de las entradas no necesitan esos campos.
+- **Las rutas internas son relativas** (`noticias.html`) y los enlaces externos llevan el dominio completo.
+- **El archivo tiene que ser `{ "items": [ ... ] }`**, no una lista suelta. Si lo cambiás a mano, mantené esa forma.
+
+---
+
+## 7. Panel de administración
+
+El contenido que se edita desde `/admin/` está declarado en `admin/config.yml`. Para la guía de uso de los editores, ver [docs/GUIA-PANEL-ADMIN.md](/docs/GUIA-PANEL-ADMIN.md).
+
+Al tocar la configuración:
+
+- **Una colección nueva se hace en tres pasos:** el JSON en `data/` con la forma `{ "items": [ ... ] }`, el bloque correspondiente en `admin/config.yml` y una prueba en el panel con al menos una entrada.
+- **Los nombres de los campos del JSON y de la configuración tienen que coincidir exactamente.** Un campo que está en un solo lado no aparece en el panel o se pierde al guardar.
+- **Las opciones de los campos `select` están escritas a mano.** Si se agrega un valor nuevo en un JSON, agregalo también en las opciones.
+- **Los cambios en `admin/config.yml` van en un commit propio**, con el formato de la sección 2 y una descripción de lo que se agregó o cambió en el panel.
+- **Los IDs de las noticias los asigna el script de `admin/index.html`.** No los escriba nadie a mano, salvo al migrar placeholders.
