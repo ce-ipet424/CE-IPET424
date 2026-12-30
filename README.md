@@ -26,43 +26,43 @@ Está hecho con HTML, CSS y JavaScript, sin frameworks ni proceso de compilació
 
 ## Estado del proyecto
 
-| Dato                        | Detalle                 |
-| :-------------------------- | :---------------------- |
-| Versión actual              | 0.62-alpha (29/12/2026) |
-| Inicio del desarrollo       | 7 de agosto de 2026     |
-| Lanzamiento previsto (v1.0) | 23 de marzo de 2027     |
-| Fase                        | Alpha                   |
-| Publicación                 | Cloudflare Pages        |
-| Licencia                    | MIT                     |
+| Dato                        | Detalle                   |
+| :-------------------------- | :------------------------ |
+| Versión actual              | 0.63.0-alpha (30/12/2026) |
+| Inicio del desarrollo       | 7 de agosto de 2026       |
+| Lanzamiento previsto (v1.0) | 23 de marzo de 2027       |
+| Fase                        | Alpha                     |
+| Publicación                 | Cloudflare Pages          |
+| Licencia                    | MIT                       |
 
 La fase alpha significa que el sitio ya funciona, pero algunas secciones todavía están vacías o incompletas, y la estructura puede cambiar de una versión a otra. El plan de cada versión está en [docs/ROADMAP.md](/docs/ROADMAP.md).
 
 ## Qué hay en el sitio
 
-| Página                       | Contenido                                                                       |
-| :--------------------------- | :------------------------------------------------------------------------------ |
-| `index.html`                 | Portal principal, con accesos a trámites, reglamento, herramientas y el Centro  |
-| `noticias.html`              | Sección de noticias preparada, todavía sin contenido                            |
-| `escuela.html`               | Información institucional del IPET N° 424 y sus especialidades                  |
-| `tramites.html`              | Trámites, formularios y documentos escolares                                    |
-| `examenes-coloquios.html`    | Mesas de exámenes y coloquios: fechas, horarios, materias y profesores          |
-| `horarios.html`              | Horarios por año y curso, con personalización y descarga en PNG o PDF           |
-| `nosotros.html`              | Quiénes somos, comisión directiva e integrantes                                 |
-| `proyectos.html`             | Proyectos, talleres, torneos y acción social del Centro                         |
-| `contacto.html`              | Formulario de consultas (Google Forms), canales oficiales y ubicación           |
-| `recursos.html`              | Descargas, símbolos patrios, mapas, banderas, escudos y teléfonos de emergencia |
-| `herramientas.html`          | Acceso a las herramientas de estudiantes                                        |
-| `generador-qr.html`          | Generador de código QR personalizable, con descarga                             |
-| `editor-texto.html`          | Herramientas de edición y contador de texto                                     |
-| `transcriptores.html`        | Transcriptor a código Morse y Braille                                           |
-| `feriados-y-efemerides.html` | Cultural: feriados próximos y efemérides nacionales y mundiales                 |
-| `simbolos-nacionales.html`   | Cultural: símbolos patrios y elementos nacionales de Argentina                  |
-| `calendario.html`            | Generador de calendario anual personalizable, con descarga                      |
-| `proyecto-web.html`          | Información sobre el sitio web                                                  |
-| `creditos.html`              | Créditos del proyecto y del equipo de desarrollo                                |
-| `aviso-legal.html`           | Aviso legal del sitio (licencia)                                                |
-| `terminos.html`              | Términos, condiciones y políticas de privacidad                                 |
-| `404.html`                   | Página de error                                                                 |
+| Página                       | Contenido                                                                                                 |
+| :--------------------------- | :-------------------------------------------------------------------------------------------------------- |
+| `index.html`                 | Portal principal, con accesos a trámites, reglamento, herramientas y el Centro                            |
+| `noticias.html`              | Noticias del Centro: tarjetas con lectura desplegable, imagen ampliable, enlace para compartir y paginado |
+| `escuela.html`               | Información institucional del IPET N° 424 y sus especialidades                                            |
+| `tramites.html`              | Trámites, formularios y documentos escolares                                                              |
+| `examenes-coloquios.html`    | Mesas de exámenes y coloquios: fechas, horarios, materias y profesores                                    |
+| `horarios.html`              | Horarios por año y curso, con personalización y descarga en PNG o PDF                                     |
+| `nosotros.html`              | Quiénes somos, comisión directiva e integrantes                                                           |
+| `proyectos.html`             | Proyectos, talleres, torneos y acción social del Centro                                                   |
+| `contacto.html`              | Formulario de consultas (Google Forms), canales oficiales y ubicación                                     |
+| `recursos.html`              | Descargas, símbolos patrios, mapas, banderas, escudos y teléfonos de emergencia                           |
+| `herramientas.html`          | Acceso a las herramientas de estudiantes                                                                  |
+| `generador-qr.html`          | Generador de código QR personalizable, con descarga                                                       |
+| `editor-texto.html`          | Herramientas de edición y contador de texto                                                               |
+| `transcriptores.html`        | Transcriptor a código Morse y Braille (ver [Pendientes conocidos](#pendientes-conocidos))                 |
+| `feriados-y-efemerides.html` | Cultural: feriados próximos y efemérides nacionales y mundiales                                           |
+| `simbolos-nacionales.html`   | Cultural: símbolos patrios y elementos nacionales de Argentina                                            |
+| `calendario.html`            | Generador de calendario anual personalizable, con descarga                                                |
+| `proyecto-web.html`          | Información sobre el sitio web                                                                            |
+| `creditos.html`              | Créditos del proyecto y del equipo de desarrollo                                                          |
+| `aviso-legal.html`           | Aviso legal del sitio (licencia)                                                                          |
+| `terminos.html`              | Términos, condiciones y políticas de privacidad                                                           |
+| `404.html`                   | Página de error                                                                                           |
 
 La mayoría de las páginas comparten el mismo encabezado y pie de página. Además tienen dos paneles laterales: uno de navegación entre subpáginas y otro de widgets (próximo feriado, efeméride del día, frase, datos curiosos, clima y hora, y vistas del sitio). Los paneles no aparecen en `terminos.html` ni en la página 404.
 
@@ -78,7 +78,9 @@ La mayoría de las páginas comparten el mismo encabezado y pie de página. Adem
 
 **Horarios y calendario.** Las dos páginas generan una versión personalizada que se puede descargar. Las preferencias de estilo se guardan en el navegador. La descarga de horarios usa html2canvas y jsPDF, y está en `js/modules/schedules.js`.
 
-**Buscador.** Se abre desde el encabezado o con `Alt + B`, y también con `Ctrl + K`. Busca en `data/search-index.json` por título, descripción, tipo y palabras clave, sin recargar la página.
+**Buscador.** Se abre desde el encabezado o con `Alt + B`, y también con `Ctrl + K`. Busca en `data/search-index.json` por título, descripción, tipo y palabras clave, sin recargar la página. El índice se edita desde el panel de administración, y el texto que muestra el buscador se escapa antes de insertarse.
+
+**Noticias.** La página `noticias.html` muestra las noticias de `data/news.json`, de la más reciente a la más antigua. Cada tarjeta tiene la fecha y la categoría en las esquinas, el título y el subtítulo a la izquierda, y la imagen a la derecha (en celular, debajo del texto). El botón **Leer** despliega el cuerpo de la noticia. Al tocar la imagen se abre en grande en el visor multimedia. Se muestran cinco noticias por vez, con los botones **Ver más** y **Ver todas**. Cada noticia tiene un enlace propio, `noticias.html#noticia-<id>`, que abre esa noticia directamente, y el botón **Compartir noticia** lo envía con el menú del dispositivo o lo copia al portapapeles.
 
 **Navegación rápida.** Con `Alt + Q` se abre un modal para moverse entre subpáginas con las flechas del teclado.
 
@@ -95,6 +97,12 @@ Además hay algunos easter eggs escondidos en el sitio. No se documentan acá.
 ## Panel de administración
 
 El contenido de `data/` se puede editar desde el navegador en `/admin/`, con Decap CMS. Para entrar hace falta una cuenta de GitHub con permiso de escritura sobre el repositorio. El inicio de sesión pasa por las funciones de `functions/api/`, que corren en Cloudflare Pages.
+
+Las colecciones editables son: frases del día, datos curiosos, efemérides, feriados, integrantes del Centro, mesas de examen, coloquios, horarios por curso, noticias, eventos, preguntas frecuentes e índice del buscador. La configuración está en `admin/config.yml`.
+
+Los cambios se guardan como borradores y pasan por el flujo editorial (_Drafts_, _In review_, _Ready_) antes de publicarse. Al guardar una noticia nueva, `admin/index.html` le asigna un número de identificador automáticamente. Ese número forma el enlace de la noticia y no se debe cambiar.
+
+Para los editores, la guía de uso está en [docs/GUIA-PANEL-ADMIN.md](/docs/GUIA-PANEL-ADMIN.md).
 
 El panel usa flujo editorial: los cambios quedan como borradores hasta que alguien los revisa y publica. Las colecciones editables son frases, datos curiosos, efemérides, feriados e integrantes del Centro. La configuración está en `admin/config.yml`.
 
@@ -148,7 +156,7 @@ El número de versión sigue un esquema semántico adaptado a la fase alpha. Un 
 
 El historial de la fase alpha desde la versión 0.40 está en [CHANGELOG.md](/CHANGELOG.md). Las versiones anteriores están en [docs/CHANGELOG-ALPHA.md](/docs/CHANGELOG-ALPHA.md), y [docs/CHANGELOG-BETA.md](/docs/CHANGELOG-BETA.md) queda reservado para la fase beta.
 
-La versión 0.62 agregó la página de exámenes y coloquios, cambió el fondo del sitio en celular y en pc, y ajustó los gradientes y colores de los temas.
+La versión 0.63 conectó el panel de administración con las páginas de exámenes, coloquios, horarios y noticias. Además rehizo la página de noticias y convirtió el índice del buscador a un formato editable.
 
 ## Datos personales
 
@@ -162,7 +170,7 @@ Las credenciales secretas, como `GITHUB_CLIENT_SECRET`, se guardan como variable
 
 ## Contribuir
 
-Antes de programar, revisá la guía en [docs/CONTRIBUTING.md](/docs/CONTRIBUTING.md). En resumen: los identificadores de código van en inglés, los comentarios en español, y cada commit empieza con la versión y la fase, por ejemplo `[0.62.1-alpha]`.
+Antes de programar, revisá la guía en [docs/CONTRIBUTING.md](/docs/CONTRIBUTING.md). Tiene dos secciones nuevas: el índice del buscador (cada página nueva tiene que sumarse a `data/search-index.json`) y los cambios en el panel de administración (cada colección nueva necesita su JSON, su bloque en `admin/config.yml` y una prueba en el panel). En resumen: los identificadores de código van en inglés, los comentarios en español, y cada commit empieza con la versión y la fase, por ejemplo `[0.62.1-alpha]`.
 
 Para reportar errores o proponer funciones hay plantillas de issue en `.github/ISSUE_TEMPLATE/`.
 

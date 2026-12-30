@@ -8,6 +8,16 @@ let searchIndexCache = null;
 const ADMIN_PASSKEY = "CE2027";
 const ADMIN_URL = "/admin/index.html";
 
+// Escapa texto antes de insertarlo como HTML (el índice lo editan personas desde el panel)
+function escapeHtml(text) {
+    return String(text ?? "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+}
+
 export function initHeader() {
     const modal = document.getElementById("header-modal");
     if (!modal) return;
@@ -99,7 +109,8 @@ async function initLiveSearch() {
         try {
             const response = await fetch("/data/search-index.json");
             if (!response.ok) throw new Error("No se pudo cargar el índice de búsqueda");
-            searchIndexCache = await response.json();
+            const data = await response.json();
+            searchIndexCache = Array.isArray(data) ? data : data.items || [];
         } catch (error) {
             console.error(error);
             resultsContainer.innerHTML = `<p class="modal-search-no-results">Error al cargar el buscador.</p>`;
@@ -117,16 +128,22 @@ async function initLiveSearch() {
         }
         // 2. Filtramos evaluando título, descripción, tipo Y el array de keywords
         const filtered = searchIndexCache.filter((item) => {
-            const matchTitle = item.title.toLowerCase().includes(query);
-            const matchDesc = item.description.toLowerCase().includes(query);
-            const matchType = item.type.toLowerCase().includes(query);
+            if (!item || !item.title) return false;
+            const matchTitle = String(item.title).toLowerCase().includes(query);
+            const matchDesc = String(item.description || "")
+                .toLowerCase()
+                .includes(query);
+            const matchType = String(item.type || "")
+                .toLowerCase()
+                .includes(query);
             // Revisamos si alguna de las palabras clave del array coincide con lo que se busca
             const matchKeywords =
-                item.keywords && item.keywords.some((keyword) => keyword.toLowerCase().includes(query));
+                Array.isArray(item.keywords) &&
+                item.keywords.some((keyword) => String(keyword).toLowerCase().includes(query));
             return matchTitle || matchDesc || matchType || matchKeywords;
         });
         if (filtered.length === 0) {
-            resultsContainer.innerHTML = `<p class="modal-search-no-results">No se encontraron resultados para "${query}".</p>`;
+            resultsContainer.innerHTML = `<p class="modal-search-no-results">No se encontraron resultados para "${escapeHtml(query)}".</p>`;
             return;
         }
         filtered.forEach((item) => {
@@ -136,7 +153,7 @@ async function initLiveSearch() {
                 // Si es PDF, le inyectamos los atributos para que abra con tu visor modal de lectura existente
                 resultLink.setAttribute("href", item.url);
                 resultLink.setAttribute("data-pdf-url", item.url);
-                resultLink.setAttribute("data-pdf-title", item.title);
+                resultLink.setAttribute("data-pdf-title", String(item.title));
                 resultLink.addEventListener("click", () => {
                     const modal = document.getElementById("header-modal");
                     if (modal) modal.classList.remove("is-active"); // Cierra el modal de búsqueda al abrir el PDF
@@ -145,9 +162,9 @@ async function initLiveSearch() {
                 resultLink.href = item.url;
             }
             resultLink.innerHTML = `
-                <span class="modal-search-result-type">${item.type}</span>
-                <span class="modal-search-result-title">${item.title}</span>
-                <p class="modal-search-result-description">${item.description}</p>
+                <span class="modal-search-result-type">${escapeHtml(item.type)}</span>
+                <span class="modal-search-result-title">${escapeHtml(item.title)}</span>
+                <p class="modal-search-result-description">${escapeHtml(item.description)}</p>
             `;
             resultsContainer.appendChild(resultLink);
         });

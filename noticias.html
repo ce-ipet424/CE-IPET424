@@ -33,9 +33,12 @@
         <title>Noticias y Novedades | Centro de Estudiantes IPET N° 424</title>
         <link rel="icon" id="favicon" type="image/png" href="/assets/img/favicons/light.png" sizes="any" />
         <link rel="manifest" href="/data/manifest.json" />
-        <!-- CSS Y JAVASCRIPT -->
+        <!-- CSS -->
         <link rel="stylesheet" href="/css/styles.css" />
+        <link rel="stylesheet" href="/css/modules/news.css" />
+        <!-- JAVASCRIPT -->
         <script type="module" src="/js/main.js"></script>
+        <script type="module" src="/js/modules/news.js"></script>
     </head>
 
     <body>
@@ -71,10 +74,7 @@
                     <div>
                         <span class="subpage-inline-pill">IPET N° 424</span>
                         <h2 class="subpage-hero-title">Noticias y Novedades</h2>
-                        <p class="text paragraph">
-                            Avisos del día a día, convocatorias y novedades del Centro. (Contenido de ejemplo listo para
-                            cargar).
-                        </p>
+                        <p class="text paragraph">Avisos del día a día, convocatorias y novedades del Centro.</p>
                     </div>
                     <img
                         src="/assets/img/mascot/hello.svg"
@@ -83,43 +83,14 @@
                     />
                 </div>
             </section>
-            <!-- SECCIÓN: TABLERO ASIMÉTRICO DE NOTICIAS -->
+            <!-- SECCIÓN: LISTADO DE NOTICIAS (se llena desde data/news.json) -->
             <section id="tablero-noticias" class="section-card" data-random-gradient>
                 <h2 class="subpage-block-title">Lo más reciente</h2>
-                <div class="subpage-news-grid">
-                    <article class="subpage-card subpage-news-featured">
-                        <span class="subpage-corner-badge">Destacado</span>
-                        <div>
-                            <h3>Reunión abierta de delegados y cursos</h3>
-                            <p class="text paragraph">
-                                Espacio de intercambio para acercar inquietudes de cada división, coordinar actividades
-                                y sumar propuestas estudiantiles.
-                            </p>
-                        </div>
-                        <a href="/contacto.html" class="button download-button">Enviar propuesta →</a>
-                    </article>
-
-                    <article class="subpage-card">
-                        <span class="subpage-corner-badge">Utilidades</span>
-                        <div>
-                            <h3>Generadores listos para usar</h3>
-                            <p class="text paragraph">
-                                Armá tu grilla horaria o calendario anual desde la sección de generadores.
-                            </p>
-                        </div>
-                        <a href="/herramientas.html" class="button download-button">Ir a Generadores →</a>
-                    </article>
-
-                    <article class="subpage-card">
-                        <span class="subpage-corner-badge">Comunidad</span>
-                        <div>
-                            <h3>Proyectos en movimiento</h3>
-                            <p class="text paragraph">
-                                Consultá las iniciativas y actividades que impulsa la comisión.
-                            </p>
-                        </div>
-                        <a href="/proyectos.html" class="button download-button">Ver Proyectos →</a>
-                    </article>
+                <p id="news-status" class="text paragraph">Cargando noticias...</p>
+                <div id="news-list" class="news-list"></div>
+                <div class="news-more-actions">
+                    <button id="news-button-more" type="button" class="button" hidden>Ver más</button>
+                    <button id="news-button-all" type="button" class="button" hidden>Ver todas</button>
                 </div>
             </section>
         </main>

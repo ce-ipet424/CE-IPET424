@@ -107,6 +107,7 @@ CE-IPET424/
 │   │   ├── exams.css                               # Panel de exámenes y coloquios
 │   │   ├── home.css                                # Página principal, index
 │   │   ├── members.css                             # Grilla de integrantes
+│   │   ├── news.css                                # Noticias y novedades
 │   │   ├── qr-code.css                             # Estilos del código QR
 │   │   ├── schedules.css                           # Horarios
 │   │   ├── text-tools.css                          # Herramientas de texto
@@ -115,24 +116,24 @@ CE-IPET424/
 ├── data/                                   # Contenido del sitio en JSON
 │   ├── coloquios.json                          # Coloquios de febrero
 │   ├── days.json                               # Efemérides
-│   ├── events.json                             # Eventos (vacío)
+│   ├── events.json                             # Eventos
 │   ├── exams.json                              # Exámenes generales
 │   ├── facts.json                              # Datos curiosos
-│   ├── faqs.json                               # Preguntas frecuentes (vacío)
+│   ├── faqs.json                               # Preguntas frecuentes
 │   ├── holidays.json                           # Feriados
 │   ├── manifest.json                           # Manifiesto para instalar el sitio como app
 │   ├── members.json                            # Integrantes del Centro: nombre y curso
-│   ├── news.json                               # Noticias (vacío)
+│   ├── news.json                               # Noticias
 │   ├── quotes.json                             # Frases del día
 │   ├── schedules.json                          # Horarios por año y curso
 │   ├── search-index.json                       # Índice que usa el buscador
-│   ├── team.json                               # Reservado para el equipo (vacío)
 │   └── version.json                            # Versión y fecha, leídas por el footer
 ├── docs/                                   # Documentación del proyecto
 │   ├── ARCHITECTURE.md                         # Este archivo: estructura del proyecto
 │   ├── CHANGELOG-ALPHA.md                      # Historial de cambios (fase Alpha)
 │   ├── CHANGELOG-BETA.md                       # Historial de cambios (fase Beta)
 │   ├── CONTRIBUTING.md                         # Guía de contribución y convenciones
+│   ├── GUIA-PANEL-ADMIN.md                     # Guía del panel de administración
 │   ├── MILESTONES.md                           # Hitos en el desarrollo
 │   └── ROADMAP.md                              # Plan de versiones hasta la 1.0
 ├── functions/                              # Funciones de Cloudflare Pages (backend mínimo)
@@ -168,6 +169,7 @@ CE-IPET424/
 │   │   ├── exams.css                               # Exámenes y coloquios
 │   │   ├── home.js                                 # Interactividad del index
 │   │   ├── members.js                              # Carga y muestra a los integrantes
+│   │   ├── news.js                                 # Noticias y novedades dinámicas
 │   │   ├── qr-code.js                              # Lógica del generador de QR
 │   │   ├── schedules.js                            # Horarios: filtros, colores y descarga
 │   │   ├── transcribers.js                         # Transcriptores morse y Braille

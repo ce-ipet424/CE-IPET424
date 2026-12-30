@@ -14,5 +14,44 @@
     </head>
     <body>
         <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+        <script>
+            // IDs numéricos automáticos para noticias (se ejecuta antes de guardar)
+            (function () {
+                function esIdValido(valor) {
+                    if (valor === undefined || valor === null || valor === "") return false;
+                    const n = Number(valor);
+                    return Number.isInteger(n) && n > 0;
+                }
+
+                function asignarIds(data) {
+                    const items = data.get("items");
+                    if (!items) return data;
+
+                    let siguiente = items
+                        .map((item) => Number(item.get("id")))
+                        .filter((n) => Number.isInteger(n) && n > 0)
+                        .reduce((max, n) => Math.max(max, n), 0);
+
+                    const conIds = items.map((item) => {
+                        if (esIdValido(item.get("id"))) return item;
+                        siguiente += 1;
+                        return item.set("id", siguiente);
+                    });
+
+                    return data.set("items", conIds);
+                }
+
+                if (window.CMS && typeof window.CMS.registerEventListener === "function") {
+                    window.CMS.registerEventListener({
+                        name: "preSave",
+                        handler: ({ entry }) => {
+                            const path = String(entry.get("path") || "");
+                            if (!path.endsWith("news.json")) return entry.get("data");
+                            return asignarIds(entry.get("data"));
+                        },
+                    });
+                }
+            })();
+        </script>
     </body>
 </html>

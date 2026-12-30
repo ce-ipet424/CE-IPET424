@@ -1,0 +1,16 @@
+{
+    "items": [
+        {
+            "pregunta": "[PLACEHOLDER] ¿Pregunta de ejemplo?",
+            "respuesta": "[PLACEHOLDER] Respuesta de ejemplo.",
+            "categoria": "Matriculación",
+            "imagen": ""
+        },
+        {
+            "pregunta": "[PLACEHOLDER] ¿Otra pregunta de ejemplo?",
+            "respuesta": "[PLACEHOLDER] Otra respuesta de ejemplo.",
+            "categoria": "Convivencia",
+            "imagen": ""
+        }
+    ]
+}

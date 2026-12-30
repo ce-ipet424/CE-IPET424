@@ -4,6 +4,37 @@
 
 ---
 
+## v0.63.0-alpha - Versión Principal (30/12/26)
+
+Actualización de Administración y Noticias
+
+PANEL DE ADMINISTRACIÓN
+
+- Ahora los coloquios, los exámenes y los horarios son editables desde el panel
+- El search index ahora también es editable y se cambió la estructura de los items
+- Se agregó una estructura de items a `faqs.json` y `events.json`, que ahora también son editables desde el panel
+- Las colecciones en `admin/config.yml` ahora están por orden alfabético del título
+
+NOTICIAS
+
+- Se agregó una estructura a `news.json` y ahora es editable desde el panel
+- Se cambió la estructura de `noticias.html` para mostrar noticias reales insertadas desde el json de noticias
+- La sección ahora debería mostrar tarjetas con las noticias con título, subtitulo, imagen, categoría, fecha y un botón para leer el cuerpo y compartir la noticia
+- Nuevos módulos `news.js` y `news.css` para esta subpágina
+- Nuevo script en `admin/index.html` para asignar un id a las noticias nuevas
+
+OTROS
+
+- Nuevas secciones en `CONTRIBUTING.md` explicando brevemente el funcionamiento del panel de administración y el buscador del sitio
+- Se actalizó una función de `header.js` para adaptarse a la nueva estructura del search index
+- Nuevo doc `GUIA-PANEL-ADMIN.md` para explicar detalladamente el uso y reglas del panel de administración
+- Se eliminó el campo "mesa" en `exams.json`
+- Se cambió "A confirmar" por "Mañana / Tarde" en el campo Turno de ``coloquios.json`
+- Se eliminó `team.json`
+- Se actualizó `humans.txt`, `ARCHITECTURE.md`, `README.md` y las fechas de `sitemap.xml`
+
+---
+
 ## v0.62.0-alpha - Versión Principal (26/12/26)
 
 Actualización de Exámenes, Coloquios y Fondo

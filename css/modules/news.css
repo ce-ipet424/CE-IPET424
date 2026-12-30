@@ -1,0 +1,128 @@
+/* ==========================================================================
+    NEWS.CSS - TARJETAS DE NOTICIAS (noticias.html)
+========================================================================== */
+
+.news-list {
+    display: grid;
+    gap: var(--space-md);
+}
+
+.news-card {
+    padding: var(--space-md);
+    gap: var(--space-sm);
+    scroll-margin-top: 140px;
+}
+
+/* Fecha y categoría en las esquinas superiores */
+.news-card-corners {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-xs);
+}
+
+.news-card-date,
+.news-card-category {
+    padding: 0.2rem 0.7rem;
+    border-radius: var(--radius-full);
+    font-weight: bold;
+    font-size: var(--fs-xs);
+}
+
+.news-card-date {
+    background: var(--bg-button);
+    color: var(--text-button);
+}
+
+.news-card-category {
+    background: var(--celeste3, var(--azul2));
+    color: var(--text-titles);
+}
+
+/* Dos columnas: texto a la izquierda, imagen a la derecha */
+.news-card-main {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    align-items: start;
+    gap: var(--space-md);
+}
+
+.news-card-main.has-image {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 40%);
+}
+
+.news-card-title {
+    margin: 0 0 var(--space-2xs);
+    font-size: var(--fs-lg);
+    line-height: var(--lh-tight);
+    font-family: var(--font-titles);
+}
+
+.news-card-subtitle {
+    margin: 0 0 var(--space-sm);
+    font-size: var(--fs-sm);
+    opacity: 0.85;
+}
+
+/* La imagen tiene tamaño fijo: no crece al pasar el mouse ni al cargar */
+.news-card-image {
+    display: block;
+    aspect-ratio: 4 / 3;
+    width: 100%;
+    max-height: 220px;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    border-radius: var(--radius-md);
+    background: none;
+    cursor: zoom-in;
+}
+
+.news-card-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: none;
+}
+
+.news-card-body {
+    padding-top: var(--space-sm);
+    border-top: 1px solid var(--border-widget, var(--gris2));
+}
+
+.news-card-body[hidden] {
+    display: none;
+}
+
+.news-card-actions {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: var(--space-sm);
+}
+
+.news-more-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: var(--space-md);
+    gap: var(--space-sm);
+}
+
+.news-more-actions[hidden],
+.news-more-actions button[hidden] {
+    display: none;
+}
+
+/* Celular: una sola columna, la imagen queda debajo del texto */
+@media (max-width: 720px) {
+    .news-card-main.has-image {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .news-card-image {
+        aspect-ratio: 16 / 9;
+        max-height: 200px;
+    }
+}

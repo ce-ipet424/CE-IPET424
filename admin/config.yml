@@ -1,12 +1,10 @@
 site_domain: https://ceipet424.pages.dev
-
 backend:
     name: github
     repo: ce-ipet424/CE-IPET424
     branch: main
     base_url: https://ceipet424.pages.dev
     auth_endpoint: api/auth
-
 publish_mode: editorial_workflow
 media_folder: assets/img/uploads
 public_folder: /assets/img/uploads
@@ -14,24 +12,443 @@ media_library:
     name: cloudinary
     config:
         cloud_name: ywp9lepl
-        api_key: 614246179125494
-
+        api_key: "614246179125494"
 collections:
     - name: contenido
       label: Contenido del sitio
       files:
-          - name: frases
-            label: Frases del día
-            file: /data/quotes.json
+          - name: coloquios
+            label: Coloquios
+            file: /data/coloquios.json
             format: json
             fields:
-                - label: Frases
-                  name: items
-                  widget: list
+                - label: Período
+                  name: periodo
+                  widget: string
+                - label: Cursos
+                  name: cursos
+                  widget: object
                   fields:
-                      - { label: Frase, name: quote, widget: text }
-                      - { label: Autor, name: author, widget: string }
-
+                      - label: 1° A
+                        name: 1_A
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 1° B
+                        name: 1_B
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 2° A
+                        name: 2_A
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 2° B
+                        name: 2_B
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 3° A
+                        name: 3_A
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 3° B
+                        name: 3_B
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 4° A
+                        name: 4_A
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 4° B
+                        name: 4_B
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 5° A
+                        name: 5_A
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 5° B
+                        name: 5_B
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 6° A
+                        name: 6_A
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 6° B
+                        name: 6_B
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 7° A
+                        name: 7_A
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
+                      - label: 7° B
+                        name: 7_B
+                        widget: object
+                        fields:
+                            - label: Año
+                              name: year
+                              widget: string
+                            - label: Turno
+                              name: turno
+                              widget: string
+                            - label: Días
+                              name: dias
+                              widget: list
+                              fields:
+                                  - label: Día
+                                    name: dia
+                                    widget: string
+                                  - label: Materias
+                                    name: materias
+                                    widget: list
+                                    fields:
+                                        - label: Materia
+                                          name: materia
+                                          widget: string
+                                        - label: Horario
+                                          name: horario
+                                          widget: string
+                                        - label: Profesor
+                                          name: profesor
+                                          widget: string
           - name: datos-curiosos
             label: Datos curiosos
             file: /data/facts.json
@@ -41,12 +458,21 @@ collections:
                   name: items
                   widget: list
                   fields:
-                      - { label: Dato, name: fact, widget: text }
                       - label: Temática
                         name: category
                         widget: select
-                        options: [Historia, Redes, Cultura Tech, Datos, Programación, Hardware, Lenguajes, Curiosidades]
-
+                        options:
+                            - Historia
+                            - Redes
+                            - Cultura Tech
+                            - Datos
+                            - Programación
+                            - Hardware
+                            - Lenguajes
+                            - Curiosidades
+                      - label: Dato
+                        name: fact
+                        widget: text
           - name: efemerides
             label: Efemérides
             file: /data/days.json
@@ -56,16 +482,60 @@ collections:
                   name: items
                   widget: list
                   fields:
-                      - {
-                            label: Fecha (MM-DD),
-                            name: fecha,
-                            widget: string,
-                            pattern: ['^\d{2}-\d{2}$', "Usá el formato MM-DD"],
-                        }
-                      - { label: Título, name: titulo, widget: string }
-                      - { label: Descripción, name: descripcion, widget: text }
-                      - { label: Tipo, name: tipo, widget: select, options: [nacional, mundial] }
-
+                      - label: Fecha (MM-DD)
+                        name: fecha
+                        widget: string
+                        pattern:
+                            - ^\d{2}-\d{2}$
+                            - Usá el formato MM-DD
+                      - label: Título
+                        name: titulo
+                        widget: string
+                      - label: Descripción
+                        name: descripcion
+                        widget: text
+                      - label: Tipo
+                        name: tipo
+                        widget: select
+                        options:
+                            - nacional
+                            - mundial
+          - name: eventos
+            label: Eventos
+            file: /data/events.json
+            format: json
+            fields:
+                - label: Eventos
+                  name: items
+                  widget: list
+                  fields:
+                      - label: Título
+                        name: titulo
+                        widget: string
+                      - label: Subtítulo
+                        name: subtitulo
+                        widget: string
+                      - label: Descripción
+                        name: descripcion
+                        widget: text
+                      - label: Fecha (AAAA-MM-DD)
+                        name: fecha
+                        widget: string
+                        pattern:
+                            - ^\d{4}-\d{2}-\d{2}$
+                            - Usá el formato AAAA-MM-DD
+                      - label: Categoría
+                        name: categoria
+                        widget: select
+                        options:
+                            - Cultural
+                            - Deportes
+                            - Taller
+                            - Institucional
+                      - label: Imagen (opcional)
+                        name: imagen
+                        widget: image
+                        required: false
           - name: feriados
             label: Feriados
             file: /data/holidays.json
@@ -75,147 +545,1378 @@ collections:
                   name: items
                   widget: list
                   fields:
-                      - {
-                            label: Fecha (AAAA-MM-DD),
-                            name: fecha,
-                            widget: string,
-                            pattern: ['^\d{4}-\d{2}-\d{2}$', "Usá el formato AAAA-MM-DD"],
-                        }
-                      - { label: Tipo, name: tipo, widget: select, options: [inamovible, trasladable, puente] }
-                      - { label: Nombre, name: nombre, widget: string }
-
+                      - label: Fecha (AAAA-MM-DD)
+                        name: fecha
+                        widget: string
+                        pattern:
+                            - ^\d{4}-\d{2}-\d{2}$
+                            - Usá el formato AAAA-MM-DD
+                      - label: Tipo
+                        name: tipo
+                        widget: select
+                        options:
+                            - inamovible
+                            - trasladable
+                            - puente
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+          - name: frases
+            label: Frases del día
+            file: /data/quotes.json
+            format: json
+            fields:
+                - label: Frases
+                  name: items
+                  widget: list
+                  fields:
+                      - label: Frase
+                        name: quote
+                        widget: text
+                      - label: Autor
+                        name: author
+                        widget: string
+          - name: horarios
+            label: Horarios por curso
+            file: /data/schedules.json
+            format: json
+            fields:
+                - label: 1° A
+                  name: 1_A
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 1° B
+                  name: 1_B
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 2° A
+                  name: 2_A
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 2° B
+                  name: 2_B
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 3° A
+                  name: 3_A
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 3° B
+                  name: 3_B
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 4° A
+                  name: 4_A
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 4° B
+                  name: 4_B
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 5° A
+                  name: 5_A
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 5° B
+                  name: 5_B
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 6° A
+                  name: 6_A
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 6° B
+                  name: 6_B
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 7° A
+                  name: 7_A
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+                - label: 7° B
+                  name: 7_B
+                  widget: object
+                  fields:
+                      - label: Año
+                        name: year
+                        widget: string
+                      - label: Filas
+                        name: rows
+                        widget: list
+                        types:
+                            - label: Materia
+                              name: subject
+                              widget: object
+                              fields:
+                                  - label: Horario
+                                    name: time
+                                    widget: string
+                                  - label: Lunes
+                                    name: monday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Martes
+                                    name: tuesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Miércoles
+                                    name: wednesday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Jueves
+                                    name: thursday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                                  - label: Viernes
+                                    name: friday
+                                    widget: object
+                                    fields:
+                                        - label: Materia
+                                          name: subject
+                                          widget: string
+                                        - label: Docente
+                                          name: teacher
+                                          widget: string
+                            - label: Recreo
+                              name: break
+                              widget: object
+                              fields:
+                                  - label: Texto
+                                    name: text
+                                    widget: string
+          - name: buscador
+            label: Índice del buscador
+            file: /data/search-index.json
+            format: json
+            fields:
+                - label: Entradas
+                  name: items
+                  widget: list
+                  fields:
+                      - label: Título
+                        name: title
+                        widget: string
+                      - label: Tipo
+                        name: type
+                        widget: select
+                        options:
+                            - Audio / Patria
+                            - Documentación
+                            - Herramienta
+                            - Imagen / Bandera
+                            - Imagen / Escudo
+                            - Imagen / Mapa
+                            - Legal
+                            - PDF / Institucional
+                            - PDF / Patria
+                            - PDF / Trámite
+                            - Página
+                            - Sección
+                      - label: Ruta o URL
+                        name: url
+                        widget: string
+                        hint: "Ruta relativa (ej: noticias.html) o enlace completo (https://...)"
+                      - label: Descripción
+                        name: description
+                        widget: text
+                      - label: Palabras clave
+                        name: keywords
+                        widget: list
+                        field:
+                            label: Palabra clave
+                            name: keyword
+                            widget: string
+                      - label: Es PDF
+                        name: isPdf
+                        widget: boolean
+                        required: false
+                      - label: Es multimedia
+                        name: isMedia
+                        widget: boolean
+                        required: false
           - name: integrantes
             label: Integrantes del Centro
             file: /data/members.json
             format: json
             fields:
-                - {
-                      label: Presidente,
-                      name: presidente,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Vicepresidente,
-                      name: vicepresidente,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Secretario general,
-                      name: sec-general,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Tesorero,
-                      name: tesorero,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Protesorero,
-                      name: protesorero,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Secretario de acción social,
-                      name: sec-accion-social,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Secretario de deporte,
-                      name: sec-deporte,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Secretario de RR. EE. y cultura,
-                      name: sec-rree-cultura,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Secretario estudiantil,
-                      name: sec-estudiantil,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Vocal 1,
-                      name: vocal-1,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Vocal 2,
-                      name: vocal-2,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Vocal 3,
-                      name: vocal-3,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
-                - {
-                      label: Vocal 4,
-                      name: vocal-4,
-                      widget: object,
-                      fields:
-                          [
-                              { label: Nombre, name: nombre, widget: string },
-                              { label: Curso, name: curso, widget: string },
-                          ],
-                  }
+                - label: Presidente
+                  name: presidente
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Vicepresidente
+                  name: vicepresidente
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Secretario general
+                  name: sec-general
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Tesorero
+                  name: tesorero
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Protesorero
+                  name: protesorero
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Secretario de acción social
+                  name: sec-accion-social
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Secretario de deporte
+                  name: sec-deporte
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Secretario de RR. EE. y cultura
+                  name: sec-rree-cultura
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Secretario estudiantil
+                  name: sec-estudiantil
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Vocal 1
+                  name: vocal-1
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Vocal 2
+                  name: vocal-2
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Vocal 3
+                  name: vocal-3
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+                - label: Vocal 4
+                  name: vocal-4
+                  widget: object
+                  fields:
+                      - label: Nombre
+                        name: nombre
+                        widget: string
+                      - label: Curso
+                        name: curso
+                        widget: string
+          - name: examenes
+            label: Mesas de examen
+            file: /data/exams.json
+            format: json
+            fields:
+                - label: Período
+                  name: periodo
+                  widget: string
+                - label: Mesas
+                  name: mesas
+                  widget: list
+                  fields:
+                      - label: Turno
+                        name: turno
+                        widget: select
+                        options:
+                            - MAÑANA
+                            - TARDE
+                      - label: Fecha
+                        name: fecha
+                        widget: string
+                      - label: Hora
+                        name: hora
+                        widget: string
+                      - label: Espacios curriculares
+                        name: espacios
+                        widget: list
+                        field:
+                            label: Espacio
+                            name: espacio
+                            widget: string
+                      - label: Docentes
+                        name: docentes
+                        widget: list
+                        field:
+                            label: Docente
+                            name: docente
+                            widget: string
+          - name: noticias
+            label: Noticias
+            file: /data/news.json
+            format: json
+            fields:
+                - label: Noticias
+                  name: items
+                  widget: list
+                  fields:
+                      - label: Identificador
+                        name: id
+                        widget: hidden
+                      - label: Título
+                        name: titulo
+                        widget: string
+                      - label: Subtítulo
+                        name: subtitulo
+                        widget: string
+                      - label: Descripción
+                        name: descripcion
+                        widget: text
+                      - label: Fecha (AAAA-MM-DD)
+                        name: fecha
+                        widget: string
+                        pattern:
+                            - ^\d{4}-\d{2}-\d{2}$
+                            - Usá el formato AAAA-MM-DD
+                      - label: Categoría
+                        name: categoria
+                        widget: select
+                        options:
+                            - Comunicado
+                            - Institucional
+                            - Urgente
+                            - Evento
+                      - label: Imagen (opcional)
+                        name: imagen
+                        widget: image
+                        required: false
+          - name: preguntas-frecuentes
+            label: Preguntas frecuentes
+            file: /data/faqs.json
+            format: json
+            fields:
+                - label: Preguntas
+                  name: items
+                  widget: list
+                  fields:
+                      - label: Pregunta
+                        name: pregunta
+                        widget: text
+                      - label: Respuesta
+                        name: respuesta
+                        widget: text
+                      - label: Categoría
+                        name: categoria
+                        widget: select
+                        options:
+                            - Matriculación
+                            - Asistencia
+                            - Convivencia
+                            - Trámites
+                      - label: Imagen (opcional)
+                        name: imagen
+                        widget: image
+                        required: false
