@@ -99,33 +99,33 @@
 }
 /* Contacto */
 .footer-link-instagram::before {
-    mask-image: url("/assets/img/icons/footer/link-instagram.svg");
+    mask-image: url("/assets/img/icons/social/instagram.svg");
 }
 .footer-link-email::before {
-    mask-image: url("/assets/img/icons/footer/link-mail.svg");
+    mask-image: url("/assets/img/icons/social/mail.svg");
 }
 .footer-link-location::before {
-    mask-image: url("/assets/img/icons/footer/link-location.svg");
+    mask-image: url("/assets/img/icons/social/location.svg");
 }
 /* Proyecto */
 .footer-link-source::before {
-    mask-image: url("/assets/img/icons/footer/link-github.svg");
+    mask-image: url("/assets/img/icons/social/github.svg");
 }
 .footer-link-changelog::before {
-    mask-image: url("/assets/img/icons/footer/link-changelog.svg");
+    mask-image: url("/assets/img/icons/social/changelog.svg");
 }
 .footer-link-credits::before {
-    mask-image: url("/assets/img/icons/footer/link-credits.svg");
+    mask-image: url("/assets/img/icons/social/credits.svg");
 }
 /* Legal */
 .footer-link-terms::before {
-    mask-image: url("/assets/img/icons/footer/link-terms.svg");
+    mask-image: url("/assets/img/icons/social/terms.svg");
 }
 .footer-link-conduct::before {
-    mask-image: url("/assets/img/icons/footer/link-code-of-conduct.svg");
+    mask-image: url("/assets/img/icons/social/code-of-conduct.svg");
 }
 .footer-link-license::before {
-    mask-image: url("/assets/img/icons/footer/link-license.svg");
+    mask-image: url("/assets/img/icons/social/license.svg");
 }
 
 .footer-copyright {

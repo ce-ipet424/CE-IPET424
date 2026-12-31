@@ -66,6 +66,18 @@ OTROS
 - Se cambió la categoría y algunas palabras clave del generador de horarios en `search-index.json`
 - Se actualizó `ARCHITECTURE.md` y las fechas de `sitemap.xml`
 
+### v0.63.4-alpha (31/12/26)
+
+- Se reorganizó la carpeta `assets/img/icons` en carpetas semánticas en lugar de carpetas por componente/elemento
+    - `actions/`: contiene los iconos de `header/` que son botones, y nuevos iconos de botones para el futuro
+    - `social/`: contiene los iconos de `footer/`
+    - `nav/`: contiene los iconos de `quick-nav/` y `header/` que pertenecen a enlaces
+    - `decor/`: contiene los iconos de `widget/` y `banners/`
+- Se actualizaron todas las rutas
+- Se quitó el sufijo button- en los botones del header
+- Se quitó el sufijo link- en los iconos del footer
+- Los iconos de los widgets y del banner fueron renombrados a su contenido real en lugar del nombre del widget/banner
+
 ---
 
 ## v0.62.0-alpha - Versión Principal (26/12/26)
