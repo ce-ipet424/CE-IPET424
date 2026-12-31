@@ -55,6 +55,17 @@ OTROS
 - Ahora estos modales tienen 2 columnas en celular
 - Ahora los preview de archivos tienen cursor: zoom-in
 
+### v0.63.3-alpha (31/12/26)
+
+- Nuevos links en el menú y el quick nav, hacia `eventos.html` y nuevos svg para estos links
+- Nueva opción de búsqueda para `eventos.html`
+- Archivos `events.css` y `events.js` vacíos de momento
+- `controls.css` se movió a `css/components/` y ahora se importa en `styles.css`
+- Se eliminó la importación de este archivo en calendario, editor de texto, coloquios, generador qr, horarios y transcriptores
+- Se quitó la tarjeta de horarios de `herramientas.html`
+- Se cambió la categoría y algunas palabras clave del generador de horarios en `search-index.json`
+- Se actualizó `ARCHITECTURE.md` y las fechas de `sitemap.xml`
+
 ---
 
 ## v0.62.0-alpha - Versión Principal (26/12/26)

@@ -79,6 +79,7 @@ CE-IPET424/
 │   │   ├── banners.css                             # Banners de aviso
 │   │   ├── buttons.css                             # Botones
 │   │   ├── cards.css                               # Tarjetas
+│   │   ├── controls.css                            # Paneles de personalización
 │   │   ├── inputs.css                              # Campos de formulario y controles
 │   │   ├── modals.css                              # Ventanas modales
 │   │   ├── pills.css                               # Pastillas transparentes
@@ -103,7 +104,7 @@ CE-IPET424/
 │   │   └── subpages.css                            # Subpáginas
 │   ├── modules/                                # Estilos de subpáginas con lógica propia
 │   │   ├── calendar.css                            # Calendario
-│   │   ├── controls.css                            # Paneles de personalización
+│   │   ├── events.css                              # Próximos eventos
 │   │   ├── exams.css                               # Panel de exámenes y coloquios
 │   │   ├── home.css                                # Página principal, index
 │   │   ├── members.css                             # Grilla de integrantes
@@ -166,6 +167,7 @@ CE-IPET424/
 │   │   └── version.js                              # Muestra la versión leída de version.json
 │   ├── modules/                                # Lógica de subpáginas específicas
 │   │   ├── calendar.js                             # Calendario descargable
+│   │   ├── events.js                               # Próximos eventos
 │   │   ├── exams.css                               # Exámenes y coloquios
 │   │   ├── home.js                                 # Interactividad del index
 │   │   ├── members.js                              # Carga y muestra a los integrantes
@@ -185,6 +187,7 @@ CE-IPET424/
 ├── creditos.html                           # Créditos del equipo de desarrollo
 ├── editor-texto.html                       # Herramientas de editor y contador de texto
 ├── escuela.html                            # Información institucional de la escuela
+├── eventos.html                            # Próximos eventos y actividades en el colegio
 ├── examenes-coloquios.html                 # Mesas de examen, coloquios y previas
 ├── feriados-y-efemerides.html              # Cultura: feriados y efemérides mundiales/nacionales
 ├── generador-qr.html                       # Código QR personalizable

@@ -15,6 +15,13 @@
             "keywords": ["noticias", "novedades", "avisos", "comunicados", "eventos"]
         },
         {
+            "title": "Eventos",
+            "type": "Página",
+            "url": "/eventos.html",
+            "description": "Próximos eventos y actividades en la escuela.",
+            "keywords": ["eventos", "proximos", "avisos", "comunicados", "eventos"]
+        },
+        {
             "title": "Sobre Nosotros",
             "type": "Página",
             "url": "/nosotros.html",
@@ -123,8 +130,8 @@
             "title": "Herramientas Estudiantiles",
             "type": "Página",
             "url": "/herramientas.html",
-            "description": "Generador de horarios, calendarios y utilidades.",
-            "keywords": ["herramientas", "horarios", "calendarios", "generador", "utilidades"]
+            "description": "Generadores, calendarios y utilidades.",
+            "keywords": ["herramientas", "qr", "calendarios", "generador", "utilidades", "transcriptores"]
         },
         {
             "title": "Feriados y Efemérides",
@@ -162,10 +169,10 @@
             "keywords": ["creditos", "desarrollador", "autor", "version"]
         },
         {
-            "title": "Generador de Horarios",
-            "type": "Herramienta",
+            "title": "Horarios por Curso",
+            "type": "Página",
             "url": "/horarios.html",
-            "description": "Consultá los módulos de clases por curso y descargá tu grilla.",
+            "description": "Consultá los horarios de clases por curso y descargá tu grilla.",
             "keywords": ["horarios", "modulos", "clases", "cursos", "grilla", "generador de horarios"]
         },
         {
