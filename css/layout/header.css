@@ -231,6 +231,9 @@
 .header-dropdown-content .header-nav-link[href="/noticias.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-noticias.svg");
 }
+.header-dropdown-content .header-nav-link[href="/eventos.html"]::before {
+    mask-image: url("/assets/img/icons/header/nav-eventos.svg");
+}
 .header-dropdown-content .header-nav-link[href="/escuela.html"]::before {
     mask-image: url("/assets/img/icons/header/nav-escuela.svg");
 }
