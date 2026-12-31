@@ -62,23 +62,24 @@ function renderCard(item) {
 
     return `
         <article class="subpage-card news-card" id="${cardId}" data-news-id="${escapeHtml(item.id)}">
-            <header class="news-card-corners">
-                <span class="news-card-date">${escapeHtml(formatFecha(item.fecha))}</span>
-                <span class="news-card-category">${escapeHtml(item.categoria)}</span>
-            </header>
             <div class="news-card-main${tieneImagen ? " has-image" : ""}">
                 <div class="news-card-text">
+                    <span class="news-card-category">${escapeHtml(item.categoria)}</span>
                     <h3 class="news-card-title">${titulo}</h3>
                     ${item.subtitulo ? `<p class="news-card-subtitle">${escapeHtml(item.subtitulo)}</p>` : ""}
-                    <button type="button" class="button news-toggle" aria-expanded="false" aria-controls="${bodyId}">Leer</button>
+                    <div class="news-card-divider" aria-hidden="true"></div>
+                    <time class="news-card-date" datetime="${escapeHtml(item.fecha)}">${escapeHtml(formatFecha(item.fecha))}</time>
+                    <div class="news-card-body" id="${bodyId}" data-expanded="false">
+                        ${paragraphs(item.descripcion)}
+                    </div>
+                    <div class="news-card-footer">
+                        <button type="button" class="news-toggle" aria-expanded="false" aria-controls="${bodyId}">Leer más →</button>
+                        <button type="button" class="news-share-inline" aria-label="Compartir noticia ${titulo}" title="Compartir">
+                            <span class="news-share-icon" aria-hidden="true"></span>
+                        </button>
+                    </div>
                 </div>
                 ${imagen}
-            </div>
-            <div class="news-card-body" id="${bodyId}" hidden>
-                ${paragraphs(item.descripcion)}
-                <div class="news-card-actions">
-                    <button type="button" class="button news-share">Compartir noticia</button>
-                </div>
             </div>
         </article>`;
 }
@@ -103,9 +104,9 @@ function mostrarNoticia(cardId) {
     const boton = card.querySelector(".news-toggle");
     const cuerpo = card.querySelector(".news-card-body");
     if (boton && cuerpo) {
-        cuerpo.hidden = false;
+        cuerpo.dataset.expanded = "true";
         boton.setAttribute("aria-expanded", "true");
-        boton.textContent = "Ocultar";
+        boton.textContent = "Leer menos ←";
     }
     requestAnimationFrame(() => card.scrollIntoView({ behavior: "smooth", block: "start" }));
 }
@@ -212,14 +213,14 @@ export async function initNews() {
         const toggle = e.target.closest(".news-toggle");
         if (toggle) {
             const cuerpo = card.querySelector(".news-card-body");
-            const abierta = !cuerpo.hidden;
-            cuerpo.hidden = abierta;
+            const abierta = cuerpo.dataset.expanded === "true";
+            cuerpo.dataset.expanded = String(!abierta);
             toggle.setAttribute("aria-expanded", String(!abierta));
-            toggle.textContent = abierta ? "Leer" : "Ocultar";
+            toggle.textContent = abierta ? "Leer más →" : "Leer menos ←";
             return;
         }
 
-        if (e.target.closest(".news-share")) {
+        if (e.target.closest(".news-share-inline")) {
             compartirNoticia(card);
         }
     });

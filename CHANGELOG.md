@@ -37,6 +37,24 @@ OTROS
 
 - La función de `initNews` ahora se inicializa al final del archivo `news.js` (anteriormente no se iniciaba)
 
+### v0.63.2-alpha (31/12/26)
+
+- Se cambió completamente la apariencia de las tarjetas de noticias
+    - Ya no están contenidas en una tarjeta todas juntas
+    - Ya no tienen gradiente aleatorio
+    - El título y subtítulo se encuentran alineados a la izquierda, debajo la fecha y el cuerpo también a la izquierda
+    - El cuerpo se muestra por defecto hasta cortarse, y se amplía con el botón de Leer más
+    - La tarjeta pro defecto se ajusta al tamaño de la imagen (la cual mantiene su proporción en lugar de un tamaño fijo)
+    - El botón de Leer más ahora tiene estilo de texto, y cambia dependiendo de si se le dio clic o no
+    - Ahora el botón de compartir se encunetra a la misma altura que el de Leer más, y es un icono en lugar de un botón por defecto
+    - La etiqueta de categoría ahora no es ovalada
+- Muchos cambios en `news.css` y `news.js`
+- La página de noticias ya no tiene nav ni título tipo hero
+- Nuevo archivo `eventos.html` para una futura página
+- Ahora el modal de temas tiene una clase para que se acomode en dos columnas, y el de configuración una clase diferente para que se acomode en tres columnas
+- Ahora estos modales tienen 2 columnas en celular
+- Ahora los preview de archivos tienen cursor: zoom-in
+
 ---
 
 ## v0.62.0-alpha - Versión Principal (26/12/26)

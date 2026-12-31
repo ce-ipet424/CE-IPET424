@@ -425,14 +425,20 @@
 .modal-body::-webkit-scrollbar-thumb:hover {
     background-color: var(--scrollbar-thumb-hover);
 }
-.modal-config-columns {
+.modal-config-two-columns {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-sm);
+}
+
+.modal-config-three-columns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: var(--space-sm);
 }
 
 @media (min-width: 640px) {
-    .modal-config-columns {
+    .modal-config-three-columns {
         grid-template-columns: repeat(3, minmax(0, 1fr));
     }
 }
