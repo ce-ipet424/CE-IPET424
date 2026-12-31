@@ -4,77 +4,171 @@
 
 .news-list {
     display: grid;
-    gap: var(--space-md);
+    grid-template-columns: minmax(0, 1fr);
+    gap: var(--space-lg, 1.5rem);
 }
 
+/* Cada noticia es su propia tarjeta independiente */
 .news-card {
-    padding: var(--space-md);
-    gap: var(--space-sm);
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-lg, 1.5rem);
+    gap: var(--space-sm, 0.75rem);
+    border: 1px solid var(--border-widget, rgba(0, 0, 0, 0.1));
+    border-radius: var(--radius-lg, 1.25rem);
+    background: var(--bg-card, #ffffff);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+    text-align: left;
     scroll-margin-top: 140px;
 }
 
-/* Fecha y categoría en las esquinas superiores */
-.news-card-corners {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: space-between;
-    gap: var(--space-xs);
-}
-
-.news-card-date,
-.news-card-category {
-    padding: 0.2rem 0.7rem;
-    border-radius: var(--radius-full);
-    font-weight: bold;
-    font-size: var(--fs-xs);
-}
-
-.news-card-date {
-    background: var(--bg-button);
-    color: var(--text-button);
-}
-
-.news-card-category {
-    background: var(--celeste3, var(--azul2));
-    color: var(--text-titles);
-}
-
-/* Dos columnas: texto a la izquierda, imagen a la derecha */
+/* Dos columnas: bloque editorial a la izquierda, imagen a la derecha */
 .news-card-main {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
-    align-items: start;
-    gap: var(--space-md);
+    align-items: stretch;
+    gap: var(--space-lg, 1.5rem);
 }
 
 .news-card-main.has-image {
-    grid-template-columns: minmax(0, 1fr) minmax(0, 40%);
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.9fr);
+}
+
+.news-card-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-width: 0;
+    text-align: left;
+}
+
+/* Badge de categoría (alineado al estilo de subpágina/pill) */
+.news-card-category {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: var(--space-sm, 0.65rem);
+    padding: 0.25rem 0.75rem;
+    border-radius: var(--radius-full, 999px);
+    background: var(--celeste3, var(--azul2, #dceeff));
+    color: var(--text-titles, #0f3b66);
+    font-weight: 700;
+    font-size: var(--fs-xs, 0.75rem);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
 }
 
 .news-card-title {
-    margin: 0 0 var(--space-2xs);
-    font-size: var(--fs-lg);
-    line-height: var(--lh-tight);
+    margin: 0 0 var(--space-2xs, 0.35rem);
+    font-size: clamp(1.35rem, 2.2vw, 1.8rem);
+    line-height: 1.2;
     font-family: var(--font-titles);
+    text-align: left;
 }
 
 .news-card-subtitle {
-    margin: 0 0 var(--space-sm);
-    font-size: var(--fs-sm);
+    margin: 0 0 var(--space-sm, 0.75rem);
+    font-size: clamp(1rem, 1.3vw, 1.12rem);
+    line-height: 1.45;
+    text-align: left;
     opacity: 0.85;
 }
 
-/* La imagen tiene tamaño fijo: no crece al pasar el mouse ni al cargar */
+/* Divisoria 1: entre subtítulo y fecha */
+.news-card-divider {
+    width: 100%;
+    height: 1px;
+    margin: var(--space-2xs, 0.35rem) 0;
+    background: var(--border-widget, rgba(15, 23, 42, 0.12));
+}
+
+.news-card-date {
+    padding: 0.25rem 0;
+    color: var(--text-muted, #475569);
+    font-size: var(--fs-sm, 0.92rem);
+    text-align: left;
+}
+
+/* Divisoria 2 + fila inferior (Leer más a la izquierda, compartir a la derecha) */
+.news-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    margin-top: auto;
+    padding-top: var(--space-xs, 0.5rem);
+    gap: var(--space-sm, 0.75rem);
+    border-top: 1px solid var(--border-widget, rgba(15, 23, 42, 0.12));
+}
+
+/* Botón "Leer más" con aspecto de texto/enlace tipo WhatsApp */
+.button.news-toggle,
+.news-toggle {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.15rem 0;
+    gap: 0.25rem;
+    border: 0;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+    color: var(--azul1, #0b5ed7);
+    font-weight: 600;
+    font-size: var(--fs-sm, 0.95rem);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.button.news-toggle:hover,
+.news-toggle:hover {
+    transform: none;
+    background: transparent;
+    text-decoration: underline;
+}
+
+.button.news-share-inline,
+.news-share-inline {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.35rem;
+    border: 0;
+    background: transparent;
+    color: var(--text-muted, #475569);
+    cursor: pointer;
+}
+
+.button.news-share-inline:hover,
+.news-share-inline:hover {
+    border-radius: var(--radius-full, 999px);
+    background: rgba(15, 23, 42, 0.05);
+    color: var(--azul1, #0b5ed7);
+}
+.news-share-icon {
+    display: block;
+    width: 18px;
+    height: 18px;
+    background-color: currentColor;
+    -webkit-mask-image: url("/assets/img/icons/header/button-share.svg");
+    mask-image: url("/assets/img/icons/header/button-share.svg");
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+}
+
+/* Imagen alineada a la altura del bloque de texto */
 .news-card-image {
     display: block;
-    aspect-ratio: 4 / 3;
     width: 100%;
-    max-height: 220px;
+    height: 100%;
+    min-height: 220px;
+    max-height: 300px;
     padding: 0;
     overflow: hidden;
     border: 0;
-    border-radius: var(--radius-md);
+    border-radius: var(--radius-md, 0.9rem);
     background: none;
     cursor: zoom-in;
 }
@@ -87,9 +181,15 @@
     transform: none;
 }
 
+/* Cuerpo expandido: siempre alineado a la izquierda como párrafo */
 .news-card-body {
-    padding-top: var(--space-sm);
-    border-top: 1px solid var(--border-widget, var(--gris2));
+    padding-top: var(--space-sm, 0.75rem);
+    border-top: 1px solid var(--border-widget, rgba(15, 23, 42, 0.12));
+    text-align: left;
+}
+
+.news-card-body .paragraph {
+    text-align: left;
 }
 
 .news-card-body[hidden] {
@@ -99,15 +199,15 @@
 .news-card-actions {
     display: flex;
     justify-content: flex-end;
-    margin-top: var(--space-sm);
+    margin-top: var(--space-sm, 0.75rem);
 }
 
 .news-more-actions {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    margin-top: var(--space-md);
-    gap: var(--space-sm);
+    margin-top: var(--space-md, 1rem);
+    gap: var(--space-sm, 0.75rem);
 }
 
 .news-more-actions[hidden],
@@ -115,14 +215,63 @@
     display: none;
 }
 
-/* Celular: una sola columna, la imagen queda debajo del texto */
+/* Celular: una sola columna */
 @media (max-width: 720px) {
     .news-card-main.has-image {
         grid-template-columns: minmax(0, 1fr);
     }
 
     .news-card-image {
-        aspect-ratio: 16 / 9;
-        max-height: 200px;
+        aspect-ratio: 16 / 10;
+        height: auto;
+        min-height: 180px;
+        max-height: 230px;
     }
+}
+
+/* Badge de categoría: menos redondeado, tipo etiqueta editorial */
+.news-card-category {
+    display: inline-flex;
+    align-items: center;
+    margin-bottom: var(--space-sm, 0.65rem);
+    padding: 0.22rem 0.6rem;
+    border-radius: var(--radius-sm, 0.45rem);
+    background: var(--celeste3, var(--azul2, #dceeff));
+    color: var(--text-titles, #0f3b66);
+    font-weight: 700;
+    font-size: var(--fs-xs, 0.75rem);
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+}
+
+/* Adelanto debajo de la fecha; al expandir muestra todo el cuerpo */
+.news-card-body {
+    display: -webkit-box;
+    width: 100%;
+    margin-top: var(--space-2xs, 0.3rem);
+    margin-bottom: var(--space-sm, 0.75rem);
+    text-align: left;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+
+    overflow: hidden;
+}
+
+.news-card-body[data-expanded="true"] {
+    display: block;
+    -webkit-line-clamp: unset;
+    -webkit-line-clamp: unset;
+    line-clamp: unset;
+
+    overflow: visible;
+}
+
+.news-card-body .paragraph {
+    margin: 0 0 0.5rem;
+    text-align: left;
+}
+
+.news-card-body .paragraph:last-child {
+    margin-bottom: 0;
 }
