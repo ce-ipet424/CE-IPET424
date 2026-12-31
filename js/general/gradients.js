@@ -11,11 +11,11 @@ const DISABLED_CLASSES = ["high-contrast-mode", "code-mode"];
 // Dos paletas por modo: palette1 (más suave/base) y palette2 (más intensa/acento)
 const MODE_PALETTES = {
     light: {
-        palette1: ["#a8e4fa", "#fff", "#7cd7f8"],
+        palette1: ["#a8e4fa", "#fff"],
         palette2: ["#50c9f5", "#7cd7f8", "#ab89fc", "#00c4ff", "#0088ff"],
     },
     dark: {
-        palette1: ["#000745", "#010f8f", "#012eab", "#014cc7"],
+        palette1: ["#000745", "#010f8f"],
         palette2: ["#000745", "#010f8f", "#012eab", "#014cc7"],
     },
     colorblind: {

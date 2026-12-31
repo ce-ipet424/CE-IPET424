@@ -85,6 +85,15 @@ OTROS
 - Estos tres grupos de iconos ahora son un poco más oscuros
 - Los cuadritos del quick-nav ahora se agrandan al hacer hover/focus en lugar de achicarse
 
+### v0.63.6-alpha (31/12/26)
+
+- Se eliminaron los iconos de navegación exclusivos del quick nav
+- Los iconos del header ya no incluyen el prefijo nav- por lo que también son utilizados por el quick nav
+    - En consecuencia, algunos iconos del quick nav fueron cambiados
+- Se eliminó un color de la paleta 1 de modo claro y dos colores de la paleta 1 de modo oscuro (`gradients.js`)
+- La tarjeta del quick nav ya no tiene una altura fija
+- Se actualizó `ARCHITECTURE.md`
+
 ---
 
 ## v0.62.0-alpha - Versión Principal (26/12/26)
