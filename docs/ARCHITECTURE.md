@@ -34,10 +34,10 @@ CE-IPET424/
 │   │   │   ├── members/                                # Fotos de integrantes del Centro
 │   │   │   └── school/                                 # Fotos de la escuela (vacío)
 │   │   ├── icons/
-│   │   │   ├── buttons/                                # Reservado para íconos de botones (vacío)
-│   │   │   ├── footer/                                 # Íconos del pie de página
-│   │   │   ├── header/                                 # Íconos del encabezado
-│   │   │   └── widget/                                 # Íconos de los widgets
+│   │   │   ├── actions/                                # Botones interactivos
+│   │   │   ├── decor/                                  # Íconos decorativos
+│   │   │   ├── nav/                                    # Enlaces y navegación
+│   │   │   └── social/                                 # Redes y marcas
 │   │   ├── logos/
 │   │   │   ├── app/                                    # Logos para la app instalable (PWA)
 │   │   │   ├── ce/                                     # Insignias del Centro de Estudiantes, por temporada

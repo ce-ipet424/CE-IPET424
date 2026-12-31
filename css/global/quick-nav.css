@@ -21,7 +21,7 @@
     width: 100%;
     max-width: 95% !important;
     height: 100%;
-    max-height: 80%;
+    max-height: 80% !important;
 }
 .quick-nav-hint {
     margin: 0 0 var(--space-xs) 0;
@@ -47,20 +47,92 @@
         transform 0.12s ease;
 }
 .quick-nav-item a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2xs);
     color: inherit;
     font-weight: bold;
     font-size: var(--fs-base);
     text-align: center;
     text-decoration: none;
 }
-.quick-nav-item img {
-    width: auto;
+.quick-nav-icon {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 3.5rem;
     height: 3.5rem;
+    background-color: var(--celeste1);
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-size: contain;
+    mask-size: contain;
 }
 .quick-nav-item:hover,
 .quick-nav-item.is-active {
-    transform: scale(0.85);
+    transform: scale(1.1);
     background: var(--bg-widget-hover);
+}
+
+/* --- Máscaras de íconos --- */
+.quick-nav-icon--inicio {
+    -webkit-mask-image: url("/assets/img/icons/nav/inicio.svg");
+    mask-image: url("/assets/img/icons/nav/inicio.svg");
+}
+.quick-nav-icon--noticias {
+    -webkit-mask-image: url("/assets/img/icons/nav/noticias.svg");
+    mask-image: url("/assets/img/icons/nav/noticias.svg");
+}
+.quick-nav-icon--eventos {
+    -webkit-mask-image: url("/assets/img/icons/nav/eventos.svg");
+    mask-image: url("/assets/img/icons/nav/eventos.svg");
+}
+.quick-nav-icon--escuela {
+    -webkit-mask-image: url("/assets/img/icons/nav/escuela.svg");
+    mask-image: url("/assets/img/icons/nav/escuela.svg");
+}
+.quick-nav-icon--tramites {
+    -webkit-mask-image: url("/assets/img/icons/nav/tramites.svg");
+    mask-image: url("/assets/img/icons/nav/tramites.svg");
+}
+.quick-nav-icon--examenes {
+    -webkit-mask-image: url("/assets/img/icons/nav/examenes-coloquios.svg");
+    mask-image: url("/assets/img/icons/nav/examenes-coloquios.svg");
+}
+.quick-nav-icon--horarios {
+    -webkit-mask-image: url("/assets/img/icons/nav/horarios.svg");
+    mask-image: url("/assets/img/icons/nav/horarios.svg");
+}
+.quick-nav-icon--nosotros {
+    -webkit-mask-image: url("/assets/img/icons/nav/nosotros.svg");
+    mask-image: url("/assets/img/icons/nav/nosotros.svg");
+}
+.quick-nav-icon--proyectos {
+    -webkit-mask-image: url("/assets/img/icons/nav/proyectos.svg");
+    mask-image: url("/assets/img/icons/nav/proyectos.svg");
+}
+.quick-nav-icon--contacto {
+    -webkit-mask-image: url("/assets/img/icons/nav/contacto.svg");
+    mask-image: url("/assets/img/icons/nav/contacto.svg");
+}
+.quick-nav-icon--recursos {
+    -webkit-mask-image: url("/assets/img/icons/nav/recursos.svg");
+    mask-image: url("/assets/img/icons/nav/recursos.svg");
+}
+.quick-nav-icon--herramientas {
+    -webkit-mask-image: url("/assets/img/icons/nav/herramientas.svg");
+    mask-image: url("/assets/img/icons/nav/herramientas.svg");
+}
+.quick-nav-icon--efemerides {
+    -webkit-mask-image: url("/assets/img/icons/nav/feriados-y-efemerides.svg");
+    mask-image: url("/assets/img/icons/nav/feriados-y-efemerides.svg");
+}
+.quick-nav-icon--simbolos {
+    -webkit-mask-image: url("/assets/img/icons/nav/simbolos-nacionales.svg");
+    mask-image: url("/assets/img/icons/nav/simbolos-nacionales.svg");
 }
 
 /* ==========================================
@@ -75,7 +147,8 @@
         grid-template-rows: repeat(3, auto);
         grid-template-columns: repeat(5, auto);
     }
-    .quick-nav-item img {
+    .quick-nav-icon {
+        width: 5rem;
         height: 5rem;
     }
 }

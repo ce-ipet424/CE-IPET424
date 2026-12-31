@@ -19,13 +19,13 @@
         <!-- Cuadrícula 2x2 de iconos (Config, Accesibilidad, Temas, Opciones) -->
         <div class="header-mobile-buttons" aria-label="Controles rápidos">
             <button type="button" class="header-mobile-button" id="header-mobile-button-search" title="Buscar">
-                <img src="/assets/img/icons/actions/search.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--search" aria-hidden="true"></span>
             </button>
             <button type="button" class="header-mobile-button" id="header-mobile-button-settings" title="Configuración">
-                <img src="/assets/img/icons/actions/settings.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--settings" aria-hidden="true"></span>
             </button>
             <button type="button" class="header-mobile-button" id="header-mobile-button-menu" title="Menú">
-                <img src="/assets/img/icons/actions/menu.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--menu" aria-hidden="true"></span>
             </button>
         </div>
     </div>
@@ -124,25 +124,25 @@
         <!-- Cuadrícula 2x2 de iconos (Config, Accesibilidad, Temas, Opciones) -->
         <div class="header-icons-grid" aria-label="Controles rápidos">
             <button type="button" class="header-icon-button" id="header-button-search" title="Buscar">
-                <img src="/assets/img/icons/actions/search.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--search" aria-hidden="true"></span>
             </button>
             <button type="button" class="header-icon-button" id="header-button-settings" title="Configuración">
-                <img src="/assets/img/icons/actions/settings.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--settings" aria-hidden="true"></span>
             </button>
             <button type="button" class="header-icon-button" id="header-button-accessibility" title="Accesibilidad">
-                <img src="/assets/img/icons/actions/accessibility.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--accessibility" aria-hidden="true"></span>
             </button>
             <button type="button" class="header-icon-button" id="header-button-info" title="Información">
-                <img src="/assets/img/icons/actions/info.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--info" aria-hidden="true"></span>
             </button>
             <button type="button" class="header-icon-button" id="header-button-themes" title="Temas">
-                <img src="/assets/img/icons/actions/themes.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--themes" aria-hidden="true"></span>
             </button>
             <button type="button" class="header-icon-button" id="header-button-share" title="Compartir">
-                <img src="/assets/img/icons/actions/share.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--share" aria-hidden="true"></span>
             </button>
             <button type="button" class="header-icon-button" id="header-button-admin" title="Administración">
-                <img src="/assets/img/icons/actions/admin.svg" alt="" aria-hidden="true" />
+                <span class="header-action-icon header-action-icon--admin" aria-hidden="true"></span>
             </button>
         </div>
     </div>
@@ -505,12 +505,10 @@
 
         <div class="mobile-accordion-card" data-content-id="content-settings">
             <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
-                <img
-                    class="mobile-accordion-icon"
-                    src="/assets/img/icons/header/settings.svg"
-                    alt=""
+                <span
+                    class="mobile-accordion-icon header-action-icon header-action-icon--settings"
                     aria-hidden="true"
-                />
+                ></span>
                 <span class="mobile-accordion-label">Configuración</span>
                 <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
             </button>
@@ -519,12 +517,10 @@
 
         <div class="mobile-accordion-card" data-content-id="content-themes">
             <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
-                <img
-                    class="mobile-accordion-icon"
-                    src="/assets/img/icons/header/themes.svg"
-                    alt=""
+                <span
+                    class="mobile-accordion-icon header-action-icon header-action-icon--themes"
                     aria-hidden="true"
-                />
+                ></span>
                 <span class="mobile-accordion-label">Temas</span>
                 <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
             </button>
@@ -533,12 +529,10 @@
 
         <div class="mobile-accordion-card" data-content-id="content-accessibility">
             <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
-                <img
-                    class="mobile-accordion-icon"
-                    src="/assets/img/icons/header/accessibility.svg"
-                    alt=""
+                <span
+                    class="mobile-accordion-icon header-action-icon header-action-icon--accessibility"
                     aria-hidden="true"
-                />
+                ></span>
                 <span class="mobile-accordion-label">Accesibilidad</span>
                 <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
             </button>
@@ -547,7 +541,10 @@
 
         <div class="mobile-accordion-card" data-content-id="content-share">
             <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
-                <img class="mobile-accordion-icon" src="/assets/img/icons/header/share.svg" alt="" aria-hidden="true" />
+                <span
+                    class="mobile-accordion-icon header-action-icon header-action-icon--share"
+                    aria-hidden="true"
+                ></span>
                 <span class="mobile-accordion-label">Compartir</span>
                 <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
             </button>
@@ -556,7 +553,10 @@
 
         <div class="mobile-accordion-card" data-content-id="content-info">
             <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
-                <img class="mobile-accordion-icon" src="/assets/img/icons/header/info.svg" alt="" aria-hidden="true" />
+                <span
+                    class="mobile-accordion-icon header-action-icon header-action-icon--info"
+                    aria-hidden="true"
+                ></span>
                 <span class="mobile-accordion-label">Información</span>
                 <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
             </button>
@@ -565,7 +565,10 @@
 
         <div class="mobile-accordion-card" data-content-id="content-admin">
             <button type="button" class="mobile-accordion-trigger" aria-expanded="false">
-                <img class="mobile-accordion-icon" src="/assets/img/icons/header/admin.svg" alt="" aria-hidden="true" />
+                <span
+                    class="mobile-accordion-icon header-action-icon header-action-icon--admin"
+                    aria-hidden="true"
+                ></span>
                 <span class="mobile-accordion-label">Administración</span>
                 <span class="mobile-accordion-arrow" aria-hidden="true">▾</span>
             </button>
