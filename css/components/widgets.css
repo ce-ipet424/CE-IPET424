@@ -22,6 +22,58 @@
 .widget-title {
     margin: 0;
 }
+/* --- Íconos de widgets (mask-image) --- */
+.widget-header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-xs);
+}
+
+.widget-icon {
+    display: inline-block;
+    flex-shrink: 0;
+    width: 2.65rem;
+    height: 2.65rem;
+    background-color: var(--celeste1);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+}
+
+.widget-icon--calendar-clock {
+    -webkit-mask-image: url("/assets/img/icons/decor/calendar-clock.svg");
+    mask-image: url("/assets/img/icons/decor/calendar-clock.svg");
+}
+
+.widget-icon--sparkles {
+    -webkit-mask-image: url("/assets/img/icons/decor/sparkles.svg");
+    mask-image: url("/assets/img/icons/decor/sparkles.svg");
+}
+
+.widget-icon--coffee {
+    -webkit-mask-image: url("/assets/img/icons/decor/coffee.svg");
+    mask-image: url("/assets/img/icons/decor/coffee.svg");
+}
+
+.widget-icon--bulb-on {
+    -webkit-mask-image: url("/assets/img/icons/decor/bulb-on.svg");
+    mask-image: url("/assets/img/icons/decor/bulb-on.svg");
+}
+
+.widget-icon--temp-sun {
+    -webkit-mask-image: url("/assets/img/icons/decor/temp-sun.svg");
+    mask-image: url("/assets/img/icons/decor/temp-sun.svg");
+}
+
+.widget-icon--eye-open {
+    -webkit-mask-image: url("/assets/img/icons/decor/eye-open.svg");
+    mask-image: url("/assets/img/icons/decor/eye-open.svg");
+}
 
 /* --- Widget de próximo feriado (Base) --- */
 .widget-holiday-badge {

@@ -78,6 +78,13 @@ OTROS
 - Se quitó el sufijo link- en los iconos del footer
 - Los iconos de los widgets y del banner fueron renombrados a su contenido real en lugar del nombre del widget/banner
 
+### v0.63.5-alpha (31/12/26)
+
+- Ahora los iconos de los widgets, del quick nav y los botones del header se manejan con mask-image, permitiendo personzaliar su color según el tema
+    - Muchos cambios en sus html y css para ajustar estos cambios
+- Estos tres grupos de iconos ahora son un poco más oscuros
+- Los cuadritos del quick-nav ahora se agrandan al hacer hover/focus en lugar de achicarse
+
 ---
 
 ## v0.62.0-alpha - Versión Principal (26/12/26)
